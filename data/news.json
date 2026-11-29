@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-29T08:55:26.611Z",
-  "articlesCount": 39,
+  "lastUpdated": "2026-11-29T18:48:29.891Z",
+  "articlesCount": 40,
   "sourcesOk": 5,
   "sourcesTotal": 9,
   "sourceStatus": [
@@ -56,6 +56,126 @@
     }
   ],
   "articles": [
+    {
+      "title": "Opec+ delays review of members' oil output capacity, defers 2027 quota decision to June",
+      "summary": "Opec+ has decided to postpone the evaluation of its members' oil production capacities amid disagreements, particularly from Iraq and Kazakhstan. The organization aims to finalize output targets for 2027 by June, contingent on market conditions.",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/opec-delays-review-of-members-oil-output-capacity-defers-2027-quota-decision-to-june/articleshow/136273405.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-11-29T17:58:18.000Z"
+    },
+    {
+      "title": "Amid Tata Sons listing row, SP Group proposes Rs 25,000 crore share buyback",
+      "summary": "Shapoorji Pallonji Group is urging Tata Sons to expedite a buyback of its stake to raise funds. The group, holding over 18 percent in Tata Sons, needs liquidity for debt repayment obligations.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/amid-tata-sons-listing-row-shapoorji-pallonji-group-proposes-rs-25000-crore-share-buyback/articleshow/136270992.cms",
+      "source": "Times of India Business",
+      "category": "regulatory",
+      "publishedAt": "2026-11-29T16:08:00.000Z"
+    },
+    {
+      "title": "Tata Steel calls December 1 board meet to review APL Apollo deal feedback; SEBI extends deadline",
+      "summary": "In an exchange filing on November 29, Tata Steel said its management was evaluating ways to address feedback received from various stakeholders.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/tata-steel-calls-december-1-board-meet-to-review-apl-apollo-deal-feedback-sebi-extends-deadline-570165-2026-11-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-11-29T16:05:15.000Z"
+    },
+    {
+      "title": "Emerging economies to drive 53% of global GDP by 2034; India among top gainers: Report",
+      "summary": "By the year 2034, emerging economies are poised to represent more than half of global GDP. This remarkable growth will be fueled by diminishing productivity disparities and enhanced currency strength.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/emerging-economies-set-to-drive-over-half-of-global-gdp-by-2034-india-among-biggest-gainers-report/articleshow/136270343.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-11-29T15:23:42.000Z"
+    },
+    {
+      "title": "SP Group rejects Tata Trusts' capital reduction proposal, seeks Rs 25,000 crore via share buyback: Report",
+      "summary": "In a letter dated November 23 to Tata Sons chairman N Chandrasekaran, SP Group chairman Shapoor Mistry sought to monetise a portion of the group's shareholding for Rs 25,000 crore to repay debt secured against its shares.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/sp-group-rejects-tata-trusts-capital-reduction-proposal-seeks-rs-25000-crore-via-share-buyback-report-570159-2026-11-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-11-29T14:45:44.000Z"
+    },
+    {
+      "title": "AI stock turmoil, Fed rate fears: What investors are watching on Wall Street next week",
+      "summary": "US equities are set for a bumpy ride as they await pivotal labor statistics and critical Federal Reserve announcements. The November jobs report is anticipated to shed light on the labor market's vitality, potentially swaying interest rate decisions.",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/ai-stock-turmoil-fed-rate-fears-what-investors-are-watching-on-wall-street-next-week/articleshow/136269459.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-11-29T14:43:34.000Z"
+    },
+    {
+      "title": "After sharp depreciation, rupee sees big turnaround: Will India’s ‘challenge next year be its strength’?",
+      "summary": "Rupee has given up its losses in the ongoing financial year 2026-27, and has appreciated sharply from its all time low level of almost 97 versus the US dollar. At Friday’s closing of 92.9, it is now down over 3% since the start of the year.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/after-sharp-depreciation-rupee-sees-big-turnaround-will-indias-challenge-next-year-be-its-strength/articleshow/136268469.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-11-29T14:08:19.000Z"
+    },
+    {
+      "title": "India opens the door wider for global oil majors: What new rules mean for ONGC, Oil India",
+      "summary": "Under the revised framework, international oil companies partnering with ONGC or Oil India will benefit from relaxed financial qualification requirements.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/india-opens-the-door-wider-for-global-oil-majors-what-new-rules-mean-for-ongc-oil-india-570151-2026-11-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-11-29T13:50:06.000Z"
+    },
+    {
+      "title": "Tata Sons board meeting tomorrow: Here's what's on agenda amid ongoing dispute with Tata Trusts",
+      "summary": "Tata Sons is set for a crucial board meeting where pivotal matters will be debated, including leadership appointments and structural changes. The agenda also includes the potential listing of Tata Sons as required by the Reserve Bank of India.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-board-meeting-from-chandrasekaran-reappointment-to-noels-restructuring-plan-whats-on-agenda/articleshow/136267659.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-11-29T13:35:22.000Z"
+    },
+    {
+      "title": "India’s 100 MW-plus data centre projects surge 80% as pipeline shifts to larger facilities",
+      "summary": "Taken together, facilities above 50 MW increased from 31 in 2025 to 44 in Q3 2026, a growth of 41.9%.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/indias-100-mw-plus-data-centre-projects-surge-80-as-pipeline-shifts-to-larger-facilities-570147-2026-11-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-11-29T12:33:25.000Z"
+    },
+    {
+      "title": "Price hikes, smaller packs and smarter formulations: How FMCG companies are fighting inflation",
+      "summary": "Diversified conglomerate ITC Ltd has implemented measured price increases across select products over the past five to six months, ranging from 3–4% to 7–8%, depending on category-specific market conditions, a senior company official told PTI.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/price-hikes-smaller-packs-and-smarter-formulations-how-fmcg-companies-are-fighting-inflation-570146-2026-11-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-11-29T12:30:03.000Z"
+    },
+    {
+      "title": "Air India Express resumes Jeddah flights from Dec 2; Riyadh, Dammam stay suspended until Dec 31",
+      "summary": "The airline said it will initially operate three weekly flights between Jeddah and Mangaluru, as part of a phased return of its Saudi Arabia schedule.",
+      "url": "https://www.businesstoday.in/latest/world/story/air-india-express-resumes-jeddah-flights-from-dec-2-riyadh-dammam-stay-suspended-until-dec-31-570138-2026-11-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-11-29T10:53:37.000Z"
+    },
+    {
+      "title": "Stock market outlook: RBI policy, GDP data & oil to drive Dalal Street this week",
+      "summary": "Domestic equity markets are on high alert, watching closely for movements from foreign investors and crude oil prices. The Reserve Bank of India is set to hold an important Monetary Policy Committee meeting from December 2 to 4, which is expected to attract co…",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-rbi-policy-gdp-data-crude-oil-prices-to-drive-dalal-street-this-week/articleshow/136264103.cms",
+      "source": "Times of India Business",
+      "category": "regulatory",
+      "publishedAt": "2026-11-29T10:35:29.000Z"
+    },
+    {
+      "title": "Tata Sons' November 30 board meet: IPO roadmap, Chandra's third term and funding top agenda",
+      "summary": "The meeting assumes significance after the Bombay High Court on November 27 declined to restrain Tata Sons from proceeding with the meeting, while clarifying that decisions taken would remain subject to its final orders.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/tata-sons-november-30-board-meet-ipo-roadmap-chandras-third-term-and-funding-top-agenda-570134-2026-11-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-11-29T09:27:01.000Z"
+    },
+    {
+      "title": "An ice-cold startup pitch, a ticket to Finland and a shot at €10,000: Meet Polar Bear Pitching",
+      "summary": "The startup, led by director Yash Suresh Goliya, emerged as the winner of the third India edition of Polar Bear Pitching, organised by Business Finland in partnership with T-Hub and the Embassy of Finland in New Delhi.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/an-ice-cold-startup-pitch-a-ticket-to-finland-and-a-shot-at-eu10000-meet-polar-bear-pitching-570131-2026-11-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-11-29T08:41:02.000Z"
+    },
     {
       "title": "Volkswagen's $1.2 billion tax battle: Why India is challenging the German carmaker's import strategy",
       "summary": "Indian authorities have accused Volkswagen of making misleading claims about the import practices of rival manufacturers, including Mercedes-Benz, to defend its own tariff payments.",
@@ -209,14 +329,6 @@
       "publishedAt": "2026-11-28T11:55:01.000Z"
     },
     {
-      "title": "BPCL board approves ₹1.27 lakh crore refinery, petrochemical complex in Andhra Pradesh",
-      "summary": "The Ramayapatnam integrated complex will be developed through a wholly owned subsidiary of BPCL and will have a crude oil processing capacity of 9 million metric tonnes per annum (MMTPA).",
-      "url": "https://www.businesstoday.in/latest/corporate/story/bpcl-board-approves-rs1-27-lakh-crore-refinery-petrochemical-complex-in-andhra-pradesh-570087-2026-11-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-11-28T11:19:30.000Z"
-    },
-    {
       "title": "US shuts United Fidelity Bank, marks biggest lender failure in over 2 years",
       "summary": "United Fidelity Bank faced closure by U.S. regulators due to significant financial instability and failure to fulfill obligations.",
       "url": "https://timesofindia.indiatimes.com/business/international-business/us-shuts-united-fidelity-bank-marks-biggest-lender-failure-in-over-2-years/articleshow/136244271.cms",
@@ -257,116 +369,12 @@
       "publishedAt": "2026-11-28T08:32:50.000Z"
     },
     {
-      "title": "APL Apollo-Tata Steel deal: SEBI chief flags related-party transaction rules amid governance concerns",
-      "summary": "SEBI Chairman Tuhin Kanta Pandey has flagged the need to examine whether the ₹28,000 crore APL Apollo-Tata Steel deal falls under related-party transaction norms. The remarks come amid mounting concerns over corporate governance and minority shareholder interests.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/apl-apollo-tata-steel-deal-sebi-chief-flags-related-party-transaction-rules-amid-governance-concerns-570060-2026-11-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-11-28T08:07:44.000Z"
-    },
-    {
-      "title": "Tata Sons vs Tata Trusts: Caveats filed in Bombay HC, Supreme Court ahead of crucial November 30 board meeting",
-      "summary": "Tata Sons has filed caveats in the Bombay High Court and Supreme Court after Tata Trusts failed to secure interim relief. The November 30 board meeting will proceed, but its decisions remain subject to the final court order.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/tata-sons-vs-tata-trusts-caveats-filed-in-bombay-hc-supreme-court-ahead-of-crucial-november-30-board-meeting-570058-2026-11-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-11-28T07:24:11.000Z"
-    },
-    {
-      "title": "India is just 15 years behind China: US economist says one of the century's biggest growth stories is unfolding",
-      "summary": "According to an analysis of World Bank data, India's GDP per capita reached $10,039 in 2025 in purchasing power parity (PPP) terms, nearly five times its 1990 level and equivalent to China's economic standing in late 2009.",
-      "url": "https://www.businesstoday.in/latest/economy/story/india-is-just-15-years-behind-china-us-economist-says-one-of-the-centurys-biggest-growth-stories-is-unfolding-570057-2026-11-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-11-28T07:15:22.000Z"
-    },
-    {
-      "title": "More airlines, more choice? Adani seeks govt nod to invest in aviation, challenge Air India-IndiGo duopoly",
-      "summary": "Singh said more than 60 crore people in India had the potential to fly, pointing to the need for greater airline capacity to meet the country's untapped aviation demand.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/more-airlines-more-choice-adani-seeks-govt-nod-to-invest-in-aviation-challenge-air-india-indigo-duopoly-570051-2026-11-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-11-28T04:36:27.000Z"
-    },
-    {
-      "title": "Quote of the Day by Azim Premji: 'Excellence can be as strong a uniting force as solid vision'",
-      "summary": "Often referred to as the \"Czar of the Indian IT Industry,\" he is best known for transforming Wipro Limited from a small family-run cooking oil business into a multi-billion-dollar global software and outsourcing giant.",
-      "url": "https://www.businesstoday.in/india/story/quote-of-the-day-by-azim-premji-excellence-can-be-as-strong-a-uniting-force-as-solid-vision-570038-2026-11-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-11-28T02:00:06.000Z"
-    },
-    {
       "title": "Retailers pitch big buys on Black Friday",
       "summary": "",
       "url": "https://timesofindia.indiatimes.com/business/india-business/retailers-pitch-big-buys-on-black-friday/articleshow/136236387.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-11-28T01:39:01.000Z"
-    },
-    {
-      "title": "One country, one clock, two skies: Why Arunachal sees the New Year's sun 1 hour 45 minutes before Gujarat",
-      "summary": "On 1 January 2027, the sun rises at Dong in Arunachal at about 5:53 am and at Guhar Moti in Kutch at 7:38 am. Why one Indian clock runs two skies apart.",
-      "url": "https://www.businesstoday.in/latest/trends/photo/one-country-one-clock-two-skies-why-arunachal-sees-the-new-years-sun-1-hour-45-minutes-before-gujarat-570041-2026-11-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-11-28T01:30:34.000Z"
-    },
-    {
-      "title": "Sensex falls 989 points as investors book profits",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-falls-989-points-as-investors-book-profits/articleshow/136236325.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-11-28T01:28:13.000Z"
-    },
-    {
-      "title": "RBI eases CRR stance amid liquidity squeeze",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-eases-crr-stance-amid-liquidity-squeeze/articleshow/136236314.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-11-28T01:25:32.000Z"
-    },
-    {
-      "title": "Many FTA benefits untapped: RBI",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/many-fta-benefits-untapped-rbi/articleshow/136236275.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-11-28T01:21:35.000Z"
-    },
-    {
-      "title": "₹50 lakh for a tiny electric car? MINI Cooper SE has a surprise under the bonnet",
-      "summary": "MINI Cooper SE returns to India with a 402km claimed range, 54.2kWh battery and 170kmph top speed. Expected at ₹50 lakh, the luxury EV packs fast charging and premium features.",
-      "url": "https://www.businesstoday.in/latest/photo/rs50-lakh-for-a-tiny-electric-car-mini-cooper-se-has-a-surprise-under-the-bonnet-569963-2026-11-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "insurance",
-      "publishedAt": "2026-11-28T01:20:03.000Z"
-    },
-    {
-      "title": "Adani may take stake in existing airline or back startup, says group CFO",
-      "summary": "Adani Group has expressed its intention to invest in the airline industry to support growth and expansion. The group's CFO mentioned that India's aviation market has significant untapped potential, with approximately 60 crore potential passengers.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/adani-may-take-stake-in-existing-airline-or-back-startup-says-group-cfo/articleshow/136235471.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-11-27T23:08:44.000Z"
-    },
-    {
-      "title": "SDTT files caveats against Venu Srinivasan, Vijay Singh",
-      "summary": "The Sir Dorabji Tata Trust has filed caveats following complaints from vice-chairmen Venu Srinivasan and Vijay Singh regarding a lawsuit. They are seeking regulatory hearings to resolve these issues before any subsequent actions occur.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/sdtt-files-caveats-against-venu-srinivasan-vijay-singh/articleshow/136235455.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-11-27T23:02:15.000Z"
-    },
-    {
-      "title": "Minority shareholders’ interest protection a key priority: Sebi",
-      "summary": "Sebi chairman Tuhin Kanta Pandey highlighted the priority of protecting minority shareholders amid concerns regarding the Tata Steel-APL Apollo transaction. The structure and valuation of the deal have raised questions from proxy advisory firms, necessitating further review.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/minority-shareholders-interest-protection-a-key-priority-sebi/articleshow/136235441.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-11-27T22:59:05.000Z"
     }
   ]
 }
