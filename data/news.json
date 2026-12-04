@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T19:19:08.508Z",
+  "lastUpdated": "2026-12-04T21:23:30.776Z",
   "articlesCount": 40,
   "sourcesOk": 5,
   "sourcesTotal": 9,
@@ -56,6 +56,14 @@
     }
   ],
   "articles": [
+    {
+      "title": "SpiceJet flights paused; other desi carriers to get slots, Dubai rights",
+      "summary": "SpiceJet has formally paused its scheduled flights due to financial troubles and will operate only charters temporarily. The airline is seeking recapitalisation to resume regular services by December 11, 2026.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/spicejet-flights-paused-other-desi-carriers-to-get-slots-dubai-rights/articleshow/136465422.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-04T21:07:32.000Z"
+    },
     {
       "title": "Wall Street mixed as Nvidia sinks nearly 8%, AI stocks face fresh selling pressure",
       "summary": "On Wall Street, a mixed bag of results emerged from major indexes, with the Nasdaq taking a noticeable hit due to heightened selling activity. Nvidia's stock faltered sharply amid fears related to its regulatory filing delays and doubts about AI market profits.",
@@ -367,14 +375,6 @@
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-03T20:47:08.000Z"
-    },
-    {
-      "title": "New player JSW eyes 10 lakh vehicle sales",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/new-player-jsw-eyes-10-lakh-vehicle-sales/articleshow/136434030.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-03T20:42:10.000Z"
     }
   ]
 }
