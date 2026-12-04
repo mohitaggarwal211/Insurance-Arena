@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T08:14:34.577Z",
+  "lastUpdated": "2026-12-04T19:19:08.508Z",
   "articlesCount": 40,
   "sourcesOk": 5,
   "sourcesTotal": 9,
@@ -57,6 +57,166 @@
   ],
   "articles": [
     {
+      "title": "Wall Street mixed as Nvidia sinks nearly 8%, AI stocks face fresh selling pressure",
+      "summary": "On Wall Street, a mixed bag of results emerged from major indexes, with the Nasdaq taking a noticeable hit due to heightened selling activity. Nvidia's stock faltered sharply amid fears related to its regulatory filing delays and doubts about AI market profits.",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/wall-street-mixed-as-nvidia-sinks-nearly-8-ai-stocks-face-fresh-selling-pressure/articleshow/136460649.cms",
+      "source": "Times of India Business",
+      "category": "regulatory",
+      "publishedAt": "2026-12-04T17:12:22.000Z"
+    },
+    {
+      "title": "SpiceJet plans to suspend scheduled flights from Dec 5-10, eyes resumption on December 11",
+      "summary": "SpiceJet has approached the government seeking permission to temporarily suspend scheduled flight operations for six days amid mounting financial and operational challenges. The airline plans to continue operating charter flights during this period.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/spicejet-plans-to-suspend-scheduled-flights-from-december-5-10-eyes-resumption-on-december-11-571403-2026-12-04?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-04T15:58:09.000Z"
+    },
+    {
+      "title": "CBI files chargesheet against Jet Airways, Naresh Goyal in Rs 4,085 crore bank fraud case",
+      "summary": "The CBI has filed a chargesheet against Jet Airways, founder Naresh Goyal and former CFO Amit Agarwal in an alleged Rs 4,085 crore bank fraud case. The agency has alleged diversion of borrowed funds and irregular related-party transactions involving six lenders.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/cbi-files-chargesheet-against-jet-airways-naresh-goyal-in-rs-4085-crore-bank-fraud-case-571401-2026-12-04?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-04T15:32:01.000Z"
+    },
+    {
+      "title": "Gold loan auctions: Muthoot Finance says it is giving borrowers more time to repay loans",
+      "summary": "Muthoot Finance has said it is giving gold loan borrowers more time to regularise repayments before resorting to auctions of pledged jewellery.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/gold-loan-auctions-muthoot-finance-says-it-is-giving-borrowers-more-time-to-repay-loans-571387-2026-12-04?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-04T14:00:02.000Z"
+    },
+    {
+      "title": "NBFCs brace for tough time as repo rate hike to push borrowing costs upwards",
+      "summary": "RBI's monetary policy committee on Friday raised the benchmark repo rate by 50 bps to 6% from 5.50%.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/nbfcs-brace-for-tough-time-as-repo-rate-hike-to-push-borrowing-costs-upwards-571384-2026-12-04?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-04T13:21:30.000Z"
+    },
+    {
+      "title": "Borrowers beware: RBI just raised repo rate by 50 bps and there could be more coming",
+      "summary": "Food prices are likely to keep inflation under pressure and therefore several analysts feel the MPC could raise the repo rate by another 25-50 basis points.",
+      "url": "https://www.businesstoday.in/latest/economy/story/borrowers-beware-rbi-just-raised-repo-rate-by-50-bps-and-there-could-be-more-coming-571369-2026-12-04?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-04T12:20:25.000Z"
+    },
+    {
+      "title": "RBI rate hike cycle: SBI sees repo rate peaking at 6%, Morgan Stanley bets on 6.5% by April 2027",
+      "summary": "Has the RBI reached the end of its rate hike cycle? While SBI Research sees limited scope for further tightening beyond 6%, Morgan Stanley expects persistent inflation to push the repo rate to 6.5% by April 2027.",
+      "url": "https://www.businesstoday.in/latest/economy/story/rbi-rate-hike-cycle-sbi-sees-repo-rate-peaking-at-6-morgan-stanley-bets-on-6-5-by-april-2027-571367-2026-12-04?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-04T12:05:50.000Z"
+    },
+    {
+      "title": "From UPI to ISRO: Why American entrepreneur Balaji Srinivasan believes India is ‘fractally getting better’",
+      "summary": "American entrepreneur Balaji Srinivasan believes India is “fractally getting better”, citing advances in digital payments, space technology and public infrastructure.",
+      "url": "https://www.businesstoday.in/india/story/from-upi-to-isro-why-american-entrepreneur-balaji-srinivasan-believes-india-is-fractally-getting-better-571351-2026-12-04?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "insurance",
+      "publishedAt": "2026-12-04T11:39:11.000Z"
+    },
+    {
+      "title": "Facebook accounts at risk? Apple removes 19 apps hiding a dangerous secret",
+      "summary": "Apple removes 19 fake Meta Ads Manager apps from the App Store after a security probe. Learn how these apps threatened Facebook accounts, bypassed 2FA and stole login session cookies.",
+      "url": "https://www.businesstoday.in/latest/photo/facebook-accounts-at-risk-apple-removes-19-apps-hiding-a-dangerous-secret-571353-2026-12-04?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-04T11:35:22.000Z"
+    },
+    {
+      "title": "Train tickets on waiting list? Railways announces 7 special trains from Bihar; check full schedule",
+      "summary": "Indian Railways announces 7 special trains from Bihar on December 4-6, 2026, connecting Delhi, Telangana and Tamil Nadu. Check train numbers, routes, departure times and booking details.",
+      "url": "https://www.businesstoday.in/latest/photo/train-tickets-on-waiting-list-railways-announces-7-special-trains-from-bihar-check-full-schedule-571350-2026-12-04?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-04T11:28:34.000Z"
+    },
+    {
+      "title": "Plastic notes from April next year? What RBI governor Malhotra said",
+      "summary": "The Reserve Bank of India has set its sights on rolling out polymer currency notes within the upcoming fiscal year. Governor Sanjay Malhotra revealed that significant progress is being made in this endeavor.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/plastic-notes-from-next-fiscal-year-rbi-targets-april-launch-says-governor-malhotra/articleshow/136450056.cms",
+      "source": "Times of India Business",
+      "category": "regulatory",
+      "publishedAt": "2026-12-04T10:52:54.000Z"
+    },
+    {
+      "title": "Finance Ministry notifies new tax residency rules",
+      "summary": "After the Supreme Court’ Tiger Global ruling, CBDT sets out documents for tax treaty claims, preserves grandfathering for pre-April 2017 investments and limits further scrutiny",
+      "url": "https://www.businesstoday.in/latest/corporate/story/finance-ministry-notifies-new-tax-residency-rules-571338-2026-12-04?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-04T10:37:00.000Z"
+    },
+    {
+      "title": "Tiger Global tax case: CBDT eases treaty rules, offers relief to foreign investors on legacy investments",
+      "summary": "The amendment allows eligible foreign investors to claim treaty benefits based on a Tax Residency Certificate (TRC) and additional disclosures under Form 41A, potentially addressing concerns over retrospective tax scrutiny and prolonged litigation.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/tiger-global-tax-case-cbdt-eases-treaty-rules-offers-relief-to-foreign-investors-on-legacy-investments-571334-2026-12-04?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-04T10:28:18.000Z"
+    },
+    {
+      "title": "Steel shines, aluminium struggles: What is happening in the metal market?",
+      "summary": "India's steel market is poised for growth as domestic prices rise and conversion spreads improve. Conversely, aluminium firms are bracing for challenges due to decreasing prices and rising production costs.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/steel-shines-aluminium-struggles-what-is-happening-in-the-metal-market/articleshow/136445258.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-04T10:02:43.000Z"
+    },
+    {
+      "title": "Would you collect a 'purple gold' coin? Saudi Arabia unveils rare currency for 300-year milestone",
+      "summary": "King Salman bin Abdulaziz Al Saud approved the initiative proposed by Crown Prince and Prime Minister Mohammed bin Salman",
+      "url": "https://www.businesstoday.in/latest/world/story/would-you-collect-a-purple-gold-coin-saudi-arabia-unveils-rare-currency-for-300-year-milestone-571328-2026-12-04?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-04T09:56:22.000Z"
+    },
+    {
+      "title": "Tata Sons IPO: RBI rules out flexibility on listing norms, highlights governance benefits",
+      "summary": "RBI Governor Sanjay Malhotra highlighted the benefits of listing, saying it helps improve corporate governance, management standards and the financial strength of regulated entities.",
+      "url": "https://www.businesstoday.in/markets/ipo-corner/story/tata-sons-ipo-rbi-rules-out-flexibility-on-listing-norms-highlights-governance-benefits-571317-2026-12-04?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-04T09:29:03.000Z"
+    },
+    {
+      "title": "Tata Sons row: RBI highlights benefits of listing, says it will improve resilience",
+      "summary": "RBI Governor Sanjay Malhotra highlighted the critical need for enforcing listing regulations among non-banking financial companies. He stated that listing not only amplifies governance but also fortifies the financial resilience of firms.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-row-rbi-highlights-benefits-of-listing-says-it-will-improve-resilience-strength/articleshow/136447262.cms",
+      "source": "Times of India Business",
+      "category": "regulatory",
+      "publishedAt": "2026-12-04T09:24:51.000Z"
+    },
+    {
+      "title": "Flying Akasa Air soon? Jhunjhunwala family, Premji Invest back airline's expansion with fresh funds",
+      "summary": "The airline's existing investors have also committed additional capital, signalling continued support for the carrier's long-term growth ambitions.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/flying-akasa-air-soon-jhunjhunwala-family-premji-invest-back-airlines-expansion-with-fresh-funds-571308-2026-12-04?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-04T09:04:02.000Z"
+    },
+    {
+      "title": "359hp power, 1,100km range! Can JSW Combat give Toyota Fortuner a run for its money?",
+      "summary": "JSW Combat plug-in hybrid SUV launches at ₹40.99 lakh with 359hp power and a claimed 1,100km combined range. Explore its 89km electric range, fast charging, features and Fortuner rivalry.",
+      "url": "https://www.businesstoday.in/latest/photo/359hp-power-1100km-range-can-jsw-combat-give-toyota-fortuner-a-run-for-its-money-571289-2026-12-04?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-04T08:21:36.000Z"
+    },
+    {
+      "title": "Supreme Court clears decks for Adani's Dharavi redevelopment project, dismisses UAE firm’s plea",
+      "summary": "UAE firm Seclink had approached the top court after the Bombay High Court, on December 20, 2024, upheld the Maharashtra government's decision to cancel its original bid and conduct a fresh bidding process.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/supreme-court-clears-decks-for-adanis-dharavi-redevelopment-project-dismisses-uae-firms-plea-571282-2026-12-04?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-04T08:06:20.000Z"
+    },
+    {
       "title": "SpiceJet crisis deepens: Not a single scheduled flight on Thursday, uncertainty continues today",
       "summary": "With just six aircraft currently operational, SpiceJet has been grappling with considerable financial and operational difficulties in recent weeks.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/spicejet-cancellation-crisis-after-no-flights-on-thursday-scheduled-operations-remain-uncertain-today/articleshow/136445407.cms",
@@ -105,44 +265,12 @@
       "publishedAt": "2026-12-04T06:45:12.000Z"
     },
     {
-      "title": "UK High Court orders SpiceJet to pay over $125 million to lessor over unpaid aircraft rent",
-      "summary": "Facing a financial crisis, the airline cancelled all flights on December 3 and operated only chartered flights to Udaipur and Patna. It has run out of funds to pay vendors, oil companies and airport operators.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/uk-high-court-orders-spicejet-to-pay-over-125-million-to-lessor-over-unpaid-aircraft-rent-571227-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-04T06:20:19.000Z"
-    },
-    {
-      "title": "RBI MPC: Gov Malhotra announces four measures to make foreign investments easier",
-      "summary": "FDI related records submitted to RBI since June 2000 will be made accessible electronically from January 1, 2027.",
-      "url": "https://www.businesstoday.in/latest/economy/story/rbi-mpc-gov-malhotra-announces-four-measures-to-make-foreign-investments-easier-571218-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-04T06:01:30.000Z"
-    },
-    {
       "title": "RBI rolls out 4 measures to boost foreign investment in India",
       "summary": "The Reserve Bank of India has taken significant steps to boost foreign investment by streamlining procedures and improving access to its financial markets.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/four-changes-fewer-hurdles-rbi-guv-sanjay-malhotra-rolls-out-measures-to-boost-foreign-investment-in-india/articleshow/136442288.cms",
       "source": "Times of India Business",
       "category": "regulatory",
       "publishedAt": "2026-12-04T06:01:18.000Z"
-    },
-    {
-      "title": "Grounded and stranded: SpiceJet flies nowhere, yet keeps selling tickets, leaving passengers in the dark",
-      "summary": "SpiceJet has not operated a single flight on Friday, even though seven are scheduled, deepening the misery of passengers. The airline continues to take bookings on various sectors.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/grounded-and-stranded-spicejet-flies-nowhere-yet-keeps-selling-tickets-leaving-passengers-in-the-dark-571217-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-04T05:59:40.000Z"
-    },
-    {
-      "title": "RBI MPC: 10 key takeaways as inflation triggers a 50 bps repo rate hike to 6%",
-      "summary": "Delivering its second consecutive rate increase after an October hike — the first in nearly four years — the central bank raised its FY 2027 inflation projection to 5.3% from 5.2%.",
-      "url": "https://www.businesstoday.in/india/story/rbi-mpc-10-key-takeaways-as-inflation-triggers-a-50-bps-repo-rate-hike-to-6-571200-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-04T05:15:55.000Z"
     },
     {
       "title": "RBI bites the bullet; raises repo rate by 50 bps; hikes growth, inflation forecasts",
@@ -159,22 +287,6 @@
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-04T04:56:20.000Z"
-    },
-    {
-      "title": "RBI MPC: Central bank lifts FY27 inflation forecast to 5.3%, sees CPI near 6% for three quarters",
-      "summary": "Driven by food, fuel, and related commodities, Consumer Price Index (CPI) inflation is projected at 6.3% year-on-year in the third quarter of FY27 before moderating from the fourth quarter onward.",
-      "url": "https://www.businesstoday.in/india/story/rbi-mpc-central-bank-lifts-fy27-inflation-forecast-to-5-3-sees-cpi-near-6-for-three-quarters-571190-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-04T04:50:35.000Z"
-    },
-    {
-      "title": "RBI hikes repo rate by 50 bps, maintains 'calibrated tightening' stance",
-      "summary": "The repo rate hike comes amid concerns over rising inflation, high crude oil prices and a volatile rupee",
-      "url": "https://www.businesstoday.in/latest/economy/story/rbi-hikes-repo-rate-by-50-bps-maintains-calibrated-tightening-stance-571176-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-04T04:35:05.000Z"
     },
     {
       "title": "Rupee rises against dollar as markets await RBI's big rate decision",
@@ -201,14 +313,6 @@
       "publishedAt": "2026-12-04T04:06:19.000Z"
     },
     {
-      "title": "MDR on UPI likely to come into effect after UP elections? Here's what we know",
-      "summary": "The timing is around the five assembly elections, including Uttar Pradesh and Punjab, due before March.",
-      "url": "https://www.businesstoday.in/latest/economy/story/mdr-on-upi-likely-to-come-after-up-elections-heres-what-we-know-571167-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-04T03:25:54.000Z"
-    },
-    {
       "title": "Family Court asks son to give Rs 75,000 maintenance to 83-year-old father, but Madras HC cancels it",
       "summary": "The Madras High Court closely examined the financial documents. It noted that rental agreements covering five commercial properties suggested that the father was receiving Rs 82,000 a month in rent.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/83-year-old-father-sought-maintenance-from-son-after-settlement-deed-dispute-family-court-awards-rs-75000-per-month-but-madras-high-court-sets-it-aside-after-finding-father-earned-rs-82000-in-rent-from-commercial-properties/articleshow/136413376.cms",
@@ -225,84 +329,12 @@
       "publishedAt": "2026-12-04T02:13:49.000Z"
     },
     {
-      "title": "Nvidia accelerates equity payouts and grants two-year stock awards to stem staff departures",
-      "summary": "Nvidia had previously pledged to accelerate the rollout of a separate, regular round of employee equity grants, moving the distribution schedule forward from March 2027 to December of this year.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/nvidia-accelerates-equity-payouts-and-grants-two-year-stock-awards-to-stem-staff-departures-571161-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-04T02:12:08.000Z"
-    },
-    {
       "title": "Oil prices ease marginally as US supplies offer relief, but Middle East tensions keep markets nervous",
       "summary": "Oil prices remain stable as an influx of US crude eases market pressures. Despite worries about potential disruptions in Middle Eastern shipments, US stockpiles have surged. The US-Israeli tensions involving Iran further complicate global oil logistics.",
       "url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-ease-marginally-as-us-supplies-offer-relief-but-middle-east-tensions-keep-markets-nervous/articleshow/136437630.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-04T02:05:55.000Z"
-    },
-    {
-      "title": "RBI MPC Meeting 2026: Governor Sanjay Malhotra to announce policy decision at 10 AM",
-      "summary": "The MPC reviews inflation trends, economic growth, liquidity conditions and the broader domestic and global economic outlook before deciding whether to raise, lower or maintain interest rates",
-      "url": "https://www.businesstoday.in/latest/economy/story/rbi-mpc-meeting-2026-governor-sanjay-malhotra-to-announce-policy-decision-at-10-am-571153-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-04T02:00:05.000Z"
-    },
-    {
-      "title": "Quote of the Day by Anand Mahindra: 'Benchmarking is an ongoing exercise in any company that aspires for leadership'",
-      "summary": "The quote reflects on how material success and wealth alone cannot guarantee lasting happiness.",
-      "url": "https://www.businesstoday.in/india/story/quote-of-the-day-by-anand-mahindra-benchmarking-is-an-ongoing-exercise-in-any-company-that-aspires-for-leadership-571154-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-04T01:45:02.000Z"
-    },
-    {
-      "title": "Missing spares and undervalued engine deals trigger major ethics probe at Air India: Report",
-      "summary": "Initial findings have already uncovered major red flags. One internal probe revealed significant discrepancies between recorded and actual stocks of aircraft engineering spares and tools in the airline's warehouses.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/missing-spares-and-undervalued-engine-deals-trigger-major-ethics-probe-at-air-india-report-571158-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-04T01:34:53.000Z"
-    },
-    {
-      "title": "King-size bed, private bathtub! This Indian train's ticket price may shock you",
-      "summary": "India's Heritage Palace on Wheels offers a private bathtub, king-size bed and butler service. Explore its ₹16.07 lakh luxury suite package, royal Rajasthan route and booking details.",
-      "url": "https://www.businesstoday.in/latest/photo/king-size-bed-private-bathtub-this-indian-trains-ticket-price-may-shock-you-571015-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-04T01:15:02.000Z"
-    },
-    {
-      "title": "Suryakumar Yadav buys 1954 Dodge Power Wagon after MS Dhoni's advice: Features, makeover",
-      "summary": "Suryakumar Yadav buys a 1954 Dodge Power Wagon after MS Dhoni's advice. Explore its luxury makeover, Italian leather, G-Wagon-inspired interiors and unique personalised features.",
-      "url": "https://www.businesstoday.in/latest/photo/suryakumar-yadav-buys-1954-dodge-power-wagon-after-ms-dhonis-advice-features-makeover-571027-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-04T01:00:05.000Z"
-    },
-    {
-      "title": "15 tools, 6 heads, ₹3,129 price: What's special about boAt's travel trimmer?",
-      "summary": "boAt Slazer K100 Pro Travel Edition offers 15-in-1 grooming at ₹3,129, with six magnetic heads and 200-minute battery life. Explore its features, performance, review and safety tips.",
-      "url": "https://www.businesstoday.in/latest/photo/15-tools-6-heads-rs3129-price-whats-special-about-boats-travel-trimmer-571031-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-04T00:45:06.000Z"
-    },
-    {
-      "title": "India's top 10 most-watched web series revealed! The No. 1 show may surprise you",
-      "summary": "India's top 10 most-watched web series of 2026 revealed! Ormax rankings show Pritam and Pedro leading with 23.5 million viewers. Explore the biggest OTT hits across Netflix and more.",
-      "url": "https://www.businesstoday.in/latest/photo/indias-top-10-most-watched-web-series-revealed-the-no-1-show-may-surprise-you-571050-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-04T00:30:34.000Z"
-    },
-    {
-      "title": "Gold loans account for one-fourth of India's retail credit growth: Is the gold crash a warning for lenders?",
-      "summary": "According to Reserve Bank of India (RBI) data, retail credit expanded by Rs 15.31 lakh crore between October 2025 and October 2026. Of this, gold loans accounted for Rs 3.96 lakh crore.",
-      "url": "https://www.businesstoday.in/latest/economy/story/gold-loans-account-for-one-fourth-of-indias-retail-credit-growth-is-the-gold-crash-a-warning-for-lenders-571155-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-04T00:15:04.000Z"
     },
     {
       "title": "19 state power utilities gear up for public floats",
@@ -343,38 +375,6 @@
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-03T20:42:10.000Z"
-    },
-    {
-      "title": "Pursue mediation: HC to divided TVS family",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/pursue-mediation-hc-to-divided-tvs-family/articleshow/136434007.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-03T20:31:07.000Z"
-    },
-    {
-      "title": "Anthropic to set up first applied AI lab in India",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/anthropic-to-set-up-first-applied-ai-lab-in-india/articleshow/136433985.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-03T20:24:43.000Z"
-    },
-    {
-      "title": "RBI sets Rs 50k crore asset base for SFBs to acquire universal status",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-sets-rs-50k-crore-asset-base-for-sfbs-to-acquire-universal-status/articleshow/136433955.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-12-03T20:19:01.000Z"
-    },
-    {
-      "title": "Flipkart puts fin veteran Rohit Bhagat in driver's seat",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/flipkart-puts-fin-veteran-rohit-bhagat-in-drivers-seat/articleshow/136433915.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-03T20:15:24.000Z"
     }
   ]
 }
