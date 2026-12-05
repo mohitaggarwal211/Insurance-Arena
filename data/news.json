@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T18:51:17.820Z",
+  "lastUpdated": "2026-12-05T21:10:12.953Z",
   "articlesCount": 40,
   "sourcesOk": 5,
   "sourcesTotal": 9,
@@ -57,6 +57,22 @@
   ],
   "articles": [
     {
+      "title": "As PM Modi heads to Canada, its minister says trade deal with India very close",
+      "summary": "Trade negotiations between Canada and India have progressed significantly, with optimism for finalization in the near future. Prime Minister Modi's upcoming visit to Canada emphasizes the importance of this trade deal.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/with-us-we-were-close-to-deal-but-had-to-walk-away-with-india-energy-is-different-canadian-trade-minister-maninder-sidhu/articleshow/136488742.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-05T19:17:44.000Z"
+    },
+    {
+      "title": "SpiceJet’s vacant slots may not cool airfares",
+      "summary": "SpiceJet has temporarily allocated its flights and slots to other airlines but may not reduce high airfares. Airlines are facing steep operational costs primarily due to rising jet fuel prices amid global tensions.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/spicejets-vacant-slots-may-not-cool-airfares/articleshow/136488558.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-05T18:55:56.000Z"
+    },
+    {
       "title": "FM says banks need to give space to borrowers to repay gold loans",
       "summary": "Underlines that gold is a sentiment and a sacred possession; people borrowed against gold as they needed additional money",
       "url": "https://www.businesstoday.in/latest/corporate/story/fm-says-banks-need-to-give-space-to-borrowers-to-repay-gold-loans-571449-2026-12-05?utm_source=rssfeed",
@@ -95,6 +111,14 @@
       "source": "Business Today",
       "category": "markets",
       "publishedAt": "2026-12-05T12:50:46.000Z"
+    },
+    {
+      "title": "Tata Trusts dispute: Why Noel Tata's Zoroastrian faith is under question",
+      "summary": "Tata Trusts have addressed accusations questioning the eligibility of Noel Tata due to his religious beliefs. Former trustee Mehli Mistry underlines the necessity of following the stipulations outlined in the trust deed, which requires trustees to practice the…",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/tata-trusts-dispute-why-noel-tatas-zoroastrian-faith-is-under-question-by-mehli-mistry/articleshow/136478560.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-05T11:58:15.000Z"
     },
     {
       "title": "Tata Sons boardroom row: ‘Parsi elders can play a role’, FM Sitharaman warns of damage to Tata brand",
@@ -351,30 +375,6 @@
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-04T10:02:43.000Z"
-    },
-    {
-      "title": "Tata Sons row: RBI highlights benefits of listing, says it will improve resilience",
-      "summary": "RBI Governor Sanjay Malhotra highlighted the critical need for enforcing listing regulations among non-banking financial companies. He stated that listing not only amplifies governance but also fortifies the financial resilience of firms.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-row-rbi-highlights-benefits-of-listing-says-it-will-improve-resilience-strength/articleshow/136447262.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-12-04T09:24:51.000Z"
-    },
-    {
-      "title": "SpiceJet crisis deepens: Not a single scheduled flight on Thursday, uncertainty continues today",
-      "summary": "With just six aircraft currently operational, SpiceJet has been grappling with considerable financial and operational difficulties in recent weeks.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/spicejet-cancellation-crisis-after-no-flights-on-thursday-scheduled-operations-remain-uncertain-today/articleshow/136445407.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-04T08:00:54.000Z"
-    },
-    {
-      "title": "RBI rolls out 4 measures to boost foreign investment in India",
-      "summary": "The Reserve Bank of India has taken significant steps to boost foreign investment by streamlining procedures and improving access to its financial markets.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/four-changes-fewer-hurdles-rbi-guv-sanjay-malhotra-rolls-out-measures-to-boost-foreign-investment-in-india/articleshow/136442288.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-12-04T06:01:18.000Z"
     }
   ]
 }
