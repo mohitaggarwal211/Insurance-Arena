@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T08:36:32.500Z",
+  "lastUpdated": "2026-12-06T09:01:03.895Z",
   "articlesCount": 40,
   "sourcesOk": 5,
   "sourcesTotal": 9,
@@ -56,6 +56,22 @@
     }
   ],
   "articles": [
+    {
+      "title": "Adani Ports adds 17th domestic port, to acquire Karanja Terminal for Rs 682 crore",
+      "summary": "Adani Ports plans to invest more than Rs 2,000 crore over the next 10 years to develop Karanja into a modern port facility and double its cargo handling capacity to 10 million metric tonnes",
+      "url": "https://www.businesstoday.in/latest/corporate/story/adani-ports-adds-17th-domestic-port-to-acquire-karanja-terminal-for-rs-682-crore-571484-2026-12-06?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-06T08:41:19.000Z"
+    },
+    {
+      "title": "SpiceJet posts ₹697.65 crore Q4 loss as West Asia conflict and fuel costs hit operations",
+      "summary": "To strengthen its balance sheet and restore capacity, SpiceJet's Board approved a proposal on November 18, 2026, to raise up to ₹5,500 crore through one or more permitted routes, subject to shareholder and regulatory approvals.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/spicejet-posts-rs697-65-crore-q4-loss-as-west-asia-conflict-and-fuel-costs-hit-operations-571483-2026-12-06?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-06T08:29:20.000Z"
+    },
     {
       "title": "FPIs pump Rs 12,733 crore into Indian stocks in first four days of December",
       "summary": "In a surprising turn of events, foreign investors are ramping up their stakes in Indian equities, reversing the trend of significant withdrawals seen earlier this year.",
@@ -359,22 +375,6 @@
       "source": "Business Today",
       "category": "markets",
       "publishedAt": "2026-12-05T00:15:04.000Z"
-    },
-    {
-      "title": "SpiceJet plans to suspend scheduled flights from Dec 5-10, eyes resumption on December 11",
-      "summary": "SpiceJet has approached the government seeking permission to temporarily suspend scheduled flight operations for six days amid mounting financial and operational challenges. The airline plans to continue operating charter flights during this period.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/spicejet-plans-to-suspend-scheduled-flights-from-december-5-10-eyes-resumption-on-december-11-571403-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-04T15:58:09.000Z"
-    },
-    {
-      "title": "CBI files chargesheet against Jet Airways, Naresh Goyal in Rs 4,085 crore bank fraud case",
-      "summary": "The CBI has filed a chargesheet against Jet Airways, founder Naresh Goyal and former CFO Amit Agarwal in an alleged Rs 4,085 crore bank fraud case. The agency has alleged diversion of borrowed funds and irregular related-party transactions involving six lenders.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/cbi-files-chargesheet-against-jet-airways-naresh-goyal-in-rs-4085-crore-bank-fraud-case-571401-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-04T15:32:01.000Z"
     }
   ]
 }
