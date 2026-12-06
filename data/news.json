@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T21:10:12.953Z",
+  "lastUpdated": "2026-12-06T08:36:32.500Z",
   "articlesCount": 40,
   "sourcesOk": 5,
   "sourcesTotal": 9,
@@ -56,6 +56,94 @@
     }
   ],
   "articles": [
+    {
+      "title": "FPIs pump Rs 12,733 crore into Indian stocks in first four days of December",
+      "summary": "In a surprising turn of events, foreign investors are ramping up their stakes in Indian equities, reversing the trend of significant withdrawals seen earlier this year.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/fpis-pump-rs-12733-crore-into-indian-stocks-in-first-four-days-of-december/articleshow/136496109.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-06T08:26:55.000Z"
+    },
+    {
+      "title": "From take-off to shutdown: 11 Indian airlines that failed to stay airborne in 10 years",
+      "summary": "India's aviation market has seen the exit of at least 11 airlines over the past decade. Many of these airlines were regional carriers that could not maintain operations. Budget carrier SpiceJet is the latest to suspend its services, following the path of Jet Airways and Go Air.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/from-take-off-to-shutdown-11-indian-airlines-that-failed-to-stay-airborne-in-10-years/articleshow/136495236.cms",
+      "source": "Times of India Business",
+      "category": "regulatory",
+      "publishedAt": "2026-12-06T07:28:06.000Z"
+    },
+    {
+      "title": "IPO calendar heats up: Seven companies set to raise nearly Rs 6,000 crore next week",
+      "summary": "This week, the IPO market buzzes with activity as seven companies, including InCred Holdings and Veritas Finance, prepare to launch their offerings, aiming to raise an impressive Rs 6,000 crore.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/ipo-calendar-heats-up-seven-companies-set-to-raise-nearly-rs-6000-crore-next-week/articleshow/136495128.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-06T07:12:50.000Z"
+    },
+    {
+      "title": "SpiceJet posts Rs 705 crore loss in March quarter; auditor flags survival concerns",
+      "summary": "In FY26, SpiceJet has incurred a staggering standalone annual loss of Rs 1,842.76 crore, prompting serious concerns for its future viability.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/turbulence-for-spicejet-airline-posts-rs-705-crore-march-quarter-loss-auditor-flags-survival-concerns/articleshow/136494957.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-06T06:51:42.000Z"
+    },
+    {
+      "title": "Quote of the Day by Mukesh Ambani: 'If you are clear about your goal, and you know how to use technology, then you will achieve your North Star'",
+      "summary": "Under his leadership, RIL has grown into India’s largest private-sector conglomerate, with interests spanning energy, petrochemicals, retail and telecommunications.",
+      "url": "https://www.businesstoday.in/india/story/quote-of-the-day-by-mukesh-ambani-if-you-are-clear-about-your-goal-and-you-know-how-to-use-technology-then-you-will-achieve-your-north-star-571454-2026-12-06?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-06T02:00:06.000Z"
+    },
+    {
+      "title": "LG CLOiD bipedal home robot to debut at CES 2027: Features, AI technology and launch date",
+      "summary": "LG's two-legged CLOiD humanoid robot debuts at CES 2027 on January 5. Explore its AI technology, potential household chores, human-like design, features and unconfirmed launch plans.",
+      "url": "https://www.businesstoday.in/latest/photo/lg-cloid-bipedal-home-robot-to-debut-at-ces-2027-features-ai-technology-and-launch-date-571346-2026-12-06?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-06T01:00:03.000Z"
+    },
+    {
+      "title": "₹6.70 lakh Kawasaki KLE500 S launched! Why it's ₹1.81 lakh costlier than Himalayan 750",
+      "summary": "Kawasaki KLE500 S launched in India at ₹6.70 lakh, ₹1.81 lakh above Himalayan 750. Explore its 451cc twin-cylinder engine, 52PS power, off-road features, suspension and touring setup.",
+      "url": "https://www.businesstoday.in/latest/photo/rs6-70-lakh-kawasaki-kle500-s-launched-why-its-rs1-81-lakh-costlier-than-himalayan-750-571347-2026-12-06?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-06T00:45:03.000Z"
+    },
+    {
+      "title": "Xiaomi 18 Pro India launch confirmed for 2027: 200MP cameras, battery, features and price",
+      "summary": "Xiaomi 18 Pro is set for India in 2027 with dual 200MP Leica cameras, a rear display and powerful Snapdragon chip. Explore its battery options, features, expected price and launch date.",
+      "url": "https://www.businesstoday.in/latest/photo/xiaomi-18-pro-india-launch-confirmed-for-2027-200mp-cameras-battery-features-and-price-571339-2026-12-06?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-06T00:30:07.000Z"
+    },
+    {
+      "title": "Unreleased OpenAI, Anthropic AI models uncover weaknesses in encryption systems",
+      "summary": "OpenAI and Anthropic have discovered weaknesses in encryption systems through their advanced AI models, raising security concerns. These vulnerabilities could potentially affect online services such as banking and private messaging.",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/unreleased-openai-anthropic-ai-models-uncover-weaknesses-in-encryption-systems-raising-security-concerns/articleshow/136491392.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-05T23:23:58.000Z"
+    },
+    {
+      "title": "‘Talking to UK chancellor to fix Scotch issue’: Sitharaman",
+      "summary": "FM Sitharaman recently held talks with UK Chancellor John Healey regarding tariff issues on bulk Scotch whisky. The current import tariff stands at 150% due to a tariff code exclusion in the trade deal.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/talking-to-uk-chancellor-to-fix-scotch-issue-sitharaman/articleshow/136489304.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-05T21:24:29.000Z"
+    },
+    {
+      "title": "Parsi elders, business leaders should help resolve Tata dispute: Nirmala Sitharaman",
+      "summary": "Finance minister Nirmala Sitharaman insists on resolving the Tata group dispute without public confrontation. Elders from the Parsi community and corporate leaders are encouraged to mediate the situation.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/parsi-elders-business-leaders-should-help-resolve-tata-dispute-fm-nirmala-sitharaman/articleshow/136489245.cms",
+      "source": "Times of India Business",
+      "category": "regulatory",
+      "publishedAt": "2026-12-05T21:01:46.000Z"
+    },
     {
       "title": "As PM Modi heads to Canada, its minister says trade deal with India very close",
       "summary": "Trade negotiations between Canada and India have progressed significantly, with optimism for finalization in the near future. Prime Minister Modi's upcoming visit to Canada emphasizes the importance of this trade deal.",
@@ -241,22 +329,6 @@
       "publishedAt": "2026-12-05T01:19:58.000Z"
     },
     {
-      "title": "‘RBI will enforce listing of upper-layer NBFCs’",
-      "summary": "RBI is enforcing listing requirements for upper-layer Non-Banking Financial Companies to promote better governance and financial stability. Governor Sanjay Malhotra emphasized that the rules apply to all entities classified under the upper layer.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-will-enforce-listing-of-upper-layer-nbfcs/articleshow/136468533.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-12-05T01:12:56.000Z"
-    },
-    {
-      "title": "No systemic stress on gold loans, auction last resort: RBI",
-      "summary": "RBI governor Sanjay Malhotra emphasized that lenders should consider selling pledged gold jewellery a last resort. He indicated that overall asset quality in the gold loan sector remains strong among banks.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/no-systemic-stress-on-gold-loans-auction-last-resort-rbi/articleshow/136468509.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-12-05T01:09:05.000Z"
-    },
-    {
       "title": "Best smartphones under ₹10,000 in December 2026: Lava, itel, Ai+ prices and features",
       "summary": "Compare the best budget smartphones under ₹10,000 in December 2026, including Lava Bold N4 Lite, itel Zeno 300, Ai+ Pulse 1, and BOLTT EVO prices, specs, and key trade-offs.",
       "url": "https://www.businesstoday.in/latest/photo/best-smartphones-under-rs10000-in-december-2026-lava-itel-ai-prices-and-features-571342-2026-12-05?utm_source=rssfeed",
@@ -289,30 +361,6 @@
       "publishedAt": "2026-12-05T00:15:04.000Z"
     },
     {
-      "title": "EMIs to rise as RBI ups repo rate 50 bps, biggest increase in 4 years",
-      "summary": "Reserve Bank of India raised the repo rate by 50 basis points to 6% to address rising inflation concerns. The committee revised its year-end GDP growth forecast for FY27 to 7.5% due to resilient consumption patterns.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/emis-to-rise-as-rbi-ups-repo-rate-50-bps-biggest-increase-in-4-years/articleshow/136465716.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-12-04T21:48:37.000Z"
-    },
-    {
-      "title": "SpiceJet flights paused; other desi carriers to get slots, Dubai rights",
-      "summary": "SpiceJet has formally paused its scheduled flights due to financial troubles and will operate only charters temporarily. The airline is seeking recapitalisation to resume regular services by December 11, 2026.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/spicejet-flights-paused-other-desi-carriers-to-get-slots-dubai-rights/articleshow/136465422.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-04T21:07:32.000Z"
-    },
-    {
-      "title": "Wall Street mixed as Nvidia sinks nearly 8%, AI stocks face fresh selling pressure",
-      "summary": "On Wall Street, a mixed bag of results emerged from major indexes, with the Nasdaq taking a noticeable hit due to heightened selling activity. Nvidia's stock faltered sharply amid fears related to its regulatory filing delays and doubts about AI market profits.",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/wall-street-mixed-as-nvidia-sinks-nearly-8-ai-stocks-face-fresh-selling-pressure/articleshow/136460649.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-12-04T17:12:22.000Z"
-    },
-    {
       "title": "SpiceJet plans to suspend scheduled flights from Dec 5-10, eyes resumption on December 11",
       "summary": "SpiceJet has approached the government seeking permission to temporarily suspend scheduled flight operations for six days amid mounting financial and operational challenges. The airline plans to continue operating charter flights during this period.",
       "url": "https://www.businesstoday.in/latest/corporate/story/spicejet-plans-to-suspend-scheduled-flights-from-december-5-10-eyes-resumption-on-december-11-571403-2026-12-04?utm_source=rssfeed",
@@ -327,54 +375,6 @@
       "source": "Business Today",
       "category": "markets",
       "publishedAt": "2026-12-04T15:32:01.000Z"
-    },
-    {
-      "title": "Gold loan auctions: Muthoot Finance says it is giving borrowers more time to repay loans",
-      "summary": "Muthoot Finance has said it is giving gold loan borrowers more time to regularise repayments before resorting to auctions of pledged jewellery.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/gold-loan-auctions-muthoot-finance-says-it-is-giving-borrowers-more-time-to-repay-loans-571387-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-04T14:00:02.000Z"
-    },
-    {
-      "title": "NBFCs brace for tough time as repo rate hike to push borrowing costs upwards",
-      "summary": "RBI's monetary policy committee on Friday raised the benchmark repo rate by 50 bps to 6% from 5.50%.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/nbfcs-brace-for-tough-time-as-repo-rate-hike-to-push-borrowing-costs-upwards-571384-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-04T13:21:30.000Z"
-    },
-    {
-      "title": "Borrowers beware: RBI just raised repo rate by 50 bps and there could be more coming",
-      "summary": "Food prices are likely to keep inflation under pressure and therefore several analysts feel the MPC could raise the repo rate by another 25-50 basis points.",
-      "url": "https://www.businesstoday.in/latest/economy/story/borrowers-beware-rbi-just-raised-repo-rate-by-50-bps-and-there-could-be-more-coming-571369-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-04T12:20:25.000Z"
-    },
-    {
-      "title": "RBI rate hike cycle: SBI sees repo rate peaking at 6%, Morgan Stanley bets on 6.5% by April 2027",
-      "summary": "Has the RBI reached the end of its rate hike cycle? While SBI Research sees limited scope for further tightening beyond 6%, Morgan Stanley expects persistent inflation to push the repo rate to 6.5% by April 2027.",
-      "url": "https://www.businesstoday.in/latest/economy/story/rbi-rate-hike-cycle-sbi-sees-repo-rate-peaking-at-6-morgan-stanley-bets-on-6-5-by-april-2027-571367-2026-12-04?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-04T12:05:50.000Z"
-    },
-    {
-      "title": "Plastic notes from April next year? What RBI governor Malhotra said",
-      "summary": "The Reserve Bank of India has set its sights on rolling out polymer currency notes within the upcoming fiscal year. Governor Sanjay Malhotra revealed that significant progress is being made in this endeavor.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/plastic-notes-from-next-fiscal-year-rbi-targets-april-launch-says-governor-malhotra/articleshow/136450056.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-12-04T10:52:54.000Z"
-    },
-    {
-      "title": "Steel shines, aluminium struggles: What is happening in the metal market?",
-      "summary": "India's steel market is poised for growth as domestic prices rise and conversion spreads improve. Conversely, aluminium firms are bracing for challenges due to decreasing prices and rising production costs.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/steel-shines-aluminium-struggles-what-is-happening-in-the-metal-market/articleshow/136445258.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-04T10:02:43.000Z"
     }
   ]
 }
