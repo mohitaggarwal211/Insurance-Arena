@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T09:31:40.618Z",
+  "lastUpdated": "2026-12-07T10:01:04.104Z",
   "articlesCount": 40,
   "sourcesOk": 5,
   "sourcesTotal": 9,
@@ -56,6 +56,22 @@
     }
   ],
   "articles": [
+    {
+      "title": "How two Indian brothers built an oil empire in Nigeria after $1.5bn fraud case",
+      "summary": "An oil company founded by Indian brothers Nitin and Chetan Sandesara, once accused of a $1.5 billion bank fraud, is expanding its footprint in Nigeria. Sterling Oil has acquired a 5% stake in an oil joint venture previously held by Eni and a 14% interest in Seplat Energy.",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/how-two-indian-brothers-built-an-oil-empire-in-nigeria-after-1-5-billion-fraud-case/articleshow/136522362.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-07T09:46:00.000Z"
+    },
+    {
+      "title": "Adani Group to invest Rs 1 lakh crore in Telangana data centres over 5 years",
+      "summary": "The investment, which will be made through AdaniConneX, aims to create 1.5 gigawatts (GW) of data centre capacity in the state",
+      "url": "https://www.businesstoday.in/latest/corporate/story/adani-group-to-invest-rs-1-lakh-crore-in-telangana-data-centres-over-5-years-571632-2026-12-07?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-07T09:31:10.000Z"
+    },
     {
       "title": "Gold falls 30%, silver 61%: Is the rally over, and what should investors do?",
       "summary": "Gold and silver posted their strongest calendar-year gains on record last year, breaking previous highs. Gold’s rally was fuelled by mounting geopolitical tensions, purchases by central banks and a weakening dollar.",
@@ -257,14 +273,6 @@
       "publishedAt": "2026-12-07T00:30:07.000Z"
     },
     {
-      "title": "How far will RBI go? Banks divided on future rate action",
-      "summary": "RBI's recent repo rate increase has sparked divergent forecasts regarding future monetary policy adjustments. Economists predict terminal rates may range from 6% to 6.5% in upcoming months.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/how-far-will-rbi-go-banks-divided-on-future-rate-action/articleshow/136511586.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-12-07T00:18:11.000Z"
-    },
-    {
       "title": "Who is Aarti Gill? Here’s everything to know about Shark Tank India 6's new shark",
       "summary": "Shark Tank India Season 6’s new judge Aarti Gill went from facing 30 bank rejections while travelling on a Scooty to building OZiva, acquired by HUL for ₹1,088 crore.",
       "url": "https://www.businesstoday.in/latest/corporate/story/who-is-aarti-gill-heres-everything-to-know-about-shark-tank-india-6s-new-shark-571492-2026-12-06?utm_source=rssfeed",
@@ -367,14 +375,6 @@
       "source": "Business Today",
       "category": "markets",
       "publishedAt": "2026-12-05T12:50:46.000Z"
-    },
-    {
-      "title": "Tata Sons boardroom row: ‘Parsi elders can play a role’, FM Sitharaman warns of damage to Tata brand",
-      "summary": "Finance Minister Nirmala Sitharaman has urged Parsi elders and corporate leaders to help resolve the Tata Sons boardroom dispute amicably. She warned that a prolonged conflict over leadership and the proposed IPO could damage the Tata brand.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/tata-sons-boardroom-row-parsi-elders-can-play-a-role-fm-sitharaman-warns-of-damage-to-tata-brand-571437-2026-12-05?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-05T11:12:26.000Z"
     }
   ]
 }
