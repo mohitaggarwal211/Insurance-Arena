@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T11:57:46.784Z",
+  "lastUpdated": "2026-12-08T19:21:39.629Z",
   "articlesCount": 40,
   "sourcesOk": 5,
   "sourcesTotal": 9,
@@ -56,6 +56,30 @@
     }
   ],
   "articles": [
+    {
+      "title": "Razorpay crosses ₹16.16 lakh crore in payments in FY26",
+      "summary": "The fintech company crossed $100 billion in payment volume within nine years, has served 2.27 million businesses and reported a lower loss of ₹392 crore in FY26.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/razorpay-crosses-rs16-16-lakh-crore-in-payments-in-fy26-572012-2026-12-08?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-08T14:01:00.000Z"
+    },
+    {
+      "title": "RBI is bringing home gold reserves but not buying more: What explains the change?",
+      "summary": "In 2015, India had over 550 tonnes of gold reserves. Ten years later by 2025-end it had risen to 880.34 tonnes. That’s a 58% rise in 10 years. But in the last two years, particularly in 2026, the number has stabilised, with almost negligible increase in 2026.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-is-bringing-home-indias-gold-reserves-but-not-buying-more-what-explains-the-change-in-strategy/articleshow/136556796.cms",
+      "source": "Times of India Business",
+      "category": "regulatory",
+      "publishedAt": "2026-12-08T13:48:08.000Z"
+    },
+    {
+      "title": "Longer stock market hours could cost you money: The risks of 23-hour stock trading in India",
+      "summary": "Nasdaq has made the move to longer trading hours, igniting debates about whether Indian markets should follow suit. Presently, trading in India occurs between 9:15 AM and 3:30 PM.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/longer-stock-market-hours-could-cost-you-money-the-risks-of-india-following-wall-streets-23-hour-model/articleshow/136559627.cms",
+      "source": "Times of India Business",
+      "category": "regulatory",
+      "publishedAt": "2026-12-08T12:19:48.000Z"
+    },
     {
       "title": "Triumph cuts ₹1.16 lakh from Bonneville T100: But the price isn't its only surprise",
       "summary": "Triumph Bonneville T100 launches in India at ₹9.69 lakh, ₹1.16 lakh cheaper than before. The updated 900cc bike gets cornering ABS, traction control, new riding modes and LED lighting.",
@@ -233,14 +257,6 @@
       "publishedAt": "2026-12-08T08:36:38.000Z"
     },
     {
-      "title": "India's deeptech funding gap: This VC keeps 80% to double down on winners",
-      "summary": "The Rs 1,000-crore fund, with a Rs 200-crore greenshoe, will invest in deeptech ventures at TRL 3-5, while keeping most of its investable capital for follow-on bets.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/indias-deeptech-funding-gap-this-vc-keeps-80-to-double-down-on-winners-571817-2026-12-08?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-08T06:57:43.000Z"
-    },
-    {
       "title": "Gold price prediction today: Should you buy gold on dips? Check December 8, 2026 outlook",
       "summary": "Gold price prediction today: Spot gold extended last week’s sharp rally at the start of the week before losing its altitude as traders remain cautious ahead of the Fed’s monetary policy decision.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-where-are-gold-rates-headed-on-december-08-2026-and-in-the-near-term-mcx-gold-silver-prices/articleshow/136550378.cms",
@@ -359,22 +375,6 @@
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-07T18:28:10.000Z"
-    },
-    {
-      "title": "Accenture sacks Americas CEO John Walsh, names Manish Sharma as successor",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/accenture-sacks-americas-ceo-john-walsh-names-manish-sharma-as-successor/articleshow/136534963.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-07T16:10:14.000Z"
-    },
-    {
-      "title": "How two Indian brothers built an oil empire in Nigeria after $1.5bn fraud case",
-      "summary": "An oil company founded by Indian brothers Nitin and Chetan Sandesara, once accused of a $1.5 billion bank fraud, is expanding its footprint in Nigeria. Sterling Oil has acquired a 5% stake in an oil joint venture previously held by Eni and a 14% interest in Seplat Energy.",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/how-two-indian-brothers-built-an-oil-empire-in-nigeria-after-1-5-billion-fraud-case/articleshow/136522362.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-07T09:46:00.000Z"
     }
   ]
 }
