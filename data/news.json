@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T15:42:58.613Z",
+  "lastUpdated": "2026-12-13T02:09:08.624Z",
   "articlesCount": 40,
   "sourcesOk": 5,
   "sourcesTotal": 9,
@@ -56,6 +56,70 @@
     }
   ],
   "articles": [
+    {
+      "title": "RBI's draft NBFC ownership rules: Will tighter scrutiny apply equally to government, private investors?",
+      "summary": "The draft amendments to the RBI's NBFC (Acquisition of Shareholding or Control) Directions, 2026, seek to move beyond one-time regulatory approval towards continuous assessment of significant shareholders and entities exercising control over NBFCs.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbis-draft-nbfc-ownership-rules-will-tighter-scrutiny-apply-equally-to-government-private-investors-572931-2026-12-13?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-13T01:40:03.000Z"
+    },
+    {
+      "title": "Man finds another family in flat that he bought; Patna HC orders refund with 9% interest",
+      "summary": "A man purchased a 1,750-sq-ft flat with a covered parking space in 2012 from a reputed builder for Rs 42.71 lakh. The purchase was formalised through a registered sale deed.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/man-buys-a-flat-for-rs-42-71-lakh-in-2012-and-finances-it-through-home-loan-emis-but-when-he-goes-to-claim-possession-he-finds-another-family-living-there-with-sale-deed-of-2011-patna-hc-orders-builder-to-refund-money-with-9-interest/articleshow/136685441.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-13T01:31:00.000Z"
+    },
+    {
+      "title": "Volkswagen's cheapest car gets a makeover: Virtus facelift could bring a big surprise",
+      "summary": "Volkswagen Virtus facelift could bring a redesigned grille, new alloy wheels, an 8-speed automatic gearbox and upgraded digital features. Check expected price and launch details.",
+      "url": "https://www.businesstoday.in/auto/photo/volkswagens-cheapest-car-gets-a-makeover-virtus-facelift-could-bring-a-big-surprise-572646-2026-12-13?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-13T01:00:04.000Z"
+    },
+    {
+      "title": "Rupee to recover to Rs 90–92 against dollar by March 2027: What's driving SBI's optimism?",
+      "summary": "The currency outlook comes against the backdrop of moderating crude oil prices, expectations of softer US Treasury yields and growing concerns over the sustainability of American economic growth.",
+      "url": "https://www.businesstoday.in/latest/economy/story/rupee-to-recover-to-rs-90-92-against-dollar-by-march-2027-whats-driving-sbis-optimism-572927-2026-12-13?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-13T00:50:05.000Z"
+    },
+    {
+      "title": "110 kmph without diesel or electric wires? India's hydrogen train completes a major trial",
+      "summary": "India's hydrogen train reached 110 kmph in trials between Jind and Delhi. With 2,600-passenger capacity, water vapour exhaust and advanced safety features, here's what makes it unique.",
+      "url": "https://www.businesstoday.in/latest/photo/110-kmph-without-diesel-or-electric-wires-indias-hydrogen-train-completes-a-major-trial-572655-2026-12-13?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-13T00:45:04.000Z"
+    },
+    {
+      "title": "No screen on Earth can display these images fully: NASA's new telescope stuns astronomers",
+      "summary": "NASA's Nancy Grace Roman Space Telescope reveals stunning images of 2.5 million stars, distant galaxies and nebulae. Discover its powerful camera, cosmic discoveries and planet hunt.",
+      "url": "https://www.businesstoday.in/latest/world/photo/no-screen-on-earth-can-display-these-images-fully-nasas-new-telescope-stuns-astronomers-572670-2026-12-13?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-13T00:30:10.000Z"
+    },
+    {
+      "title": "Gold loan crisis: Lenders offer incentives to borrowers to pledge more jewellery as default risks rise",
+      "summary": "Gold loans typically have tenures of 10–12 months, with many borrowers repaying their outstanding dues at maturity. However, falling gold prices can trigger demands for additional collateral even before the repayment deadline.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/gold-loan-crisis-lenders-offer-incentives-to-borrowers-to-pledge-more-jewellery-as-default-risks-rise-572940-2026-12-13?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-12T23:15:02.000Z"
+    },
+    {
+      "title": "AI could put $12 trillion in economic value up for grabs by 2035: Report",
+      "summary": "McKinsey estimates AI could create or disrupt $12 trillion in value by 2035, with innovation driving much of the change. Less than 40 per cent may come from efficiency; new products and business models could contribute more.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/ai-could-put-12-trillion-in-economic-value-up-for-grabs-by-2035-report/articleshow/136687669.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-12T18:17:21.000Z"
+    },
     {
       "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
       "summary": "Smaller towns supplied nearly three-quarters of India’s frontline job opportunities last year, with their market share rising from 12% to 19% as metros declined. Delivery and driver postings grew 81% in smaller cities, versus 2% in metros.",
@@ -311,70 +375,6 @@
       "source": "Times of India Business",
       "category": "regulatory",
       "publishedAt": "2026-12-11T22:40:50.000Z"
-    },
-    {
-      "title": "Brent crude falls below $85 for first time since August: What it means for India's economy",
-      "summary": "Brent crude slipped below $85 a barrel for the first time since August, correcting nearly 35% from its 2026 peak amid easing geopolitical tensions and weakening global demand.",
-      "url": "https://www.businesstoday.in/latest/economy/story/brent-crude-falls-below-85-for-first-time-since-august-what-it-means-for-indias-economy-572703-2026-12-11?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-11T13:38:12.000Z"
-    },
-    {
-      "title": "Earbuds that record conversations from 16 feet away? Nothing's new gadget has a surprise",
-      "summary": "Nothing Ear (note) earbuds can record conversations from 16 feet away, offer AI-powered summaries and store 28 hours of audio. Priced at $199, they also come with a subscription catch.",
-      "url": "https://www.businesstoday.in/technology/photo/earbuds-that-record-conversations-from-16-feet-away-nothings-new-gadget-has-a-surprise-572348-2026-12-11?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-11T12:45:01.000Z"
-    },
-    {
-      "title": "Not Johnnie Walker or Jim Beam: How a Rs 570 Indian whisky became the world's best-selling brand",
-      "summary": "Priced at around Rs 570, Royal Stag outsold global whisky giants Johnnie Walker and Jim Beam, recording sales of 391 million bottles in 2025. Its success highlights the power of affordable pricing, aspirational branding and India's vast middle-class consumer market.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/not-johnnie-walker-or-jim-beam-how-a-rs-570-indian-whisky-became-the-worlds-best-selling-brand-572691-2026-12-11?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-11T12:31:27.000Z"
-    },
-    {
-      "title": "Two fighter pilots, one cabaret dancer: Ranbir and Vicky battle for Alia in Love & War",
-      "summary": "Ranbir Kapoor and Vicky Kaushal play rival fighter pilots competing for Alia Bhatt's love in Sanjay Leela Bhansali's Love & War. Explore the trailer, cast, story and release date.",
-      "url": "https://www.businesstoday.in/india/photo/two-fighter-pilots-one-cabaret-dancer-ranbir-and-vicky-battle-for-alia-in-love-war-572661-2026-12-11?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-11T11:45:02.000Z"
-    },
-    {
-      "title": "From $86 million to $4 billion: What India sells the Czech Republic, and the new target after Modi's visit",
-      "summary": "India and the Czech Republic became strategic partners on December 10. Trade is $4 billion. Doubling it by 2030 needs about 15% growth a year. Here are the numbers.",
-      "url": "https://www.businesstoday.in/latest/trends/photo/from-86-million-to-4-billion-what-india-sells-the-czech-republic-and-the-new-target-after-modis-visit-572675-2026-12-11?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "insurance",
-      "publishedAt": "2026-12-11T11:36:05.000Z"
-    },
-    {
-      "title": "People are standing for six days to win this car: Its price and mileage may surprise you",
-      "summary": "Contestants in Muzaffarpur, Bihar, stood for six days to win a Citroen Basalt SUV worth up to ₹16 lakh. Explore its price, 19.5 kmpl claimed mileage, features and safety rating.",
-      "url": "https://www.businesstoday.in/auto/photo/people-are-standing-for-six-days-to-win-this-car-its-price-and-mileage-may-surprise-you-572649-2026-12-11?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-11T11:35:19.000Z"
-    },
-    {
-      "title": "India to diversify crude oil imports in 2027 as demand set to rise: S&P Global",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/india-to-diversify-crude-oil-imports-in-2027-as-demand-set-to-rise-sp-global/articleshow/136653033.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-11T11:21:09.000Z"
-    },
-    {
-      "title": "Tata Sons listing: Sitharaman responds to Rahul Gandhi's 'you're next' warning",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-listing-sitharaman-responds-to-rahul-gandhis-youre-next-warning/articleshow/136649151.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-11T09:18:04.000Z"
     }
   ]
 }
