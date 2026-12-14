@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T02:05:22.522Z",
+  "lastUpdated": "2026-12-14T15:20:15.001Z",
   "articlesCount": 40,
   "sourcesOk": 5,
   "sourcesTotal": 9,
@@ -57,6 +57,286 @@
   ],
   "articles": [
     {
+      "title": "Kotak Bank says no customer data breach or financial loss after service disruption",
+      "summary": "Kotak Mahindra Bank restored banking services after suspending facilities amid activity detected in parts of its cloud infrastructure. The bank said monitoring systems detected the activity, prompting teams to investigate with its cloud provider and protect customers.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/kotak-mahindra-bank-says-no-customer-data-breach-or-financial-loss-after-service-disruption-services-restored/articleshow/136732311.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-14T14:59:11.000Z"
+    },
+    {
+      "title": "‘Our country needs airlines’: Govt wants SpiceJet to revive, will offer support",
+      "summary": "Aviation Minister K Rammohan Naidu said the government would support SpiceJet and wanted it to resume flights. He said India needs more airlines and authorities do not want any carrier to shut down.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/our-country-needs-airlines-government-wants-spicejet-to-revive-will-offer-support-says-aviation-minister/articleshow/136729140.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-14T14:17:33.000Z"
+    },
+    {
+      "title": "India-US likely to sign bilateral trade deal in Miami today: White House official",
+      "summary": "India and the US began negotiations for a bilateral trade agreement in February 2025, with the aim of increasing bilateral trade to $500 billion by 2030",
+      "url": "https://www.businesstoday.in/latest/economy/story/india-us-likely-to-sign-bilateral-trade-deal-in-miami-today-white-house-official-573232-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T14:08:38.000Z"
+    },
+    {
+      "title": "'Proud to build': Jeet Adani welcomes Sundar Pichai's remarks on $15 bn Vizag AI hub",
+      "summary": "In October 2025, Google announced an investment of $15 billion over five years to establish its first AI hub in India. The project is being developed in partnership with AdaniConneX",
+      "url": "https://www.businesstoday.in/latest/corporate/story/proud-to-build-jeet-adani-welcomes-sundar-pichais-remarks-on-15-bn-vizag-ai-hub-573212-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T12:52:19.000Z"
+    },
+    {
+      "title": "Myntra faces potential $535m penalty in India over alleged e-commerce rule violations",
+      "summary": "Myntra faced a penalty of up to $535 million in India over alleged rule violations. The Enforcement Directorate said Myntra used a staff-controlled company to sell goods directly to consumers.",
+      "url": "https://timesofindia.indiatimes.com/india/myntra-faces-potential-535-million-penalty-in-india-over-alleged-e-commerce-rule-violations-report/articleshow/136726939.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-14T12:44:42.000Z"
+    },
+    {
+      "title": "From onions to sugar: How India's retail inflation is burning a hole in your pocket",
+      "summary": "Beyond food, prices continued to rise across several parts of the consumer basket.",
+      "url": "https://www.businesstoday.in/latest/economy/story/from-onions-to-sugar-how-indias-retail-inflation-is-burning-a-hole-in-your-pocket-573209-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T12:41:14.000Z"
+    },
+    {
+      "title": "Forget Shimla and Manali! These 7 peaceful winter escapes near Delhi could surprise you",
+      "summary": "Escape crowded hill stations this December! Explore 7 peaceful winter getaways near Delhi, from Neemrana and Dhanaulti to Sattal, Kanatal and Bharatpur, with lakes, forts and forests.",
+      "url": "https://www.businesstoday.in/latest/photo/forget-shimla-and-manali-these-7-peaceful-winter-escapes-near-delhi-could-surprise-you-573202-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T12:20:27.000Z"
+    },
+    {
+      "title": "Just five stops, 12 minutes saved: Namo Bharat's new service comes without extra fare",
+      "summary": "Superfast Namo Bharat trains cut Delhi-Meerut travel time to around 50 minutes with just five stops, saving up to 12 minutes without extra fare. Check routes, timings and benefits.",
+      "url": "https://www.businesstoday.in/latest/photo/just-five-stops-12-minutes-saved-namo-bharats-new-service-comes-without-extra-fare-573192-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T12:07:29.000Z"
+    },
+    {
+      "title": "Man sells property, claims Rs 1.09 crore exemption but faces 200% penalty; what ITAT ruled",
+      "summary": "In one such case, a landlord who sold land for Rs 1.09 crore claimed income tax relief under Section 54F after investing in a residential property.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/a-landlord-in-mathura-sells-land-and-claims-section-54f-tax-exemption-on-rs-1-09-crore-capital-gains-despite-owning-3-other-properties-income-tax-department-imposes-200-penalty-but-itat-agra-cancels-it-after-finding-no-deliberate-misreporting/articleshow/136719726.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-14T12:05:02.000Z"
+    },
+    {
+      "title": "Planning a Vaishno Devi trip? Railways adds 10 special journeys between Delhi and Katra",
+      "summary": "Northern Railway will run 10 special Delhi-Katra journeys from December 18 to January 2 to manage the Christmas and New Year rush and provide more travel options for Vaishno Devi pilgrims.",
+      "url": "https://www.businesstoday.in/latest/photo/planning-a-vaishno-devi-trip-railways-adds-10-special-journeys-between-delhi-and-katra-573179-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T11:57:06.000Z"
+    },
+    {
+      "title": "Retail inflation hits 25-month high of 6.17% in November, onion prices jump 118%",
+      "summary": "Inflation remained higher in rural areas than in urban centres. Rural retail inflation increased to 6.74% in November from 6.63% in October, while urban inflation edged up to 5.46% from 5.42%",
+      "url": "https://www.businesstoday.in/latest/economy/story/retail-inflation-hits-25-month-high-of-6-17-in-november-onion-prices-jump-118-573182-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T11:46:43.000Z"
+    },
+    {
+      "title": "₹12.87 crore for a Phantom: India's most expensive cars on sale, ranked by ex-showroom price",
+      "summary": "The Rolls-Royce Phantom starts at ₹12.87 crore. Ferrari is booking the Purosangue at ₹7.59 crore, down from ₹10.50 crore, ahead of the India-EU FTA. Here is the ladder.",
+      "url": "https://www.businesstoday.in/auto/photo/rs12-87-crore-for-a-phantom-indias-most-expensive-cars-on-sale-ranked-by-ex-showroom-price-573178-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T11:22:11.000Z"
+    },
+    {
+      "title": "₹81,000 Samsung phone for ₹57,999? Galaxy S25 gets a massive price cut",
+      "summary": "Samsung Galaxy S25 is listed on Flipkart for ₹57,999, nearly ₹23,000 below launch price. Here's a look at its display, Snapdragon chip, cameras and seven-year software support.",
+      "url": "https://www.businesstoday.in/latest/photo/rs81000-samsung-phone-for-rs57999-galaxy-s25-gets-a-massive-price-cut-573171-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T11:00:05.000Z"
+    },
+    {
+      "title": "820 km on one charge: The 5 longest-range electric cars you can buy in India",
+      "summary": "The Mercedes EQS SUV 450 claims 820 km. Mahindra's BE 6 claims 708 km for a fifth of the price. We ranked India's top 5 EVs by range and price per km of range.",
+      "url": "https://www.businesstoday.in/latest/trends/photo/820-km-on-one-charge-the-5-longest-range-electric-cars-you-can-buy-in-india-573174-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T10:55:32.000Z"
+    },
+    {
+      "title": "India exports rise 10.2% in November, trade deficit widens to $33.54 billion",
+      "summary": "India's total exports of goods and services rose 10.22 per cent in November, while imports increased 41.54 per cent. The faster import growth widened the overall trade deficit to $33.54 billion, compared with $7.74 billion a year earlier.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/india-exports-rise-10-2-in-november-trade-deficit-widens-to-33-54-billion/articleshow/136725121.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-14T10:55:29.000Z"
+    },
+    {
+      "title": "1,469 km without refuelling: Hyundai's hydrogen SUV breaks Toyota's world record",
+      "summary": "Hyundai NEXO hydrogen SUV sets a Guinness World Record by travelling 1,469 km on a single hydrogen fill, beating Toyota Mirai's record. Explore its range, technology and India plans.",
+      "url": "https://www.businesstoday.in/auto/photo/1469-km-without-refuelling-hyundais-hydrogen-suv-breaks-toyotas-world-record-573105-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T10:54:02.000Z"
+    },
+    {
+      "title": "A smartphone with its own cooling fan! OnePlus Turbo 7 Pro packs unusual gaming technology",
+      "summary": "OnePlus Turbo 7 Pro is set to launch in China with a 185Hz gaming display, Snapdragon 8 Gen 5 chip and detachable cooling fan. Here’s what to expect from the upcoming phone.",
+      "url": "https://www.businesstoday.in/latest/photo/a-smartphone-with-its-own-cooling-fan-oneplus-turbo-7-pro-packs-unusual-gaming-technology-573169-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T10:37:18.000Z"
+    },
+    {
+      "title": "From petrol to Maggi: How much six everyday things cost in 2002, and what they cost now",
+      "summary": "Petrol and LPG in Delhi cost about four times what they did in 2002. Parle-G and Maggi held prices but shrank. The postcard has stayed at 50 paise since 1997.",
+      "url": "https://www.businesstoday.in/latest/trends/photo/from-petrol-to-maggi-how-much-six-everyday-things-cost-in-2002-and-what-they-cost-now-573168-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T10:36:16.000Z"
+    },
+    {
+      "title": "India's 10 highest-earning railway stations: How much revenue does each passenger generate?",
+      "summary": "New Delhi earned ₹3,337 crore in FY24 from 3.94 crore passengers. Howrah handled 6.13 crore and earned half that. We calculated revenue per passenger for 10 top stations.",
+      "url": "https://www.businesstoday.in/latest/trends/photo/indias-10-highest-earning-railway-stations-how-much-revenue-does-each-passenger-generate-573167-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T10:25:01.000Z"
+    },
+    {
+      "title": "Did you know it costs ₹1.11 to make a ₹1 coin? What India pays to mint every coin and print every note",
+      "summary": "A ₹1 coin cost ₹1.11 to mint. A ₹500 note costs ₹2.29 to print. We worked out what each coin and note costs as a share of its face value.",
+      "url": "https://www.businesstoday.in/latest/trends/photo/did-you-know-it-costs-rs1-11-to-make-a-rs1-coin-what-india-pays-to-mint-every-coin-and-print-every-note-573158-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T10:09:12.000Z"
+    },
+    {
+      "title": "India not keen on older refurbished Japanese bullet trains, eyes E10 series",
+      "summary": "The trains are expected to be ready for deployment in Japan by 2032, with their availability for India likely in 2034. They will also need to work with the European Train Control System Level 2, which is being installed on the corridor, as well as the Bharat T…",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/india-not-keen-on-japans-older-refurbished-e-3-e-5-bullet-trains-as-it-makes-its-own-high-speed-train-wants-latest-e10-series-for-mumbai-ahmedabad-corridor-even-if-deliveries-come-only-by-2034/articleshow/136719638.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-14T09:52:00.000Z"
+    },
+    {
+      "title": "Flight disruptions make last-minute travel costly; economy tickets hit Rs 90,000",
+      "summary": "IndiGo cancellations and regulatory scrutiny facing SpiceJet are disrupting last-minute domestic travel, leaving passengers with fewer choices and sharply higher fares. Economy tickets on Delhi–Chennai, Delhi–Mumbai and Delhi–Kolkata are listed between Rs 25,610 and Rs 28,356.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/flight-disruptions-make-last-minute-travel-costly-economy-domestic-tickets-hit-rs-90000/articleshow/136721968.cms",
+      "source": "Times of India Business",
+      "category": "regulatory",
+      "publishedAt": "2026-12-14T09:33:43.000Z"
+    },
+    {
+      "title": "64 km of driving from sunlight alone? Aptera's three-wheeled electric car has a surprise",
+      "summary": "Aptera's three-wheeled solar EV promises up to 644 km battery range and 64 km of daily solar-powered driving. Explore its 700W solar panels, futuristic design, price and features.",
+      "url": "https://www.businesstoday.in/auto/photo/64-km-of-driving-from-sunlight-alone-apteras-three-wheeled-electric-car-has-a-surprise-573115-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T08:38:34.000Z"
+    },
+    {
+      "title": "Roads, power and AI: How Azim Premji’s family office is reshaping its investment playbook",
+      "summary": "The pivot aligns with India’s expanding outlays on roads, power and energy assets, offering avenues for large pools of capital seeking steady, long-term returns and a cushion against technology stock swings.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/roads-power-and-ai-how-azim-premjis-family-office-is-reshaping-its-investment-playbook-573106-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T08:29:14.000Z"
+    },
+    {
+      "title": "Panchayat 5 cast fees: ₹1.5 crore for Sachiv Ji (Jitendra Kumar)? Guess how much Banrakas and others earned",
+      "summary": "Panchayat Season 5 cast fees reportedly range from ₹15 lakh to ₹1.5 crore. See what Jitendra Kumar, Neena Gupta, Banrakas, Kranti Devi and other Phulera stars earned.",
+      "url": "https://www.businesstoday.in/latest/photo/panchayat-5-cast-fees-rs1-5-crore-for-sachiv-ji-jitendra-kumar-guess-how-much-banrakas-and-others-earned-573103-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T08:17:20.000Z"
+    },
+    {
+      "title": "₹1 lakh cr Kalyani family feud: SC proposes former CJI as sole arbitrator. What Baba Kalyani said",
+      "summary": "A three-judge bench comprising Chief Justice of India Surya Kant and Justices Joymalya Bagchi and V Mohana floated the time-bound arbitration route after six rounds of mediation overseen by former Supreme Court judge Justice L Nageswara Rao failed to produce a settlement.",
+      "url": "https://www.businesstoday.in/india/story/rs1-lakh-cr-kalyani-family-feud-sc-proposes-former-cji-as-sole-arbitrator-what-baba-kalyani-said-573100-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T08:10:11.000Z"
+    },
+    {
+      "title": "Kotak Bank outage: UPI payment failed but money debited? Here's what you should do",
+      "summary": "Following scheduled maintenance announced for December 13, Kotak Mahindra Bank customers reported outages across UPI, ATM, net banking and mobile app services. Several transfers failed despite account debits.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/kotak-bank-outage-upi-payment-failed-but-money-debited-heres-what-you-should-do/articleshow/136718710.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-14T08:09:06.000Z"
+    },
+    {
+      "title": "JD(U) gets new national president as Nitish Kumar passes the baton to Sanjay Jha. Who is he?",
+      "summary": "The leadership transition has also brought attention to the possible future role of Nishant Kumar, Nitish Kumar's son, who is currently Bihar's Health Minister.",
+      "url": "https://www.businesstoday.in/latest/politics/story/jdu-gets-new-national-president-as-nitish-kumar-passes-the-baton-to-sanjay-jha-who-is-he-573054-2026-12-14?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-14T07:32:17.000Z"
+    },
+    {
+      "title": "Rupee rises 30 paise to 92.21; overseas investment hopes support currency",
+      "summary": "The rupee rose 30 paise to 92.21 per dollar Monday, extending its advance for a second session. Traders cited portfolio inflows, lower crude prices and better trade prospects, including Canada negotiations and a possible India-US pact, Anindya Banerjee said.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-rises-30-paise-to-92-21-against-dollar-extends-gains-for-second-session/articleshow/136716528.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-14T05:37:00.000Z"
+    },
+    {
+      "title": "Banks are raising interest rates on FDs; is this the right time to start an FD?",
+      "summary": "For savers across India, tighter bank funding could bring better returns on fixed deposits. Credit grew 20.3% year-on-year, outpacing deposit growth of 16.8%, while surplus liquidity fell.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/banks-are-raising-interest-rates-on-fixed-deposits-is-this-the-right-time-to-start-an-fd/articleshow/136714283.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-14T04:21:20.000Z"
+    },
+    {
+      "title": "Which are the top stocks to buy in December 14, 2026 week?",
+      "summary": "Stock market recommendations: Coforge, and EAAA India Alternatives are the top stocks that have been picked by Motilal Oswal Wealth Management Research as buy recommendations for the week starting December 14, 2026.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-14-2026-week-coforge-eaaa-india-alternatives-stocks-to-buy-today/articleshow/136714685.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-14T03:35:17.000Z"
+    },
+    {
+      "title": "Accenture drops IIT job picks; students receive emails saying hiring will not proceed",
+      "summary": "The decision has raised concerns because the students had already been informed by their respective institutes that they had been selected.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/accenture-drops-selected-iit-students-from-rs-22-23-lakh-jobs-without-giving-a-reason-suspected-assessment-malpractice-reportedly-under-scrutiny-as-institutes-seek-answers-after-students-receive-emails-saying-hiring-will-not-proceed/articleshow/136705741.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-14T03:31:00.000Z"
+    },
+    {
+      "title": "Kotak Bank hit by major outage: UPI, ATMs & all banking services down",
+      "summary": "Kotak Mahindra Bank customers faced disruptions Monday across mobile applications, net banking and UPI services. The bank confirmed technical issues affecting Net Banking, new app, Kotak 811 and UPI payments.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/kotak-bank-outage-net-banking-upi-and-mobile-apps-hit-what-customers-need-to-know/articleshow/136714560.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-14T03:28:10.000Z"
+    },
+    {
+      "title": "Stock market today: BSE Sensex plunges 200 points, Nifty50 trades near 25,900",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-stock-market-today-14-december-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news/liveblog/136713883.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-14T02:16:43.000Z"
+    },
+    {
+      "title": "Crude oil price today: Brent trades near $85 per barrel; what's the outlook",
+      "summary": "Despite Monday’s modest uptick, oil remained under pressure as rising stockpiles and ample global supply clouded the market. Brent and WTI lost over 7% during the week, reaching August lows.",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/crude-oil-price-today-brent-trades-near-85-per-barrel-whats-the-outlook/articleshow/136713257.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-14T01:44:51.000Z"
+    },
+    {
       "title": "How shedding Birla tag unlocked Svatantra IPO",
       "summary": "",
       "url": "https://timesofindia.indiatimes.com/business/india-business/how-shedding-birla-tag-unlocked-svatantra-ipo/articleshow/136713266.cms",
@@ -71,14 +351,6 @@
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-14T01:31:00.000Z"
-    },
-    {
-      "title": "PM Modi's visit to US to focus on trade ties, G-20 Leaders' Summit",
-      "summary": "Expected to give a fresh momentum to bilateral ties in sectors including trade, technology, defence, energy and space, all eyes on possible announcement of first tranche of trade deal",
-      "url": "https://www.businesstoday.in/latest/economy/story/pm-modi-visit-to-us-to-focus-on-trade-ties-g-20-leaders-summit-572977-2026-12-14?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-14T01:30:11.000Z"
     },
     {
       "title": "EU nod for 2 Gujarat ship recycling yards",
@@ -97,284 +369,12 @@
       "publishedAt": "2026-12-14T00:58:06.000Z"
     },
     {
-      "title": "BT Big Story: India's technology boom has yet to broaden its profit base",
-      "summary": "The technology sector's profits remain concentrated in one telecom infrastructure company. At the same time, electronics, defence, and specialised engineering are creating new opportunities",
-      "url": "https://www.businesstoday.in/latest/corporate/story/bt-big-story-indias-technology-boom-has-yet-to-broaden-its-profit-base-572981-2026-12-14?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-14T00:30:08.000Z"
-    },
-    {
       "title": "India’s 9th rating agency to begin operations",
       "summary": "",
       "url": "https://timesofindia.indiatimes.com/business/india-business/indias-9th-rating-agency-to-begin-operations/articleshow/136712332.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-13T23:16:29.000Z"
-    },
-    {
-      "title": "Jewellery, garment exporters big gainers from Canada deal",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/jewellery-garment-exporters-big-gainers-from-canada-deal/articleshow/136712086.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-13T22:19:07.000Z"
-    },
-    {
-      "title": "Premji Invest looks to diversify, eyes infra play; commits Rs 1,000 crore to deeptech",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/premji-invest-looks-to-diversify-eyes-infra-play-commits-rs-1000-crore-to-deeptech/articleshow/136711221.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-13T22:09:24.000Z"
-    },
-    {
-      "title": "'Cut tariffs, allow imports': Naushad Forbes has a solution to PM Modi's quality concerns",
-      "summary": "\"I agree with the comment on the quality of products, and there is a very simple policy solution, which is the same one that I mentioned earlier: allow imports,\" says Naushad Forbes",
-      "url": "https://www.businesstoday.in/latest/economy/story/cut-tariffs-allow-imports-naushad-forbes-has-a-solution-to-pm-modis-quality-concerns-572975-2026-12-14?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-13T21:30:07.000Z"
-    },
-    {
-      "title": "'Mumbai more serious place for raising money than London': Sanjeev Sanyal says India's manufacturing is growing",
-      "summary": "'India is by some margin the second-largest steel producer in the world. India produces more steel than Japan and the US combined. That is also true incidentally of cement. There are many areas where India is a solid number two now,' says Sanjeev Sanyal",
-      "url": "https://www.businesstoday.in/latest/economy/story/mumbai-more-serious-place-for-raising-money-than-london-sanjeev-sanyal-says-indias-manufacturing-is-growing-572980-2026-12-13?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-13T16:07:52.000Z"
-    },
-    {
-      "title": "'Bring down business costs, outperform Vietnam': Amitabh Kant to states after India-Canada trade deal",
-      "summary": "This is India's moment to scale labour-intensive manufacturing, capture global markets and create quality jobs. States & Customs must move with speed and ambition, says Amitabh Kant",
-      "url": "https://www.businesstoday.in/latest/economy/story/bring-down-business-costs-outperform-mexico-and-vietnam-amitabh-kants-message-to-states-after-india-canada-trade-deal-572979-2026-12-13?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-13T15:09:33.000Z"
-    },
-    {
-      "title": "Opec+ production review, US-Iran ties among factors shaping oil outlook for 2027",
-      "summary": "Crude prices may remain under pressure next week as inventories rise and supply-surplus concerns weigh. Brent could test $82-$80 per barrel, while Strait of Hormuz escalation may reverse the decline.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/crude-oil-prices-may-remain-under-pressure-as-supply-surplus-concerns-outweigh-geopolitical-risks/articleshow/136702411.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-13T14:02:16.000Z"
-    },
-    {
-      "title": "How trade deal with Canada marks a milestone for India’s exports ambition",
-      "summary": "India-Canada trade deal finalised: The India-Canada Comprehensive Economic Partnership Agreement (CEPA) gives Indian exporters zero tariff or duty-free access to Canadian markets for almost 100% of exports. The deal is expected to be signed sometime in 2027.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/trade-deal-with-canada-how-will-india-benefit-from-free-trade-agreement-explained/articleshow/136701222.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-13T13:23:33.000Z"
-    },
-    {
-      "title": "'I wish we were more confident': Naushad Forbes on why India Inc is holding back investments",
-      "summary": "We are seeing investment, but that investment is patchy. It's not yet a broad-based thing. We have to be more confident about the country's future, says Naushad Forbes",
-      "url": "https://www.businesstoday.in/latest/economy/story/i-wish-we-were-more-confident-naushad-forbes-on-why-india-inc-is-holding-back-investments-572973-2026-12-13?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-13T13:20:04.000Z"
-    },
-    {
-      "title": "Rupee's rocky ride: RBI's currency measures over two years under governor Sanjay Malhotra",
-      "summary": "The rupee weakened during Sanjay Malhotra’s tenure despite repeated RBI measures to manage market pressure. The RBI used swaps and overseas deposit incentives to attract foreign currency and support liquidity.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/rupees-rocky-ride-rbis-currency-measures-over-two-years-under-governor-sanjay-malhotra/articleshow/136701175.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-12-13T12:55:29.000Z"
-    },
-    {
-      "title": "Stock market outlook: Inflation data, crude oil & FII flows to guide markets this week",
-      "summary": "Investors will monitor CPI and WPI inflation in India, crude prices, foreign flows and rupee movements this week. Markets will also assess European Central Bank and Bank of Japan policy decisions for implications for liquidity and currencies.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-inflation-data-crude-oil-and-fii-flows-to-guide-markets-this-week/articleshow/136700972.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-13T12:36:14.000Z"
-    },
-    {
-      "title": "India-Canada FTA: Textiles, auto components likely to gain most from tariff cuts",
-      "summary": "Tariff reductions under the proposed India-Canada agreement could benefit Indian clothing, textile made-ups and automobile component exporters.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/india-canada-trade-deal-textiles-auto-components-likely-to-gain-most-from-tariff-cuts-says-gtri/articleshow/136699089.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-12-13T10:46:29.000Z"
-    },
-    {
-      "title": "From textiles to automobiles: India-Canada CEPA opens up $550 bn market for Indian goods",
-      "summary": "Exports from textiles and apparels, gems and jewellery, leather, auto, auto components and pharma to benefit",
-      "url": "https://www.businesstoday.in/latest/economy/story/from-textiles-to-automobiles-india-canada-cepa-opens-up-550-bn-market-for-indian-goods-572968-2026-12-13?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-13T10:43:55.000Z"
-    },
-    {
-      "title": "Zero duty, golden gains: India-Canada trade deal to open $21.67 bn jewellery market for Indian exporters",
-      "summary": "The deal will give Indian exporters preferential, duty-free access to Canada's $21.67 billion gem and jewellery market, eliminating import duties of up to 9% on finished jewellery",
-      "url": "https://www.businesstoday.in/latest/economy/story/zero-duty-golden-gains-india-canada-trade-deal-to-open-21-67-bn-jewellery-market-exporters-eye-fivefold-growth-572963-2026-12-13?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-13T08:54:47.000Z"
-    },
-    {
-      "title": "From snacks to beverages: PepsiCo bets ₹5,700 crore on India to double business in 5 years",
-      "summary": "The investment commitment of up to ₹5,700 crore by 2030 will support manufacturing capacity, supply-chain infrastructure and expansion into regional markets.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/from-snacks-to-beverages-pepsico-bets-rs5700-crore-on-india-to-double-business-in-5-years-572958-2026-12-13?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-13T07:51:06.000Z"
-    },
-    {
-      "title": "Tata Trusts governance shakeup: Venu Srinivasan exits Sir Ratan Tata Trust after term expires",
-      "summary": "With Srinivasan's term concluded and SRTT's board reduced to three lifetime members, the leadership dynamics between the two flagship trusts remain closely watched ahead of Tata Sons' upcoming annual general meeting.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/tata-trusts-governance-shakeup-venu-srinivasan-exits-sir-ratan-tata-trust-after-term-expires-572957-2026-12-13?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-13T07:33:33.000Z"
-    },
-    {
-      "title": "RBI shredded 100 billion soiled notes in 5 years; could plastic notes cut waste?",
-      "summary": "The RBI expects longer-lasting polymer banknotes to offer some relief from frequent currency replacement, with a possible pilot beginning in April. If adopted, such notes could help reduce the frequency of banknote disposal over time.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-shredded-over-100-billion-soiled-banknotes-in-five-years-with-disposal-hitting-23-9-billion-in-fy25-now-plastic-notes-could-reduce-replacement-needs-as-india-explores-rs-10-and-rs-20-polymer-notes-from-april-2027/articleshow/136648056.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-12-13T05:31:00.000Z"
-    },
-    {
-      "title": "63-year old mother gifts flats to 3 daughters; HC cancels deeds over failure to care for her",
-      "summary": "The dispute involved a 63-year-old senior citizen widow who decided to distribute her inherited properties among her children after retirement. She received a monthly pension of Rs 40,000 after retiring from service.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/63-year-old-widowed-mother-gifts-apartments-to-3-daughters-but-alleges-they-failed-to-care-for-her-karnataka-high-court-upholds-cancellation-of-all-3-gift-deeds-ruling-that-her-rs-40000-monthly-pension-does-not-absolve-children-of-their-duty-to-maintain-her/articleshow/136687325.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-13T03:31:00.000Z"
-    },
-    {
-      "title": "Quote of the Day by Mukesh Ambani: 'I am a big believer that technology shapes mankind'",
-      "summary": "Under his leadership, RIL has grown into India’s largest private-sector conglomerate, with interests spanning energy, petrochemicals, retail and telecommunications.",
-      "url": "https://www.businesstoday.in/india/story/quote-of-the-day-by-mukesh-ambani-i-am-a-big-believer-that-technology-shapes-mankind-572885-2026-12-13?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-13T02:00:02.000Z"
-    },
-    {
-      "title": "RBI's draft NBFC ownership rules: Will tighter scrutiny apply equally to government, private investors?",
-      "summary": "The draft amendments to the RBI's NBFC (Acquisition of Shareholding or Control) Directions, 2026, seek to move beyond one-time regulatory approval towards continuous assessment of significant shareholders and entities exercising control over NBFCs.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/rbis-draft-nbfc-ownership-rules-will-tighter-scrutiny-apply-equally-to-government-private-investors-572931-2026-12-13?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-13T01:40:03.000Z"
-    },
-    {
-      "title": "Man finds another family in flat that he bought; Patna HC orders refund with 9% interest",
-      "summary": "A man purchased a 1,750-sq-ft flat with a covered parking space in 2012 from a reputed builder for Rs 42.71 lakh. The purchase was formalised through a registered sale deed.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/man-buys-a-flat-for-rs-42-71-lakh-in-2012-and-finances-it-through-home-loan-emis-but-when-he-goes-to-claim-possession-he-finds-another-family-living-there-with-sale-deed-of-2011-patna-hc-orders-builder-to-refund-money-with-9-interest/articleshow/136685441.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-13T01:31:00.000Z"
-    },
-    {
-      "title": "Volkswagen's cheapest car gets a makeover: Virtus facelift could bring a big surprise",
-      "summary": "Volkswagen Virtus facelift could bring a redesigned grille, new alloy wheels, an 8-speed automatic gearbox and upgraded digital features. Check expected price and launch details.",
-      "url": "https://www.businesstoday.in/auto/photo/volkswagens-cheapest-car-gets-a-makeover-virtus-facelift-could-bring-a-big-surprise-572646-2026-12-13?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-13T01:00:04.000Z"
-    },
-    {
-      "title": "Rupee to recover to ₹90-92 against dollar by March 2027: What's driving SBI's optimism?",
-      "summary": "The currency outlook comes against the backdrop of moderating crude oil prices, expectations of softer US Treasury yields and growing concerns over the sustainability of American economic growth.",
-      "url": "https://www.businesstoday.in/latest/economy/story/rupee-to-recover-to-rs-90-92-against-dollar-by-march-2027-whats-driving-sbis-optimism-572927-2026-12-13?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-13T00:50:05.000Z"
-    },
-    {
-      "title": "110 kmph without diesel or electric wires? India's hydrogen train completes a major trial",
-      "summary": "India's hydrogen train reached 110 kmph in trials between Jind and Delhi. With 2,600-passenger capacity, water vapour exhaust and advanced safety features, here's what makes it unique.",
-      "url": "https://www.businesstoday.in/latest/photo/110-kmph-without-diesel-or-electric-wires-indias-hydrogen-train-completes-a-major-trial-572655-2026-12-13?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-13T00:45:04.000Z"
-    },
-    {
-      "title": "No screen on Earth can display these images fully: NASA's new telescope stuns astronomers",
-      "summary": "NASA's Nancy Grace Roman Space Telescope reveals stunning images of 2.5 million stars, distant galaxies and nebulae. Discover its powerful camera, cosmic discoveries and planet hunt.",
-      "url": "https://www.businesstoday.in/latest/world/photo/no-screen-on-earth-can-display-these-images-fully-nasas-new-telescope-stuns-astronomers-572670-2026-12-13?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-13T00:30:10.000Z"
-    },
-    {
-      "title": "Gold loan crisis: Lenders offer incentives to borrowers to pledge more jewellery as default risks rise",
-      "summary": "Gold loans typically have tenures of 10–12 months, with many borrowers repaying their outstanding dues at maturity. However, falling gold prices can trigger demands for additional collateral even before the repayment deadline.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/gold-loan-crisis-lenders-offer-incentives-to-borrowers-to-pledge-more-jewellery-as-default-risks-rise-572940-2026-12-13?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-12T23:15:02.000Z"
-    },
-    {
-      "title": "AI could put $12 trillion in economic value up for grabs by 2035: Report",
-      "summary": "McKinsey estimates AI could create or disrupt $12 trillion in value by 2035, with innovation driving much of the change. Less than 40 per cent may come from efficiency; new products and business models could contribute more.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/ai-could-put-12-trillion-in-economic-value-up-for-grabs-by-2035-report/articleshow/136687669.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-12T18:17:21.000Z"
-    },
-    {
-      "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
-      "summary": "Smaller towns supplied nearly three-quarters of India’s frontline job opportunities last year, with their market share rising from 12% to 19% as metros declined. Delivery and driver postings grew 81% in smaller cities, versus 2% in metros.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/indias-frontline-hiring-shifts-beyond-big-metros-smaller-cities-account-for-75-of-new-jobs-report/articleshow/136682429.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-12T14:05:29.000Z"
-    },
-    {
-      "title": "OYO IPO: How much are Gauri Khan and Ashish Kacholia's shares worth at Rs 13 apiece?",
-      "summary": "As OYO parent PRISM launches its Rs 3,350-crore IPO, shares allotted to Gauri Khan and veteran investor Ashish Kacholia are valued at Rs 4.42 crore and Rs 35.71 crore, respectively, at the upper price band.",
-      "url": "https://www.businesstoday.in/markets/story/oyo-ipo-how-much-are-gauri-khan-and-ashish-kacholias-shares-worth-at-rs-13-apiece-572877-2026-12-12?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "insurance",
-      "publishedAt": "2026-12-12T13:48:28.000Z"
-    },
-    {
-      "title": "BT MindRush 2026: Hindalco MD sees decade-long metals boom as AI, electrification drive demand",
-      "summary": "Hindalco MD Satish Pai says India's resource advantages and rising domestic consumption put the country in a sweet spot to expand aluminium production and move up the value chain.",
-      "url": "https://www.businesstoday.in/mindrush-2026/story/bt-mindrush-2026-hindalco-md-sees-decade-long-metals-boom-as-ai-electrification-drive-demand-572880-2026-12-12?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-12T13:47:28.000Z"
-    },
-    {
-      "title": "The difficult business of succession: Why handing over the reins is no easy task",
-      "summary": "Leadership transitions test whether a business can outlast its founder. Naming a successor is only a start: companies need prepared leaders, clear authority and plans that reassure stakeholders.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/when-founders-step-aside-the-difficult-business-of-succession/articleshow/136680644.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-12T13:15:07.000Z"
-    },
-    {
-      "title": "When your PAN becomes their plan: How Indians are becoming unwitting faces of fraud",
-      "summary": "Cases across India showed how stolen Aadhaar and PAN details were used to obtain loans, register firms and open accounts. A delivery worker, potter and engineer discovered fraud after notices, loan demands and checks exposed transactions in their names.",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/when-your-pan-becomes-their-plan-how-indians-are-becoming-unwitting-faces-of-financial-fraud/articleshow/136678702.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-12T11:36:35.000Z"
-    },
-    {
-      "title": "BT Mindrush 2026: Indian businesses must move beyond resilience to focus on value creation, reinvention, says PwC India's Sanjeev Krishan",
-      "summary": "At Business Today's India's Best CEOs event in Mumbai, the PwC India Chairperson outlined three priorities for businesses in the coming decade: competing on value, building resilience through change, and continuously reinventing business models.",
-      "url": "https://www.businesstoday.in/mindrush-2026/story/indian-businesses-must-move-beyond-resilience-to-focus-on-value-creation-reinvention-pwc-indias-sanjeev-krishan-572817-2026-12-12?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-12T10:31:36.000Z"
-    },
-    {
-      "title": "Advance tax made simple: Who must pay, how to calculate it, deadlines and FAQs",
-      "summary": "Taxpayers whose estimated annual tax liability is at least Rs 10,000 after credits must pay advance tax, with the third installment due by December 15.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/advance-tax-made-simple-who-must-pay-how-to-calculate-it-deadlines-and-faqs/articleshow/136676991.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-12T10:00:40.000Z"
     }
   ]
 }
