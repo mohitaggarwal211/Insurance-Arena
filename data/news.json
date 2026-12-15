@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T14:34:33.234Z",
+  "lastUpdated": "2026-12-15T20:29:41.982Z",
   "articlesCount": 40,
   "sourcesOk": 5,
   "sourcesTotal": 9,
@@ -57,12 +57,76 @@
   ],
   "articles": [
     {
-      "title": "India, EU fail to agree on investment protection pact ahead of trade deal signing",
-      "summary": "India and the European Union delayed an investment protection pact over tax and arbitration differences. Disputes over taxation and arbitration prevented pact completion alongside the scheduled free trade deal signing.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/india-eu-fail-to-agree-on-investment-protection-pact-ahead-of-trade-deal-signing-report/articleshow/136761103.cms",
+      "title": "'Don't confuse possibilities as binding commitments': CEA clarifies India's $500 billion US purchase plan",
+      "summary": "The CEA says actual purchases would depend on price competitiveness and whether American products meet the required quality standards",
+      "url": "https://www.businesstoday.in/latest/economy/story/dont-confuse-possibilities-as-binding-commitments-cea-clarifies-indias-500-billion-us-purchase-plan-573573-2026-12-15?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-15T17:20:35.000Z"
+    },
+    {
+      "title": "HDFC Bank board reshuffle: Former World Bank CFO Anshula Kant, two others appointed as independent directors",
+      "summary": "HDFC Bank said its board had approved the appointments following recommendations from its Governance, Nomination and Remuneration Committee",
+      "url": "https://www.businesstoday.in/latest/corporate/story/hdfc-bank-board-reshuffle-former-world-bank-cfo-anshula-kant-two-others-appointed-as-independent-directors-573571-2026-12-15?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-15T16:53:13.000Z"
+    },
+    {
+      "title": "India-US FTA balances farm export opportunities with safeguards for sensitive sectors",
+      "summary": "India's trade framework protects farm and dairy sectors while seeking export opportunities for producers nationwide. Safeguards cover meat, poultry, cereals, millets, soymeal, maize, tobacco, fruits and imports arriving from abroad.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-interim-trade-deal-balances-farm-export-opportunities-with-safeguards-for-sensitive-sectors/articleshow/136765963.cms",
       "source": "Times of India Business",
       "category": "markets",
-      "publishedAt": "2026-12-15T13:50:02.000Z"
+      "publishedAt": "2026-12-15T16:46:55.000Z"
+    },
+    {
+      "title": "India-US FTA: FM says pact will open opportunities for MSMEs, farmers & exporters",
+      "summary": "India and the United States concluded interim trade agreement negotiations, which officials said would deepen economic ties and support exports.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-trade-deal-sitharaman-says-pact-will-open-opportunities-for-msmes-farmers-and-exporters/articleshow/136763835.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-15T15:46:32.000Z"
+    },
+    {
+      "title": "From milk, wheat to mangoes and spices: What India has kept out of the US trade deal",
+      "summary": "India has kept 26 broad product groups out of tariff concessions under the trade deal with the US. These include dairy products, wheat, rice, pulses, sugar, fruits, vegetables and spices",
+      "url": "https://www.businesstoday.in/latest/economy/story/from-milk-wheat-to-mangoes-and-spices-what-india-has-kept-out-of-the-us-trade-deal-573565-2026-12-15?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-15T15:40:57.000Z"
+    },
+    {
+      "title": "India has a sustained comparative advantage on tariffs vis-à-vis competitors through interim BTA",
+      "summary": "Commerce secretary says deal focussed on neutralising tariff disadvantage on Indian exports, $48 billion of India’s exports to the US to get preferential access",
+      "url": "https://www.businesstoday.in/latest/economy/story/india-has-a-sustained-comparative-advantage-on-tariffs-vis-a-vis-competitors-through-interim-bta-573557-2026-12-15?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-15T14:50:02.000Z"
+    },
+    {
+      "title": "'No element of fear in Indian industry': CII president welcomes US competition after India-US trade deal",
+      "summary": "CII President Ramakrishnan Mukundan says the agreement should not be viewed merely as a trade deal. It would also facilitate investment, capital flows, technology transfers and capability building.",
+      "url": "https://www.businesstoday.in/latest/economy/story/no-element-of-fear-in-indian-industry-cii-president-welcomes-us-competition-after-india-us-trade-deal-573548-2026-12-15?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-15T14:44:35.000Z"
+    },
+    {
+      "title": "'A major milestone': FM Sitharaman on India-US Interim Bilateral Trade Agreement",
+      "summary": "The Finance Minister also said closer cooperation between the two countries would create jobs, facilitate greater investments and promote innovation.",
+      "url": "https://www.businesstoday.in/latest/economy/story/a-major-milestone-fm-sitharaman-on-india-us-interim-bilateral-trade-agreement-573547-2026-12-15?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-15T14:33:32.000Z"
+    },
+    {
+      "title": "'Most boardrooms will now dust off investment plans': Anand Mahindra on India-US trade deal",
+      "summary": "Mahindra said the most significant takeaway from the announcement was the public commitment by the two leaders to move negotiations forward",
+      "url": "https://www.businesstoday.in/latest/economy/story/most-boardrooms-will-now-dust-off-investment-plans-anand-mahindra-on-india-us-trade-deal-573544-2026-12-15?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "insurance",
+      "publishedAt": "2026-12-15T14:17:45.000Z"
     },
     {
       "title": "115, 137, 158, then 194 biryanis a minute: how India's Swiggy orders grew, year by year",
@@ -201,68 +265,12 @@
       "publishedAt": "2026-12-15T10:46:59.000Z"
     },
     {
-      "title": "Vijay Diwas 2026: The five 'refugee relief' taxes that funded India's 1971 crisis",
-      "summary": "Before the 1971 victory, India taxed letters, train and air fares, newspapers and bills to pay for nearly 1 crore refugees. Here are the five levies and how long they ran.",
-      "url": "https://www.businesstoday.in/latest/trends/photo/vijay-diwas-2026-the-five-refugee-relief-taxes-that-funded-indias-1971-crisis-573478-2026-12-15?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-15T10:38:34.000Z"
-    },
-    {
-      "title": "India-US trade deal: When will it come into effect? Piyush Goyal spells out timeline",
-      "summary": "'Every detail of the deal, down to the last comma and full stop, has been finalised. The legal paperwork has also been completed,' says Piyush Goyal",
-      "url": "https://www.businesstoday.in/latest/economy/story/india-us-trade-deal-when-will-it-come-into-effect-piyush-goyal-spells-out-timeline-573474-2026-12-15?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-15T10:33:38.000Z"
-    },
-    {
-      "title": "Indians love buying gold, but not a single gold block auctioned in the last decade has started production. Why?",
-      "summary": "Despite auctioning 27 gold mining blocks since 2015, India continues to rely on imports for 98.5% of its gold requirements, with an annual import bill of nearly $72 billion.",
-      "url": "https://www.businesstoday.in/latest/economy/story/india-auctioned-27-gold-blocks-in-a-decade-but-not-one-has-started-production-heres-what-we-know-573457-2026-12-15?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-15T10:07:03.000Z"
-    },
-    {
       "title": "Farmers' interests fully protected in India-US FTA, says Shivraj; hits back at Rahul",
       "summary": "Shivraj Singh Chouhan said India’s interim trade agreement with the United States protected key agricultural products. He said dairy, poultry, wheat, rice, maize, soybeans, pulses and oilseeds received no tariff concessions.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/farmers-interests-fully-protected-in-india-us-trade-deal-says-shivraj-singh-chouhan-hits-back-at-rahul-gandhi/articleshow/136753935.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-15T10:06:57.000Z"
-    },
-    {
-      "title": "Reliance's genomics bet pays off. Now comes the bigger healthcare play",
-      "summary": "Five years after acquiring Strand Life Sciences, Reliance says the genomics company has more than doubled its revenue and turned EBITDA profitable.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/reliances-genomics-bet-pays-off-now-comes-the-bigger-healthcare-play-573447-2026-12-15?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-15T09:46:01.000Z"
-    },
-    {
-      "title": "'Pivotal moment': Kumar Mangalam Birla says India-US trade deal will boost India's global competitiveness",
-      "summary": "'This agreement lays a strong foundation for unlocking the full potential of this partnership as the two nations aspire to achieve $500 billion in bilateral trade by 2030, says Kumar Mangalam Birla",
-      "url": "https://www.businesstoday.in/latest/economy/story/pivotal-moment-kumar-mangalam-birla-says-india-us-trade-deal-will-boost-indias-global-competitiveness-573445-2026-12-15?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-15T09:40:52.000Z"
-    },
-    {
-      "title": "Karnataka at 7.84%, Delhi at 3.56%: Why inflation varies sharply across Indian states",
-      "summary": "India's retail inflation rose to 6.17% in November, but regional price pressures varied sharply, with Karnataka recording 7.84% against Delhi's 3.56%.",
-      "url": "https://www.businesstoday.in/latest/economy/story/karnataka-at-7-84-delhi-at-3-56-why-inflation-varies-sharply-across-indian-states-573432-2026-12-15?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-15T09:31:52.000Z"
-    },
-    {
-      "title": "India-US trade deal: How OYO's nearly 2,200 American hotels could benefit from deeper trade ties",
-      "summary": "The India-US trade deal could boost demand for corporate travel and extended-stay accommodation, benefiting OYO parent PRISM's nearly 2,200 American hotels. The development comes as the company's Rs 3,350 crore IPO has been fully subscribed.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/india-us-trade-deal-how-oyos-nearly-2200-american-hotels-could-benefit-from-deeper-trade-ties-573443-2026-12-15?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-15T09:31:22.000Z"
     },
     {
       "title": "Another blow to crisis-hit SpiceJet; Tribunal rejects plea to resume share trading",
@@ -367,14 +375,6 @@
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-14T23:14:52.000Z"
-    },
-    {
-      "title": "India-US interim trade deal signed after PM Modi, Trump’s bilateral meet at G20 Summit",
-      "summary": "US is India's largest trading partner. Merchandise trade between the two countries reached $149 billion in 2025, while their combined trade in goods and services was close to $250 billion.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-sign-historic-trade-deal-after-pm-modi-trump-meet-on-sidelines-of-g20-summit/articleshow/136733690.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-14T21:27:43.000Z"
     }
   ]
 }
