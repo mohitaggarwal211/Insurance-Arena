@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-18T13:41:07.918Z",
-  "articlesCount": 40,
+  "lastUpdated": "2026-12-18T16:25:45.391Z",
+  "articlesCount": 39,
   "sourcesOk": 5,
   "sourcesTotal": 9,
   "sourceStatus": [
@@ -41,7 +41,7 @@
     {
       "source": "Times of India Business",
       "status": "ok",
-      "articles": 20,
+      "articles": 19,
       "feedUsed": "https://timesofindia.indiatimes.com/rssfeeds/1898055.cms"
     },
     {
@@ -56,6 +56,38 @@
     }
   ],
   "articles": [
+    {
+      "title": "RBI clears Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank",
+      "summary": "IndusInd Bank said the banking regulator communicated its approval through a letter dated December 18, 2026, following an application submitted by Kotak Mahindra Bank.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-18T15:25:10.000Z"
+    },
+    {
+      "title": "Rate cuts off the table for now, no preset path for monetary policy: RBI Governor Sanjay Malhotra",
+      "summary": "According to the minutes of the Monetary Policy Committee (MPC) meeting released on Friday, Malhotra supported retaining the calibrated tightening stance as inflation is expected to remain above the central bank's 4% target throughout the forecast period.",
+      "url": "https://www.businesstoday.in/latest/economy/story/rate-cuts-off-the-table-for-now-no-preset-path-for-monetary-policy-rbi-governor-sanjay-malhotra-574459-2026-12-18?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-18T14:41:36.000Z"
+    },
+    {
+      "title": "Net direct tax collections rise 12.16% to Rs 19.07 lakh crore in FY27 so far",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/net-direct-tax-collections-rise-12-16-to-rs-19-07-lakh-crore-in-fy27-so-far/articleshow/136851945.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-18T13:52:12.000Z"
+    },
+    {
+      "title": "India-Canada trade deal: $250 billion investment commitment to create millions of jobs, says Piyush Goyal",
+      "summary": "The investment framework follows the EFTA model and allows India to take remedial measures, including withdrawing tariff concessions",
+      "url": "https://www.businesstoday.in/jobs/story/india-canada-trade-deal-250-billion-investment-commitment-to-create-millions-of-jobs-says-piyush-goyal-574430-2026-12-18?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-18T13:29:31.000Z"
+    },
     {
       "title": "IndiGo says not aware of Adani-Gangwal airline venture talks, clarifies it is not party to negotiations",
       "summary": "IndiGo has clarified that it is unaware of any negotiations between the Adani Group and its co-founder Rakesh Gangwal and is not party to discussions undertaken in his personal capacity.",
@@ -201,30 +233,6 @@
       "publishedAt": "2026-12-18T08:02:31.000Z"
     },
     {
-      "title": "IDBI Bank employees to hold dharna in Delhi on December 24 against disinvestment deal",
-      "summary": "IDBI Bank employees and officers will hold a dharna in New Delhi on December 24, demanding parliamentary scrutiny of the proposed privatisation. The ₹52,878 crore stake sale to Fairfax awaits RBI approval amid concerns over valuation, public ownership and employee interests.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/idbi-bank-employees-to-hold-dharna-in-delhi-on-december-24-against-disinvestment-deal-574300-2026-12-18?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-18T07:32:55.000Z"
-    },
-    {
-      "title": "Will India Inc step up to deliver on the trade deals? ‘We will only know when…,’ says Arvind Panagariya",
-      "summary": "Arvind Panagariya said that the government has delivered and now was the time for the industrialists to deliver.",
-      "url": "https://www.businesstoday.in/latest/economy/story/will-india-inc-step-up-to-deliver-on-the-trade-deals-we-will-only-know-when-says-arvind-panagariya-574211-2026-12-18?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-18T06:34:31.000Z"
-    },
-    {
-      "title": "Chinese imports in, blanket protectionism out: Civil servant on what’s concerning for the Indian industry",
-      "summary": "Tirumala Kaggundi, in his analysis, cautioned against judging import dependence solely through monetary values, as price movements can distort the picture.",
-      "url": "https://www.businesstoday.in/latest/economy/story/chinese-imports-in-blanket-protectionism-out-civil-servant-on-whats-concerning-for-the-indian-industry-574184-2026-12-18?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-18T05:26:55.000Z"
-    },
-    {
       "title": "Rupee rebounds to 92.15 against dollar on trade optimism, foreign inflows",
       "summary": "The rupee gained 12 paise to 92.15 against the US dollar in early Friday trading, recouping Thursday’s losses as traders anticipated stronger trade flows and renewed foreign-fund inflows. Its advance was capped by dollar strength, even as Brent crude slipped to $89.53 a barrel.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-rebounds-to-92-15-against-dollar-on-trade-optimism-foreign-inflows/articleshow/136839489.cms",
@@ -359,22 +367,6 @@
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-17T04:27:53.000Z"
-    },
-    {
-      "title": "‘Extinction-level event’: US Senate backs Chinese car ban until 2042 over threat to auto industry",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/extinction-level-event-us-senate-backs-chinese-car-ban-until-2042-over-threat-to-auto-industry/articleshow/136807550.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-17T03:03:50.000Z"
-    },
-    {
-      "title": "India-EU trade deal benefits India, what gets cheaper for you - top 10 points",
-      "summary": "India-EU trade deal: India secures preferential access to European markets across 97% of tariff lines, which represent as much as 99.5% of the total trade value.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/india-eu-fta-how-mother-of-all-trade-deals-benefits-india-what-gets-cheaper-for-you-sector-wise-impact-top-10-points/articleshow/136793991.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-16T15:39:51.000Z"
     }
   ]
 }
