@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T15:32:18.617Z",
+  "lastUpdated": "2026-12-19T17:31:12.127Z",
   "articlesCount": 40,
   "sourcesOk": 5,
   "sourcesTotal": 9,
@@ -56,6 +56,38 @@
     }
   ],
   "articles": [
+    {
+      "title": "Gold vs silver: Why silver could be more vulnerable to a global economic slowdown",
+      "summary": "The gold-silver ratio, which measures how many ounces of silver are required to purchase one ounce of gold, hovered around 85.2:1, above its 20-day double exponential moving average of 84:1, indicating relative weakness in silver.",
+      "url": "https://www.businesstoday.in/latest/economy/story/gold-vs-silver-why-silver-could-be-more-vulnerable-to-a-global-economic-slowdown-574545-2026-12-19?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-19T16:33:46.000Z"
+    },
+    {
+      "title": "IndiGo board clears agreements for purchase of over 1,000 CFM engines, Bengaluru MRO facility",
+      "summary": "In a regulatory filing on Saturday, InterGlobe Aviation said its board had approved various agreements with CFM International covering engine purchases, maintenance services, establishment of a dedicated MRO facility and other related matters.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/indigo-board-clears-agreements-for-purchase-of-over-1000-cfm-engines-bengaluru-mro-facility-574543-2026-12-19?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-19T16:27:50.000Z"
+    },
+    {
+      "title": "GST-led consumption boom fading? Higher EMIs, sticky inflation could test India's demand recovery in 2027",
+      "summary": "India’s GST-led consumption boost is showing signs of fading in automobile and real estate sectors, according to the RBI’s December MPC minutes. Higher borrowing costs and persistent inflation could further strain household budgets and test the sustainability of demand in 2027.",
+      "url": "https://www.businesstoday.in/latest/economy/story/gst-led-consumption-boom-fading-higher-emis-sticky-inflation-could-test-indias-demand-recovery-in-2027-574542-2026-12-19?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-19T16:07:11.000Z"
+    },
+    {
+      "title": "PM Surya Ghar Muft Bijli Yojana: New applications paused as scheme hits 1 crore household target",
+      "summary": "Fresh applications under the PM Surya Ghar Muft Bijli Yojana have been paused after the scheme reached its one crore household application target.",
+      "url": "https://www.businesstoday.in/latest/economy/story/pm-surya-ghar-muft-bijli-yojana-new-applications-paused-as-scheme-hits-1-crore-household-target-574540-2026-12-19?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-19T15:45:24.000Z"
+    },
     {
       "title": "Essar Ports wins bid for ₹8,000 crore logistics hub in Greater Noida, to generate 20,000 jobs",
       "summary": "The company has received the Letter of Award (LoA) from DMIC Integrated Industrial Township Greater Noida Limited (DMIC IITGNL) for the development, operation and maintenance of the greenfield Integrated Multi Modal Logistics Hub (MMLH).",
@@ -295,38 +327,6 @@
       "source": "Business Today",
       "category": "markets",
       "publishedAt": "2026-12-18T11:43:50.000Z"
-    },
-    {
-      "title": "Chillai Kalan begins December 21: Srinagar's coldest nights on record, from minus 14.4°C in 1893",
-      "summary": "Chillai Kalan starts on December 21. Srinagar touched minus 4.5°C this week. Its record is minus 14.4°C, set in 1893. Here is the record book and what this winter has done so far.",
-      "url": "https://www.businesstoday.in/latest/trends/photo/chillai-kalan-begins-december-21-srinagars-coldest-nights-on-record-from-minus-14-4degc-in-1893-574392-2026-12-18?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-18T11:37:08.000Z"
-    },
-    {
-      "title": "Free Aadhaar email update ends December 31: What users should know",
-      "summary": "UIDAI's free Aadhaar email update service ends December 31, 2026. Check how the Aadhaar app lets users update mobile numbers, change addresses and manage biometric security.",
-      "url": "https://www.businesstoday.in/latest/photo/free-aadhaar-email-update-ends-december-31-what-users-should-know-574388-2026-12-18?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-18T11:33:40.000Z"
-    },
-    {
-      "title": "Sugar at ₹60 per kg: Will duty-free imports prevent another household price shock in 2027?",
-      "summary": "Speaking to BT Television, Deepak Ballani, Director General, Indian Sugar and Bio-energy Manufacturers Association (ISMA), said inadequate rainfall in Maharashtra and Karnataka during the critical growth period had adversely affected sugarcane yields.",
-      "url": "https://www.businesstoday.in/latest/economy/story/sugar-at-rs60-per-kg-will-duty-free-imports-prevent-another-household-price-shock-in-2027-574382-2026-12-18?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-18T11:19:40.000Z"
-    },
-    {
-      "title": "'Mega green infrastructure': Karan Adani announces ₹50,000 crore-plus investment for Bengal power",
-      "summary": "The Adani Group has signed a 2.5 GW renewable power agreement with West Bengal, backed by investments exceeding ₹50,000 crore. The deal aims to triple renewables' share in the state's energy mix to 30% within two years.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/mega-green-infrastructure-karan-adani-announces-rs50000-crore-plus-investment-for-bengal-power-574373-2026-12-18?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-18T10:51:58.000Z"
     },
     {
       "title": "'India can become a reliable global supplier of sustainable aviation fuel': Hardeep Puri",
