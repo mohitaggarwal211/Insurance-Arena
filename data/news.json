@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-19T17:31:12.127Z",
-  "articlesCount": 40,
+  "lastUpdated": "2026-12-19T21:55:04.441Z",
+  "articlesCount": 37,
   "sourcesOk": 5,
   "sourcesTotal": 9,
   "sourceStatus": [
@@ -41,7 +41,7 @@
     {
       "source": "Times of India Business",
       "status": "ok",
-      "articles": 20,
+      "articles": 17,
       "feedUsed": "https://timesofindia.indiatimes.com/rssfeeds/1898055.cms"
     },
     {
@@ -351,30 +351,6 @@
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-18T04:29:51.000Z"
-    },
-    {
-      "title": "Banks face worst cash crunch in 21 months",
-      "summary": "On December 16, India’s banks faced a Rs 2.5 lakh crore deficit, biggest since March 2025. Advance-tax transfers moved corporate funds into the government’s central account at the Reserve Bank, while withdrawals strained liquidity.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/banks-face-worst-cash-crunch-in-21-months/articleshow/136833459.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-17T21:49:02.000Z"
-    },
-    {
-      "title": "RIL, ONGC Videsh join hands for oil project in Venezuela",
-      "summary": "After sanctions and operational challenges slowed development, Reliance has joined OVL and Repsol to advance Venezuela’s Carabobo block, targeting output of 210,000 barrels daily.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/ril-ongc-videsh-join-hands-for-oil-project-in-venezuela/articleshow/136833460.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-17T21:45:42.000Z"
-    },
-    {
-      "title": "Only 30% exports to face 17% additional US tariff: Comm secretary Rajesh Agrawal",
-      "summary": "Commerce secretary Rajesh Agrawal said the US deal would impose tariffs on about 30% of exports. More than half of exports would face no additional duties, while Section 232 tariffs would apply to others.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/only-30-exports-to-face-17-additional-us-tariff-comm-secretary-rajesh-agrawal/articleshow/136833048.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-17T20:50:05.000Z"
     }
   ]
 }
