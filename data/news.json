@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-20T06:42:42.228Z",
-  "articlesCount": 35,
+  "lastUpdated": "2026-12-20T13:04:47.176Z",
+  "articlesCount": 37,
   "sourcesOk": 5,
   "sourcesTotal": 9,
   "sourceStatus": [
@@ -13,7 +13,7 @@
     {
       "source": "Business Today",
       "status": "ok",
-      "articles": 20,
+      "articles": 17,
       "feedUsed": "https://www.businesstoday.in/rssfeeds/?id=225346"
     },
     {
@@ -41,7 +41,7 @@
     {
       "source": "Times of India Business",
       "status": "ok",
-      "articles": 15,
+      "articles": 20,
       "feedUsed": "https://timesofindia.indiatimes.com/rssfeeds/1898055.cms"
     },
     {
@@ -56,6 +56,70 @@
     }
   ],
   "articles": [
+    {
+      "title": "Homeowners object to only 29 parking slots for 42 flats: What court ruled",
+      "summary": "The case involved three flat owners in a Panvel housing society. The society had 42 flats and 29 parking spaces spread across 18 parking areas.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/three-homeowners-challenge-parking-allotments-in-a-42-flat-society-with-just-29-spaces-alleging-the-builder-sold-slots-separately-maharashtras-co-operative-appellate-court-orders-society-to-frame-parking-rules-reiterating-that-builders-cannot-sell-open-or-stilt-parking-as-independent-property/articleshow/136891543.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-20T12:37:53.000Z"
+    },
+    {
+      "title": "Gold, silver prices outlook: US data, Fed signals to keep bullion volatile next week",
+      "summary": "Gold and silver futures declined globally last week as the Federal Reserve signaled a cautious approach to easing policy. This week, investors will watch November PCE inflation, jobless claims, dollar movements and crude prices for clues about inflation and interest rates.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-prices-outlook-us-inflation-data-fed-signals-to-keep-bullion-volatile-next-week/articleshow/136895838.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-20T12:23:55.000Z"
+    },
+    {
+      "title": "Stock market outlook: Crude oil, FII activity and US data to drive trade this week",
+      "summary": "Indian markets could trade sideways next week as investors weigh signals, oil prices and institutional activity. US GDP, PCE inflation, jobless claims and UK releases may influence expectations for Federal Reserve policy.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-crude-oil-fii-activity-and-us-data-to-drive-trade-this-week/articleshow/136893697.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-20T10:25:39.000Z"
+    },
+    {
+      "title": "Sanjeev Sanyal bats for listing loss-making firms: 'Without that, you would not have companies like Amazon'",
+      "summary": "'If our financial system cannot, in a disciplined way, deal with high-risk investing, then we will also not get those high returns. That's why we need to think this through, be comfortable with it, be comfortable with ideas like insolvency and bankruptcy,' says Sanjeev Sanyal",
+      "url": "https://www.businesstoday.in/latest/economy/story/sanjeev-sanyal-bats-for-listing-loss-making-firms-without-that-you-would-not-have-companies-like-amazon-574576-2026-12-20?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-20T10:18:01.000Z"
+    },
+    {
+      "title": "Friend defaults on Rs 50,000 loan; court orders guarantors to pay Rs 13,670 plus 15% interest",
+      "summary": "In 2004 a resident of Dombivli borrowed Rs 50,000 from a bank in Navi Mumbai to carry out repairs to his house. The bank offered the loan at an interest rate of 15% and required him to arrange two guarantors before the money could be sanctioned.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/man-borrows-rs-50000-for-house-repairs-stops-paying-emis-after-some-paying-instalments-and-leaves-his-two-friends-who-were-guarantors-facing-recovery-thane-co-operative-court-orders-repayment-of-rs-13670-22-with-15-annual-interest-holding-that-the-guarantors-are-liable-if-the-borrower-defaults/articleshow/136892005.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-20T09:44:17.000Z"
+    },
+    {
+      "title": "Zero duties, fresh investments: How India-EU FTA could reshape trade for Indian exporters",
+      "summary": "Effective in 2027, the India-EU agreement could open overseas markets wider to Indian manufacturers. Tariff cuts may strengthen exports of textiles, footwear, marine products, jewellery, toys and sports goods.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/zero-duties-fresh-investments-how-india-eu-fta-could-reshape-trade-for-indian-exporters/articleshow/136892927.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-20T09:25:16.000Z"
+    },
+    {
+      "title": "Thousands of Indian tech professionals return from US amid H-1B visa uncertainty",
+      "summary": "Indian professionals are returning from the United States as uncertainty over H-1B rules, technology layoffs, and immigration policy reshapes career plans. TeamLease reported returns rising from 9,700 in 2024 to 15,100 in 2025, with visa concerns and job cuts driving decisions.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/thousands-of-indian-tech-professionals-return-from-us-amid-h-1b-visa-uncertainty/articleshow/136892142.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-20T08:23:31.000Z"
+    },
+    {
+      "title": "GST And Corporate Laws Bills: Lok Sabha takes up four bills; GST changes ease compliance",
+      "summary": "Parliament’s Winter Session opens December 21 with the Lok Sabha set to consider three GST amendment bills and corporate law changes. The bills reflect October Council recommendations on compliance, procedures and fewer disputes.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/parliament-winter-session-3-gst-bills-and-corporate-laws-bill-set-for-lok-sabha-on-december-21/articleshow/136891603.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-20T07:35:40.000Z"
+    },
     {
       "title": "Quote of the Day by Narayana Murthy : 'The lack of financial strength to avail healthcare is a major challenge'",
       "summary": "He lamented that even top gold medalists from IITs often struggled when pursuing research at global institutions like MIT or Harvard University because the Indian system fails to link theory with real-world.",
@@ -281,60 +345,12 @@
       "publishedAt": "2026-12-18T14:41:36.000Z"
     },
     {
-      "title": "Net direct tax collections rise 12.16% to Rs 19.07 lakh crore in FY27 so far",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/net-direct-tax-collections-rise-12-16-to-rs-19-07-lakh-crore-in-fy27-so-far/articleshow/136851945.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-18T13:52:12.000Z"
-    },
-    {
       "title": "India-Canada trade deal: $250 billion investment commitment to create millions of jobs, says Piyush Goyal",
       "summary": "The investment framework follows the EFTA model and allows India to take remedial measures, including withdrawing tariff concessions",
       "url": "https://www.businesstoday.in/jobs/story/india-canada-trade-deal-250-billion-investment-commitment-to-create-millions-of-jobs-says-piyush-goyal-574430-2026-12-18?utm_source=rssfeed",
       "source": "Business Today",
       "category": "markets",
       "publishedAt": "2026-12-18T13:29:31.000Z"
-    },
-    {
-      "title": "IndiGo says not aware of Adani-Gangwal airline venture talks, clarifies it is not party to negotiations",
-      "summary": "IndiGo has clarified that it is unaware of any negotiations between the Adani Group and its co-founder Rakesh Gangwal and is not party to discussions undertaken in his personal capacity.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/indigo-says-not-aware-of-adani-gangwal-airline-venture-talks-clarifies-it-is-not-party-to-negotiations-574421-2026-12-18?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-18T12:56:22.000Z"
-    },
-    {
-      "title": "Net direct tax collections rise 12.16% to ₹19.07 lakh crore in FY27; corporate advance tax up 16.81%",
-      "summary": "Gross direct tax collections registered a stronger growth of 13.91%, reaching ₹22.80 lakh crore, compared with ₹20.02 lakh crore in the year-ago period.",
-      "url": "https://www.businesstoday.in/latest/economy/story/net-direct-tax-collections-rise-12-16-to-rs19-07-lakh-crore-in-fy27-corporate-advance-tax-up-16-81-574415-2026-12-18?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-18T12:28:48.000Z"
-    },
-    {
-      "title": "Porsche beaten by a Chinese EV! BYD's 1,604PS Denza Z delivers a record shock",
-      "summary": "BYD's 1,604PS Denza Z Racing beats Porsche's Nürburgring production EV lap record with a 6:50.964 time. Explore its speed, power, charging claims and engineering upgrades.",
-      "url": "https://www.businesstoday.in/latest/photo/porsche-beaten-by-a-chinese-ev-byds-1604ps-denza-z-delivers-a-record-shock-574383-2026-12-18?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-18T12:00:07.000Z"
-    },
-    {
-      "title": "Pothole on a Delhi road? One QR scan could reveal who's responsible for fixing it",
-      "summary": "Delhi's new QR codes let commuters identify road contractors, report potholes and track complaints via WhatsApp. Here's how PWD's Know Your Road initiative works.",
-      "url": "https://www.businesstoday.in/latest/photo/pothole-on-a-delhi-road-one-qr-scan-could-reveal-whos-responsible-for-fixing-it-574384-2026-12-18?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-18T11:55:02.000Z"
-    },
-    {
-      "title": "'India can become a reliable global supplier of sustainable aviation fuel': Hardeep Puri",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/india-can-become-a-reliable-global-supplier-of-sustainable-aviation-fuel-hardeep-puri/articleshow/136844576.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-18T08:42:57.000Z"
     }
   ]
 }
