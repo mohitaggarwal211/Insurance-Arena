@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-20T13:04:47.176Z",
-  "articlesCount": 37,
+  "lastUpdated": "2026-12-20T15:45:00.721Z",
+  "articlesCount": 36,
   "sourcesOk": 5,
   "sourcesTotal": 9,
   "sourceStatus": [
@@ -13,7 +13,7 @@
     {
       "source": "Business Today",
       "status": "ok",
-      "articles": 17,
+      "articles": 16,
       "feedUsed": "https://www.businesstoday.in/rssfeeds/?id=225346"
     },
     {
@@ -56,6 +56,54 @@
     }
   ],
   "articles": [
+    {
+      "title": "Bank of Maharashtra returns Rs 90 crore stolen in cyber fraud from govt, BCCI accounts",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/bank-of-maharashtra-returns-rs-90-crore-stolen-in-cyber-fraud-from-govt-bcci-accounts/articleshow/136898345.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-20T15:08:37.000Z"
+    },
+    {
+      "title": "'No country has succeeded without good exports': Montek Singh Ahluwalia welcomes India's trade deals",
+      "summary": "'What we are signaling is that we are confident that Indian industry can be made competitive. I guess that will put pressure on the government quite rightly to do many of the things that are necessary to make it competitive.",
+      "url": "https://www.businesstoday.in/latest/economy/story/no-country-has-succeeded-without-good-exports-montek-singh-ahluwalia-welcomes-indias-trade-deals-574586-2026-12-20?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-20T14:23:34.000Z"
+    },
+    {
+      "title": "OpenAI faces tougher loan conditions as lenders question its financial standing: Report",
+      "summary": "OpenAI's lenders are tightening borrowing terms as the company faces rising spending on artificial intelligence infrastructure. The company is projected to burn $45 billion in 2026 and another $40 billion in 2027.",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/openai-faces-tougher-loan-conditions-as-lenders-question-its-financial-standing-report/articleshow/136897425.cms",
+      "source": "Times of India Business",
+      "category": "insurance",
+      "publishedAt": "2026-12-20T13:59:53.000Z"
+    },
+    {
+      "title": "Improve business loan readiness: Keep records, repay on time; digitisation aids lenders",
+      "summary": "For new businesses, demonstrating their creditworthiness, however, is complicated, stemming from relatively weaker financial documentation, limited operating history, a lack of established credit records, and, in some cases, being entirely new-to-credit.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/explained-why-business-loan-approval-still-remains-a-challenge-for-new-businesses/articleshow/136897271.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-20T13:47:37.000Z"
+    },
+    {
+      "title": "'Growing at 7.9% is not good enough': Niranjan Hiranandani makes a case for inclusive growth",
+      "summary": "'Economic development at the top of the line, when the country is growing at 7.9%, is not good enough. We need to have an inclusive definition of growth. So the bottom of the pyramid also needs to be taken,' says Hiranandani",
+      "url": "https://www.businesstoday.in/latest/economy/story/growing-at-7-9-is-not-good-enough-niranjan-hiranandani-makes-a-case-for-inclusive-growth-574582-2026-12-20?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-20T13:28:42.000Z"
+    },
+    {
+      "title": "Ethanol makers face shutdown risk as maize prices rise and govt procurement rates fall",
+      "summary": "Maize prices have risen while government procurement rates have fallen, squeezing grain-based ethanol manufacturers’ margins. The tender cut payments to Rs 68.86 per litre, while maize exceeded Rs 30 per kilogram.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/ethanol-makers-face-shutdown-risk-as-maize-prices-rise-and-government-procurement-rates-fall/articleshow/136896631.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-20T13:02:48.000Z"
+    },
     {
       "title": "Homeowners object to only 29 parking slots for 42 flats: What court ruled",
       "summary": "The case involved three flat owners in a Panvel housing society. The society had 42 flats and 29 parking spaces spread across 18 parking areas.",
@@ -249,30 +297,6 @@
       "publishedAt": "2026-12-19T00:25:04.000Z"
     },
     {
-      "title": "CAS chaos: Sensex gyrates nearly 1,300 pts in minutes",
-      "summary": "Indian markets jolted during Friday’s closing auction, with the Sensex sliding nearly 800 points from its pre-auction level before recovering 482 points to finish higher. The Nifty dropped more than 300 points, nearing 25,500, then closed up 68 points at 25,729.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/cas-chaos-sensex-gyrates-nearly-1300-pts-in-minutes/articleshow/136862548.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-12-18T19:34:15.000Z"
-    },
-    {
-      "title": "Government eyes listing of 3 PSUs, rules out fresh OFS",
-      "summary": "The government expects to list IIFCL, NLC India Renewables and SECL by March, while launching another Raajmarg InvIT tranche. No fresh sale offers are planned this fiscal; an oil-and-gas merger remains under discussion.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/government-eyes-listing-of-3-psus-rules-out-fresh-ofs/articleshow/136862191.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-12-18T19:25:54.000Z"
-    },
-    {
-      "title": "Venu, Sudarshan agree not to transfer TVS & Sons shares",
-      "summary": "Venu Srinivasan and Sudarshan Venu undertook not to disturb 118,944 TVS and Sons shares pending court review of Lakshmi Venu’s partition suit. She seeks an injunction barring their transfer, arguing they are joint-family assets.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/venu-sudarshan-agree-not-to-transfer-tvs-sons-shares/articleshow/136862190.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-18T19:25:03.000Z"
-    },
-    {
       "title": "Mercedes to cut prices of select imported cars",
       "summary": "Mercedes-Benz India will cut prices on imported cars, citing the stronger rupee and expected benefits from an India-EU agreement. Locally made models will rise by up to 2.5% from January as input and logistics costs increase.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/mercedes-to-cut-prices-of-select-imported-cars/articleshow/136862189.cms",
@@ -319,38 +343,6 @@
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-18T19:08:35.000Z"
-    },
-    {
-      "title": "RBI clears Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank",
-      "summary": "IndusInd Bank said the banking regulator communicated its approval through a letter dated December 18, 2026, following an application submitted by Kotak Mahindra Bank.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-18T15:25:10.000Z"
-    },
-    {
-      "title": "What India sold, what India bought: Decoding country's global trade in 2026",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/what-india-sold-what-india-bought-decoding-the-countrys-global-trade-in-2026/articleshow/136855597.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-18T15:02:43.000Z"
-    },
-    {
-      "title": "Rate cuts off the table for now, no preset path for monetary policy: RBI Governor Sanjay Malhotra",
-      "summary": "According to the minutes of the Monetary Policy Committee (MPC) meeting released on Friday, Malhotra supported retaining the calibrated tightening stance as inflation is expected to remain above the central bank's 4% target throughout the forecast period.",
-      "url": "https://www.businesstoday.in/latest/economy/story/rate-cuts-off-the-table-for-now-no-preset-path-for-monetary-policy-rbi-governor-sanjay-malhotra-574459-2026-12-18?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-18T14:41:36.000Z"
-    },
-    {
-      "title": "India-Canada trade deal: $250 billion investment commitment to create millions of jobs, says Piyush Goyal",
-      "summary": "The investment framework follows the EFTA model and allows India to take remedial measures, including withdrawing tariff concessions",
-      "url": "https://www.businesstoday.in/jobs/story/india-canada-trade-deal-250-billion-investment-commitment-to-create-millions-of-jobs-says-piyush-goyal-574430-2026-12-18?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-18T13:29:31.000Z"
     }
   ]
 }
