@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-19T21:55:04.441Z",
-  "articlesCount": 37,
+  "lastUpdated": "2026-12-20T05:56:38.022Z",
+  "articlesCount": 35,
   "sourcesOk": 5,
   "sourcesTotal": 9,
   "sourceStatus": [
@@ -41,7 +41,7 @@
     {
       "source": "Times of India Business",
       "status": "ok",
-      "articles": 17,
+      "articles": 15,
       "feedUsed": "https://timesofindia.indiatimes.com/rssfeeds/1898055.cms"
     },
     {
@@ -56,6 +56,22 @@
     }
   ],
   "articles": [
+    {
+      "title": "Quote of the Day by Narayana Murthy : 'The lack of financial strength to avail healthcare is a major challenge'",
+      "summary": "He lamented that even top gold medalists from IITs often struggled when pursuing research at global institutions like MIT or Harvard University because the Indian system fails to link theory with real-world.",
+      "url": "https://www.businesstoday.in/india/story/quote-of-the-day-by-narayana-murthy-the-lack-of-financial-strength-to-avail-healthcare-is-a-major-challenge-574537-2026-12-20?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-20T02:00:07.000Z"
+    },
+    {
+      "title": "47% off on HMD's 6,000mAh phone? Flipkart deal has a catch buyers should know",
+      "summary": "HMD Vibe2 Pro 5G is listed at ₹15,999 on Flipkart with 47% off. Check its 6,000mAh battery, 64MP Sony camera, 120Hz display, bank discounts and exchange offer details.",
+      "url": "https://www.businesstoday.in/latest/photo/47-off-on-hmds-6000mah-phone-flipkart-deal-has-a-catch-buyers-should-know-574377-2026-12-20?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-20T00:45:04.000Z"
+    },
     {
       "title": "Gold vs silver: Why silver could be more vulnerable to a global economic slowdown",
       "summary": "The gold-silver ratio, which measures how many ounces of silver are required to purchase one ounce of gold, hovered around 85.2:1, above its 20-day double exponential moving average of 84:1, indicating relative weakness in silver.",
@@ -313,44 +329,12 @@
       "publishedAt": "2026-12-18T11:55:02.000Z"
     },
     {
-      "title": "A phone that survives 5 days underwater? Xiaomi's claim has a catch",
-      "summary": "Xiaomi claims its Redmi Note 18 Pro survived five days underwater and 40 drops onto granite. Check its durability ratings, 3,500-nit display and December 22 launch details.",
-      "url": "https://www.businesstoday.in/latest/photo/a-phone-that-survives-5-days-underwater-xiaomis-claim-has-a-catch-574379-2026-12-18?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-18T11:45:02.000Z"
-    },
-    {
-      "title": "Centre plans 5% airport slot allocation for new airlines; could Adani gain an edge over IndiGo, Air India?",
-      "summary": "The development comes as billionaire Gautam Adani explores an entry into the airline business. As per reports, the power-to-port conglomerate was holding exploratory talks with IndiGo co-founder and aviation industry veteran Rakesh Gangwal for a potential partnership.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/centre-plans-5-airport-slot-allocation-for-new-airlines-could-adani-gain-an-edge-over-indigo-air-india-574398-2026-12-18?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-18T11:43:50.000Z"
-    },
-    {
       "title": "'India can become a reliable global supplier of sustainable aviation fuel': Hardeep Puri",
       "summary": "",
       "url": "https://timesofindia.indiatimes.com/business/india-business/india-can-become-a-reliable-global-supplier-of-sustainable-aviation-fuel-hardeep-puri/articleshow/136844576.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-18T08:42:57.000Z"
-    },
-    {
-      "title": "Rupee rebounds to 92.15 against dollar on trade optimism, foreign inflows",
-      "summary": "The rupee gained 12 paise to 92.15 against the US dollar in early Friday trading, recouping Thursday’s losses as traders anticipated stronger trade flows and renewed foreign-fund inflows. Its advance was capped by dollar strength, even as Brent crude slipped to $89.53 a barrel.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-rebounds-to-92-15-against-dollar-on-trade-optimism-foreign-inflows/articleshow/136839489.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-18T04:51:29.000Z"
-    },
-    {
-      "title": "Wife deposits Rs 15 lakh alimony after demonetisation, gets tax notice; what ITAT ruled",
-      "summary": "In October 2016, a woman divorced her husband and received Rs 15 lakh in cash as part of the divorce settlement. She did not pay income tax on the amount and waited a few months before deciding to deposit the money in her bank account.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/in-october-2016-wife-got-rs-15-lakh-cash-alimony-from-husband-but-she-deposited-it-december-after-demonetisation-invalidates-old-rs-500-and-rs-1000-notes-bank-flags-deposit-triggering-income-tax-notice-but-she-cites-fathers-death-for-delay-and-itat-indore-grants-relief/articleshow/136815274.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-18T04:29:51.000Z"
     }
   ]
 }
