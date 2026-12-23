@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-22T23:41:53.210Z",
-  "articlesCount": 40,
-  "sourcesOk": 4,
+  "lastUpdated": "2026-12-23T06:55:41.837Z",
+  "articlesCount": 20,
+  "sourcesOk": 3,
   "sourcesTotal": 9,
   "sourceStatus": [
     {
@@ -12,9 +12,8 @@
     },
     {
       "source": "Business Today",
-      "status": "ok",
-      "articles": 20,
-      "feedUsed": "https://www.businesstoday.in/rssfeeds/?id=225346"
+      "status": "failed",
+      "articles": 0
     },
     {
       "source": "Zee Business",
@@ -56,20 +55,108 @@
   ],
   "articles": [
     {
-      "title": "Pantone colour of the year 2027: 'Aqua Splash' blends nature, technology and well-being",
-      "summary": "The shade is designed to evoke a sense of clarity and rejuvenation while encouraging creativity across industries, including fashion, beauty, home interiors and product design",
-      "url": "https://www.businesstoday.in/latest/trends/story/pantone-colour-of-the-year-2027-aqua-splash-blends-nature-technology-and-well-being-575164-2026-12-23?utm_source=rssfeed",
-      "source": "Business Today",
+      "title": "Gold loan auction notices rise as gold crashes 35%; govt urges lenders not to rush",
+      "summary": "The gold price rally allowed borrowers to take larger loans against their jewellery, but the subsequent correction has weakened the security backing those borrowings.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-prices-head-for-their-steepest-annual-fall-since-2013-after-plunging-35-from-januarys-peak-gold-loan-borrowers-face-auction-notices-on-pledged-jewellery-even-without-missed-repayments-as-lenders-seek-additional-collateral-and-the-government-urges-banks-not-to-rush-into-selling-gold/articleshow/136967304.cms",
+      "source": "Times of India Business",
       "category": "markets",
-      "publishedAt": "2026-12-22T20:30:33.000Z"
+      "publishedAt": "2026-12-23T03:31:00.000Z"
     },
     {
-      "title": "'Cancel Vizhinjam port if you have any shame': FM Sitharaman challenges Congress over Adani allegations",
-      "summary": "\"When you invite Adani, it is fine. When another state invites him, it becomes Adani-Modi,\" Sitharaman responds to the Congress",
-      "url": "https://www.businesstoday.in/latest/economy/story/cancel-vizhinjam-port-if-you-have-any-shame-fm-sitharaman-challenges-congress-over-adani-allegations-575168-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
+      "title": "Shoffr halts cab services amid cash crunch",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/shoffr-halts-cab-services-amid-cash-crunch/articleshow/136967832.cms",
+      "source": "Times of India Business",
       "category": "markets",
-      "publishedAt": "2026-12-22T17:45:53.000Z"
+      "publishedAt": "2026-12-23T03:08:38.000Z"
+    },
+    {
+      "title": "SME IPOs: Application value halved",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/sme-ipos-application-value-halved/articleshow/136967731.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-23T02:56:13.000Z"
+    },
+    {
+      "title": "What are the top stocks to buy on December 23, 2026?",
+      "summary": "Stock market recommendations: Titan Company, Infosys, and Avanti Feeds are the top stocks identified by Mehul Kothari, DVP of Technical Research at Anand Rathi Shares as buy calls for today, December 23, 2026.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-23-2026-titan-company-infosys-avanti-feeds-best-stocks-to-buy-today/articleshow/136967706.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-23T02:55:25.000Z"
+    },
+    {
+      "title": "Government: Infosys, NHAI among cos with tax ‘irregularities’",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/government-infosys-nhai-among-cos-with-tax-irregularities/articleshow/136967454.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-23T02:42:30.000Z"
+    },
+    {
+      "title": "Sensex ends lower again as crude hovers around $92/bbl",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-ends-lower-again-as-crude-hovers-around-92/bbl/articleshow/136967383.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-23T02:37:43.000Z"
+    },
+    {
+      "title": "Security alerts for Apple devices, Google Chrome users",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/security-alerts-for-apple-devices-google-chrome-users/articleshow/136967355.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-23T02:35:01.000Z"
+    },
+    {
+      "title": "In key move, RBI shifts power from bank CEOs to their boards",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/in-key-move-rbi-shifts-power-from-bank-ceos-to-their-boards/articleshow/136967300.cms",
+      "source": "Times of India Business",
+      "category": "regulatory",
+      "publishedAt": "2026-12-23T02:29:56.000Z"
+    },
+    {
+      "title": "Government quick to manage inflation, consumption healthy: Finance minister",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/government-quick-to-manage-inflation-consumption-healthy-finance-minister/articleshow/136967191.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-23T02:27:23.000Z"
+    },
+    {
+      "title": "Stock market today: Sensex plunges 250 points, Nifty50 opens below 25,400",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-stock-market-today-23-december-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news/liveblog/136967601.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-23T01:52:53.000Z"
+    },
+    {
+      "title": "Three Indian-educated AI founders lead US startups to $7bn in funding",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/three-indian-educated-ai-founders-lead-us-startups-to-7bn-in-funding/articleshow/136966303.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-23T01:32:05.000Z"
+    },
+    {
+      "title": "Indian Bank net banking outage hits 1.2cr users",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/indian-bank-net-banking-outage-hits-1-2cr-users/articleshow/136962144.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-23T01:11:18.000Z"
+    },
+    {
+      "title": "Sebi scraps extra disclosure norms for foreign investors",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/sebi-scraps-extra-disclosure-norms-for-foreign-investors/articleshow/136966232.cms",
+      "source": "Times of India Business",
+      "category": "regulatory",
+      "publishedAt": "2026-12-23T01:04:35.000Z"
     },
     {
       "title": "Sebi halves minimum SME IPO application size to Rs 1 lakh, allows single-share trading",
@@ -80,68 +167,12 @@
       "publishedAt": "2026-12-22T14:15:00.000Z"
     },
     {
-      "title": "Toyota Urban Cruiser Ebella at ₹18.60 lakh? What to know about the ₹5 lakh discount",
-      "summary": "A seller is advertising the Toyota Urban Cruiser Ebella with ₹5 lakh off, taking the top E3 variant to ₹18.60 lakh. The full bill, the rivals and the checks to make.",
-      "url": "https://www.businesstoday.in/latest/trends/photo/toyota-urban-cruiser-ebella-at-rs18-60-lakh-what-to-know-about-the-rs5-lakh-discount-575145-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-22T13:47:12.000Z"
-    },
-    {
-      "title": "India Inc salary hikes stay around 9% as rising inflation squeezes household budgets",
-      "summary": "The pressure was particularly sharp in some food categories, with onion inflation at 116.22% and garlic inflation at 60.74% in October.",
-      "url": "https://www.businesstoday.in/latest/economy/story/india-inc-salary-hikes-stay-around-9-as-rising-inflation-squeezes-household-budgets-575108-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-22T12:55:48.000Z"
-    },
-    {
-      "title": "SEBI removes FPI disclosure framework: Can easier regulations bring foreign investors back to India?",
-      "summary": "SEBI has decided to scrap additional disclosure norms for foreign portfolio investors, seeking to simplify regulatory compliance and enhance India's appeal as a global investment destination.",
-      "url": "https://www.businesstoday.in/markets/story/sebi-removes-fpi-disclosure-framework-can-easier-regulations-bring-foreign-investors-back-to-india-575103-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-22T12:44:38.000Z"
-    },
-    {
-      "title": "SpiceJet skips Parliamentary panel meeting; another meeting on airlines' financial viability in January",
-      "summary": "SpiceJet skipped a Parliamentary Standing Committee meeting on airline viability and passenger rights, prompting questions over its absence. The panel will convene another meeting in January to examine the financial health of domestic airlines.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/spicejet-skips-parliamentary-panel-meeting-another-meeting-on-airlines-financial-viability-in-january-575083-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-22T12:01:27.000Z"
-    },
-    {
-      "title": "Warren Buffett to Jensen Huang: Business leaders who made global headlines in 2026",
-      "summary": "Warren Buffett died, Tim Cook handed over Apple and Jensen Huang lost and regained his job at Nvidia. The business leaders behind the biggest corporate stories of 2026.",
-      "url": "https://www.businesstoday.in/latest/trends/photo/warren-buffett-to-jensen-huang-business-leaders-who-made-global-headlines-in-2026-575061-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-22T11:36:06.000Z"
-    },
-    {
       "title": "Scotch on the rocks: Why customs sought higher tariff despite India-UK deal",
       "summary": "The disagreement centred on the import-duty treatment of Scotch whisky brought into India in bulk and bottled domestically.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/scotch-on-the-rocks-why-customs-sought-162-5-duty-vs-75-despite-india-uk-deal-and-the-resolution/articleshow/136948849.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-22T11:08:14.000Z"
-    },
-    {
-      "title": "Astrology apps beat dating platforms in India for first time as downloads surge 107%",
-      "summary": "Astrology apps recorded more than 190 million downloads in India between January and November 2026, marking a 107% year-on-year increase",
-      "url": "https://www.businesstoday.in/technology/news/story/astrology-apps-beat-dating-platforms-in-india-for-first-time-as-downloads-surge-107-575032-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-22T11:00:42.000Z"
-    },
-    {
-      "title": "1.08 lakh EVs, zero road tax and Rs 30,000 subsidy: Why Delhi is going electric",
-      "summary": "Delhi's EV registrations rose 51.8% to 1.08 lakh in 2026, with zero road tax, Rs 30,000 electric scooter subsidies and upcoming curbs on petrol two-wheelers under its new EV policy.",
-      "url": "https://www.businesstoday.in/latest/photo/1-08-lakh-evs-zero-road-tax-and-rs-30000-subsidy-why-delhi-is-going-electric-575031-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-22T10:41:30.000Z"
     },
     {
       "title": "Government summons Meta over takedowns of posts on Facebook, Instagram",
@@ -160,100 +191,12 @@
       "publishedAt": "2026-12-22T10:29:03.000Z"
     },
     {
-      "title": "12,000mAh battery, 10,000-metre drop test: Oppo's new smartphone is unlike any of its predecessors",
-      "summary": "Oppo A7 Ultra is set to launch on December 24 with a massive 12,000mAh battery, a record-setting 10,000-metre drop test, IP69K protection and claims of seven years of battery life.",
-      "url": "https://www.businesstoday.in/technology/photo/12000mah-battery-10000-metre-drop-test-oppos-new-smartphone-is-unlike-any-of-its-predecessors-575028-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-22T10:28:58.000Z"
-    },
-    {
-      "title": "JSW eyes Rs 45,000 crore investment in Singur, plans EV hub 18 years after Tata Nano exit",
-      "summary": "JSW Group has proposed a Rs 45,000 crore investment in Singur, including an EV manufacturing plant on the former Tata Nano site. The West Bengal government plans to acquire land at market rates and complete the handover within a month, reviving Singur's industrial ambitions.",
-      "url": "https://www.businesstoday.in/india/story/jsw-eyes-rs-45000-crore-investment-in-singur-plans-ev-hub-18-years-after-tata-nano-exit-575026-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-22T10:21:38.000Z"
-    },
-    {
       "title": "Low water reserves, slow Rabi sowing raise concerns over food inflation in coming months",
       "summary": "Low reservoir levels and delayed Rabi sowing could sustain food inflation, while prolonged El Nino threatens next year's monsoon. JM Financial reported reservoirs below 60 per cent capacity nationwide, with northern and southern regions facing particular concerns.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/low-water-reserves-slow-rabi-sowing-raise-concerns-over-food-inflation-in-coming-months/articleshow/136947699.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-22T10:21:32.000Z"
-    },
-    {
-      "title": "India's foodgrain stocks more than double buffer norm at 676 lakh tonnes",
-      "summary": "Central Pool stocks of wheat and rice stood at 676.43 lakh tonnes on October 1, 2025, against the prescribed buffer requirement of 307.70 lakh tonnes. The government maintains a strategic reserve of 50 lakh tonnes to meet emergencies.",
-      "url": "https://www.businesstoday.in/latest/economy/story/indias-foodgrain-stocks-more-than-double-buffer-norm-at-676-lakh-tonnes-575022-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-22T10:03:19.000Z"
-    },
-    {
-      "title": "CCPA names nine companies penalised for dark patterns; Ola, Rapido top the list",
-      "summary": "The consumer watchdog found practices ranging from hidden checkout charges and pre-ticked subscriptions to prompts nudging ride-hailing customers to pay extra. Only 32 e-commerce platforms have submitted voluntary self-declarations of compliance with the dark-pattern guidelines.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/ccpa-names-nine-companies-penalised-for-dark-patterns-ola-rapido-top-the-list-575018-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-22T09:56:36.000Z"
-    },
-    {
-      "title": "Union Budget 2027: From SEZs to power companies, a look at India's ₹4.45 lakh crore corporate tax breaks",
-      "summary": "According to data shared by Minister of State for Finance Pankaj Chaudhary in the Rajya Sabha on December 22, the projected gross revenue impact of corporate tax incentives stood at Rs 1.03 lakh crore in FY25, compared with Rs 75,151 crore in FY21.",
-      "url": "https://www.businesstoday.in/union-budget/story/union-budget-2027-from-sezs-to-power-companies-a-look-at-indias-rs4-45-lakh-crore-corporate-tax-breaks-575016-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-22T09:50:37.000Z"
-    },
-    {
-      "title": "Infosys, NHAI, gaming firms top list of entities in GST irregularities",
-      "summary": "MoS Finance informs Rajya Sabha that 20,974 GST evasion cases involving Rs 3.24 lakh crore were booked against companies between FY22 and FY26.",
-      "url": "https://www.businesstoday.in/latest/economy/story/infosys-nhai-gaming-firms-top-list-of-entities-in-gst-irregularities-575017-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-22T09:45:18.000Z"
-    },
-    {
-      "title": "Bandhan Financial targets 4x tech growth, eyes health insurance, broking entry",
-      "summary": "After entering the technology space with its Genisys acquisition, rebranded Bandhan Technologies, the financial services group is betting on AI, cloud and cybersecurity to drive growth.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/bandhan-financial-targets-4x-tech-growth-eyes-health-insurance-broking-entry-575010-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "insurance",
-      "publishedAt": "2026-12-22T09:26:41.000Z"
-    },
-    {
-      "title": "BPCL to contest Rs 3,306 crore proposed tax penalty in Tamil Nadu, says entire tax amount deposited",
-      "summary": "In a statement issued on December 22, the Maharatna public sector undertaking said the dispute relates to five show-cause notices concerning the sale of motor spirit (petrol) and high-speed diesel to other oil marketing companies between financial years 2020-21 and 2024-25.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/bpcl-to-contest-rs-3306-crore-proposed-tax-penalty-in-tamil-nadu-says-entire-tax-amount-deposited-575004-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "insurance",
-      "publishedAt": "2026-12-22T09:15:09.000Z"
-    },
-    {
-      "title": "India records 13% monsoon rainfall deficit; farm regions show signs of drought",
-      "summary": "Monsoon rainfall was 13% below normal in 2026, with drought conditions reported across parts of Karnataka, Maharashtra, Telangana, Rajasthan, and Gujarat",
-      "url": "https://www.businesstoday.in/latest/economy/story/india-records-13-monsoon-rainfall-deficit-farm-regions-show-signs-of-drought-574998-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-22T08:55:48.000Z"
-    },
-    {
-      "title": "70 aircraft, Rs 6,828 crore deal: Meet Ankur, the aircraft that will train India's future pilots",
-      "summary": "The Indian Air Force is set to induct HAL's indigenous HTT-40 Ankur trainer aircraft under a Rs 6,828 crore deal for 70 planes, boosting self-reliance in military aviation.",
-      "url": "https://www.businesstoday.in/latest/photo/70-aircraft-rs-6828-crore-deal-meet-ankur-the-aircraft-that-will-train-indias-future-pilots-574993-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-22T08:41:35.000Z"
-    },
-    {
-      "title": "130kmph electric cruiser? VinFast's new India patent has a big catch",
-      "summary": "VinFast has filed an India design patent for its futuristic Sudub electric cruiser. Reports hint at a 130kmph top speed, but its range, pricing and India launch remain unconfirmed.",
-      "url": "https://www.businesstoday.in/latest/photo/130kmph-electric-cruiser-vinfasts-new-india-patent-has-a-big-catch-574990-2026-12-22?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-22T08:40:03.000Z"
     },
     {
       "title": "Indo-Russia JV unveils Vande Bharat sleeper final production livery; check stunning pics",
@@ -270,110 +213,6 @@
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-22T07:34:40.000Z"
-    },
-    {
-      "title": "What is the gold price prediction on December 22, 2026?",
-      "summary": "Gold price prediction today: Gold posted its second straight weekly loss in the week ending December 18. It closed with a weekly loss of nearly 2% at $3657. At the time of writing this, the yellow metal was trading with a daily loss of around 1% at $3622 as the US yields rose.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-where-are-gold-rates-headed-on-december-22-2026-and-in-the-near-term-mcx-gold-silver-prices/articleshow/136940696.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-22T05:59:44.000Z"
-    },
-    {
-      "title": "Landlord withholds Rs 2.24 cr deposit; HC orders refund with 15% interest or sale of two flats",
-      "summary": "The tenant paid an interest-free security deposit of Rs 2.24 crore to the landlord. Both the agreements were subsequently renewed in 2016 for a further two-year period.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/landlord-withholds-tenants-rs-2-24-crore-security-deposit-after-early-exit-claiming-loss-of-future-rent-bombay-high-court-orders-full-refund-with-15-interest-from-july-2017-warning-that-landlords-two-flats-can-be-sold-if-he-fails-to-pay/articleshow/136928000.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-22T04:40:00.000Z"
-    },
-    {
-      "title": "Which are the top stocks to buy or sell on December 22, 2026?",
-      "summary": "Stock market recommendations: Force Motors, Bharat Dynamics Ltd, and Persistent Systems are the top stocks to buy today on December 22, 2026, according to Somil Mehta, Head of Retail Research, Mirae Asset ShareKhan.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-22-2026-force-motors-bharat-dynamics-ltd-persistent-systems-sbi-cards-and-payment-services-stocks-to-buy-or-sell-today/articleshow/136939148.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-22T04:30:16.000Z"
-    },
-    {
-      "title": "Lottery agent earns Rs 95 lakh but declares Rs 10 lakh income, gets notice; what ITAT said",
-      "summary": "A man, who was an authorised agent of the Kerala State Lotteries Department, got Rs 95.09 lakh in commission from lottery ticket sales. This was for the assessment year 2020-21. Apart from this, the man reported another Rs 5.6 lakh income from other sources.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/a-kerala-lottery-agent-earns-rs-95-09-lakh-in-gross-commission-but-declares-income-of-only-rs-10-19-lakh-income-after-expenses-tax-department-estimates-50-of-his-receipts-as-profit-under-section-44ada-but-itat-cochin-rules-provision-meant-for-specified-professionals-cannot-apply-to-his-business/articleshow/136927713.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-22T03:31:00.000Z"
-    },
-    {
-      "title": "FSDC sub-committee looks to simplify KYC",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/fsdc-sub-committee-looks-to-simplify-kyc/articleshow/136936690.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-22T02:19:27.000Z"
-    },
-    {
-      "title": "Pernod Ricard files confidential papers for IPO",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/pernod-ricard-files-confidential-papers-for-ipo/articleshow/136936672.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-22T02:11:19.000Z"
-    },
-    {
-      "title": "Government seeks nod for Rs 1.1 lakh cr additional funds",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/government-seeks-nod-for-rs-1-1-lakh-cr-additional-funds/articleshow/136936647.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-22T02:08:34.000Z"
-    },
-    {
-      "title": "Finance minister moves 3 bills to decriminalise GST offences",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/fm-moves-3-bills-to-decriminalise-gst-offences/articleshow/136936607.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-22T02:06:24.000Z"
-    },
-    {
-      "title": "Initiatives already in place to benefit from FTAs: Goyal",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/initiatives-already-in-place-to-benefit-from-ftas-goyal/articleshow/136936586.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-22T02:02:07.000Z"
-    },
-    {
-      "title": "India eyes early trade deals with Mexico, Chile",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/india-eyes-early-trade-deals-with-mexico-chile/articleshow/136936547.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-22T02:00:02.000Z"
-    },
-    {
-      "title": "Astro apps eclipse dating platforms",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/astro-apps-eclipse-dating-platforms/articleshow/136936508.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-22T01:56:40.000Z"
-    },
-    {
-      "title": "Core sector grows at slowest pace in 6 months",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/core-sector-grows-at-slowest-pace-in-6-months/articleshow/136936404.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-22T01:52:41.000Z"
-    },
-    {
-      "title": "HC stays proceedings against IIFL Fin, stock crashes 12%",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/hc-stays-proceedings-against-iifl-fin-stock-crashes-12/articleshow/136936335.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-22T01:42:19.000Z"
     }
   ]
 }
