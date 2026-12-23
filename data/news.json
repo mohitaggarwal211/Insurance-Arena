@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-23T06:55:41.837Z",
-  "articlesCount": 20,
-  "sourcesOk": 3,
+  "lastUpdated": "2026-12-23T07:27:44.748Z",
+  "articlesCount": 40,
+  "sourcesOk": 4,
   "sourcesTotal": 9,
   "sourceStatus": [
     {
@@ -12,8 +12,9 @@
     },
     {
       "source": "Business Today",
-      "status": "failed",
-      "articles": 0
+      "status": "ok",
+      "articles": 20,
+      "feedUsed": "https://www.businesstoday.in/rssfeeds/?id=225346"
     },
     {
       "source": "Zee Business",
@@ -54,6 +55,30 @@
     }
   ],
   "articles": [
+    {
+      "title": "GST refund overhaul: Why jewellers once sought higher GST rates and how new rules could unlock working capital",
+      "summary": "India's diamond industry once sought higher GST rates to tackle accumulated input tax credits that blocked working capital.",
+      "url": "https://www.businesstoday.in/india/story/gst-refund-overhaul-why-jewellers-once-sought-higher-gst-rates-and-how-new-rules-could-unlock-working-capital-575237-2026-12-23?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-23T06:37:23.000Z"
+    },
+    {
+      "title": "GST relief: Why companies could spend more on employee health insurance, office parties and corporate offsites",
+      "summary": "Proposed GST reforms could lower corporate expenditure on employee health insurance, outdoor catering and office offsites by expanding input tax credit eligibility.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/gst-relief-why-companies-could-spend-more-on-employee-health-insurance-office-parties-and-corporate-offsites-575221-2026-12-23?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "insurance",
+      "publishedAt": "2026-12-23T06:05:41.000Z"
+    },
+    {
+      "title": "Winter-sown crops see dip as wheat acreage falls 6.7%; could mark poorest showing in 26 years",
+      "summary": "With the sowing window nearing its close, the combination of lower acreage and potential yield losses could constrain wheat output, push up prices and complicate efforts to contain food inflation.",
+      "url": "https://www.businesstoday.in/latest/economy/story/winter-sown-crops-see-dip-as-wheat-acreage-falls-6-7-could-mark-poorest-showing-in-26-years-575207-2026-12-23?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-23T05:08:39.000Z"
+    },
     {
       "title": "Gold loan auction notices rise as gold crashes 35%; govt urges lenders not to rush",
       "summary": "The gold price rally allowed borrowers to take larger loans against their jewellery, but the subsequent correction has weakened the security backing those borrowings.",
@@ -127,6 +152,14 @@
       "publishedAt": "2026-12-23T02:27:23.000Z"
     },
     {
+      "title": "Quote of the Day by Elon Musk: 'Great companies are built on great products'",
+      "summary": "Elon Musk is a prominent billionaire entrepreneur, engineer, and tech mogul best known for founding and leading groundbreaking companies in space exploration, electric vehicles, and artificial intelligence.",
+      "url": "https://www.businesstoday.in/latest/world/story/quote-of-the-day-by-elon-musk-great-companies-are-built-on-great-products-575165-2026-12-23?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-23T02:00:05.000Z"
+    },
+    {
       "title": "Stock market today: Sensex plunges 250 points, Nifty50 opens below 25,400",
       "summary": "",
       "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-stock-market-today-23-december-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news/liveblog/136967601.cms",
@@ -159,6 +192,30 @@
       "publishedAt": "2026-12-23T01:04:35.000Z"
     },
     {
+      "title": "BT BIG STORY | From Scorpio to space: How Pawan Goenka reinvented himself",
+      "summary": "From engineering the Scorpio at Mahindra, to shaping India’s private space revolution, Pawan Goenka has repeatedly ventured into uncharted territory, and built for the future",
+      "url": "https://www.businesstoday.in/latest/corporate/story/bt-big-story-from-scorpio-to-space-how-pawan-goenka-reinvented-himself-575125-2026-12-23?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-23T00:30:09.000Z"
+    },
+    {
+      "title": "Pantone colour of the year 2027: 'Aqua Splash' blends nature, technology and well-being",
+      "summary": "The shade is designed to evoke a sense of clarity and rejuvenation while encouraging creativity across industries, including fashion, beauty, home interiors and product design",
+      "url": "https://www.businesstoday.in/latest/trends/story/pantone-colour-of-the-year-2027-aqua-splash-blends-nature-technology-and-well-being-575164-2026-12-23?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-22T20:30:33.000Z"
+    },
+    {
+      "title": "'Cancel Vizhinjam port if you have any shame': FM Sitharaman challenges Congress over Adani allegations",
+      "summary": "\"When you invite Adani, it is fine. When another state invites him, it becomes Adani-Modi,\" Sitharaman responds to the Congress",
+      "url": "https://www.businesstoday.in/latest/economy/story/cancel-vizhinjam-port-if-you-have-any-shame-fm-sitharaman-challenges-congress-over-adani-allegations-575168-2026-12-22?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-22T17:45:53.000Z"
+    },
+    {
       "title": "Sebi halves minimum SME IPO application size to Rs 1 lakh, allows single-share trading",
       "summary": "Sebi approved SME listing reforms, lowering the minimum IPO application to Rs 1 lakh and allowing single-share trading. It set a 500-allottee minimum and market-capitalisation thresholds for SME and main-board listings.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/sebi-announces-key-reforms-for-smes-ipo-application-size-halved-to-rs-1-lakh-single-share-trading-allowed/articleshow/136953502.cms",
@@ -167,12 +224,68 @@
       "publishedAt": "2026-12-22T14:15:00.000Z"
     },
     {
+      "title": "Toyota Urban Cruiser Ebella at ₹18.60 lakh? What to know about the ₹5 lakh discount",
+      "summary": "A seller is advertising the Toyota Urban Cruiser Ebella with ₹5 lakh off, taking the top E3 variant to ₹18.60 lakh. The full bill, the rivals and the checks to make.",
+      "url": "https://www.businesstoday.in/latest/trends/photo/toyota-urban-cruiser-ebella-at-rs18-60-lakh-what-to-know-about-the-rs5-lakh-discount-575145-2026-12-22?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-22T13:47:12.000Z"
+    },
+    {
+      "title": "India Inc salary hikes stay around 9% as rising inflation squeezes household budgets",
+      "summary": "The pressure was particularly sharp in some food categories, with onion inflation at 116.22% and garlic inflation at 60.74% in October.",
+      "url": "https://www.businesstoday.in/latest/economy/story/india-inc-salary-hikes-stay-around-9-as-rising-inflation-squeezes-household-budgets-575108-2026-12-22?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-22T12:55:48.000Z"
+    },
+    {
+      "title": "SEBI removes FPI disclosure framework: Can easier regulations bring foreign investors back to India?",
+      "summary": "SEBI has decided to scrap additional disclosure norms for foreign portfolio investors, seeking to simplify regulatory compliance and enhance India's appeal as a global investment destination.",
+      "url": "https://www.businesstoday.in/markets/story/sebi-removes-fpi-disclosure-framework-can-easier-regulations-bring-foreign-investors-back-to-india-575103-2026-12-22?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-22T12:44:38.000Z"
+    },
+    {
+      "title": "SpiceJet skips Parliamentary panel meeting; another meeting on airlines' financial viability in January",
+      "summary": "SpiceJet skipped a Parliamentary Standing Committee meeting on airline viability and passenger rights, prompting questions over its absence. The panel will convene another meeting in January to examine the financial health of domestic airlines.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/spicejet-skips-parliamentary-panel-meeting-another-meeting-on-airlines-financial-viability-in-january-575083-2026-12-22?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-22T12:01:27.000Z"
+    },
+    {
+      "title": "Warren Buffett to Jensen Huang: Business leaders who made global headlines in 2026",
+      "summary": "Warren Buffett died, Tim Cook handed over Apple and Jensen Huang lost and regained his job at Nvidia. The business leaders behind the biggest corporate stories of 2026.",
+      "url": "https://www.businesstoday.in/latest/trends/photo/warren-buffett-to-jensen-huang-business-leaders-who-made-global-headlines-in-2026-575061-2026-12-22?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-22T11:36:06.000Z"
+    },
+    {
       "title": "Scotch on the rocks: Why customs sought higher tariff despite India-UK deal",
       "summary": "The disagreement centred on the import-duty treatment of Scotch whisky brought into India in bulk and bottled domestically.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/scotch-on-the-rocks-why-customs-sought-162-5-duty-vs-75-despite-india-uk-deal-and-the-resolution/articleshow/136948849.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-22T11:08:14.000Z"
+    },
+    {
+      "title": "Astrology apps beat dating platforms in India for first time as downloads surge 107%",
+      "summary": "Astrology apps recorded more than 190 million downloads in India between January and November 2026, marking a 107% year-on-year increase",
+      "url": "https://www.businesstoday.in/technology/news/story/astrology-apps-beat-dating-platforms-in-india-for-first-time-as-downloads-surge-107-575032-2026-12-22?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-22T11:00:42.000Z"
+    },
+    {
+      "title": "1.08 lakh EVs, zero road tax and Rs 30,000 subsidy: Why Delhi is going electric",
+      "summary": "Delhi's EV registrations rose 51.8% to 1.08 lakh in 2026, with zero road tax, Rs 30,000 electric scooter subsidies and upcoming curbs on petrol two-wheelers under its new EV policy.",
+      "url": "https://www.businesstoday.in/latest/photo/1-08-lakh-evs-zero-road-tax-and-rs-30000-subsidy-why-delhi-is-going-electric-575031-2026-12-22?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-22T10:41:30.000Z"
     },
     {
       "title": "Government summons Meta over takedowns of posts on Facebook, Instagram",
@@ -191,12 +304,60 @@
       "publishedAt": "2026-12-22T10:29:03.000Z"
     },
     {
+      "title": "12,000mAh battery, 10,000-metre drop test: Oppo's new smartphone is unlike any of its predecessors",
+      "summary": "Oppo A7 Ultra is set to launch on December 24 with a massive 12,000mAh battery, a record-setting 10,000-metre drop test, IP69K protection and claims of seven years of battery life.",
+      "url": "https://www.businesstoday.in/technology/photo/12000mah-battery-10000-metre-drop-test-oppos-new-smartphone-is-unlike-any-of-its-predecessors-575028-2026-12-22?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-22T10:28:58.000Z"
+    },
+    {
+      "title": "JSW eyes Rs 45,000 crore investment in Singur, plans EV hub 18 years after Tata Nano exit",
+      "summary": "JSW Group has proposed a Rs 45,000 crore investment in Singur, including an EV manufacturing plant on the former Tata Nano site. The West Bengal government plans to acquire land at market rates and complete the handover within a month, reviving Singur's industrial ambitions.",
+      "url": "https://www.businesstoday.in/india/story/jsw-eyes-rs-45000-crore-investment-in-singur-plans-ev-hub-18-years-after-tata-nano-exit-575026-2026-12-22?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-22T10:21:38.000Z"
+    },
+    {
       "title": "Low water reserves, slow Rabi sowing raise concerns over food inflation in coming months",
       "summary": "Low reservoir levels and delayed Rabi sowing could sustain food inflation, while prolonged El Nino threatens next year's monsoon. JM Financial reported reservoirs below 60 per cent capacity nationwide, with northern and southern regions facing particular concerns.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/low-water-reserves-slow-rabi-sowing-raise-concerns-over-food-inflation-in-coming-months/articleshow/136947699.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-22T10:21:32.000Z"
+    },
+    {
+      "title": "India's foodgrain stocks more than double buffer norm at 676 lakh tonnes",
+      "summary": "Central Pool stocks of wheat and rice stood at 676.43 lakh tonnes on October 1, 2025, against the prescribed buffer requirement of 307.70 lakh tonnes. The government maintains a strategic reserve of 50 lakh tonnes to meet emergencies.",
+      "url": "https://www.businesstoday.in/latest/economy/story/indias-foodgrain-stocks-more-than-double-buffer-norm-at-676-lakh-tonnes-575022-2026-12-22?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-22T10:03:19.000Z"
+    },
+    {
+      "title": "CCPA names nine companies penalised for dark patterns; Ola, Rapido top the list",
+      "summary": "The consumer watchdog found practices ranging from hidden checkout charges and pre-ticked subscriptions to prompts nudging ride-hailing customers to pay extra. Only 32 e-commerce platforms have submitted voluntary self-declarations of compliance with the dark-pattern guidelines.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/ccpa-names-nine-companies-penalised-for-dark-patterns-ola-rapido-top-the-list-575018-2026-12-22?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-22T09:56:36.000Z"
+    },
+    {
+      "title": "Union Budget 2027: From SEZs to power companies, a look at India's ₹4.45 lakh crore corporate tax breaks",
+      "summary": "According to data shared by Minister of State for Finance Pankaj Chaudhary in the Rajya Sabha on December 22, the projected gross revenue impact of corporate tax incentives stood at Rs 1.03 lakh crore in FY25, compared with Rs 75,151 crore in FY21.",
+      "url": "https://www.businesstoday.in/union-budget/story/union-budget-2027-from-sezs-to-power-companies-a-look-at-indias-rs4-45-lakh-crore-corporate-tax-breaks-575016-2026-12-22?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-22T09:50:37.000Z"
+    },
+    {
+      "title": "Infosys, NHAI, gaming firms top list of entities in GST irregularities",
+      "summary": "MoS Finance informs Rajya Sabha that 20,974 GST evasion cases involving Rs 3.24 lakh crore were booked against companies between FY22 and FY26.",
+      "url": "https://www.businesstoday.in/latest/economy/story/infosys-nhai-gaming-firms-top-list-of-entities-in-gst-irregularities-575017-2026-12-22?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-22T09:45:18.000Z"
     },
     {
       "title": "Indo-Russia JV unveils Vande Bharat sleeper final production livery; check stunning pics",
