@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-25T07:28:31.950Z",
-  "articlesCount": 20,
-  "sourcesOk": 3,
+  "lastUpdated": "2026-12-25T07:47:18.060Z",
+  "articlesCount": 40,
+  "sourcesOk": 4,
   "sourcesTotal": 9,
   "sourceStatus": [
     {
@@ -12,8 +12,9 @@
     },
     {
       "source": "Business Today",
-      "status": "failed",
-      "articles": 0
+      "status": "ok",
+      "articles": 20,
+      "feedUsed": "https://www.businesstoday.in/rssfeeds/?id=225346"
     },
     {
       "source": "Zee Business",
@@ -55,12 +56,36 @@
   ],
   "articles": [
     {
+      "title": "Anand Mahindra’s 2027 vision: ‘Road-reading’ EVs and why AI is India’s big opportunity",
+      "summary": "In his annual New Year message to the Mahindra Group, the Chairman leans on the company’s “Sixth Sense” and “off-road DNA” to navigate technological disruption, climate leadership, and a generational bet on higher education.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/anand-mahindras-2027-vision-road-reading-evs-and-why-ai-is-indias-big-opportunity-575659-2026-12-25?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-25T05:59:18.000Z"
+    },
+    {
       "title": "Woman’s Rs 2.25 crore property sale draws Rs 1.57 crore tax hit; ITAT grants relief",
       "summary": "A woman sold a property for Rs 2.25 crore in January 2022. She kept the capital gains in a bank account. She subsequently purchased another residential property for Rs 1.6 crore in December 2023.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/woman-sells-property-for-rs-2-25-crore-but-says-sons-death-changed-plans-to-sell-it-furnished-inadvertently-claims-improvement-costs-keeps-capital-gains-in-bank-account-and-later-buys-rs-1-6-crore-house-but-taxman-denies-section-54f-relief-and-adds-rs-1-57-crore-before-itat-delhi-gives-relief/articleshow/137031609.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-25T04:30:07.000Z"
+    },
+    {
+      "title": "Cash-strapped SpiceJet loses airport offices while flight suspension runs till December 31",
+      "summary": "After operating no scheduled flights on December 3, the airline initially paused services from December 5 to 10 — calling it \"a brief window to regroup\" — before extending the halt first to December 17 and then to the end of the month.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/cash-strapped-spicejet-loses-airport-offices-while-flight-suspension-runs-till-december-31-575652-2026-12-25?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-25T04:26:50.000Z"
+    },
+    {
+      "title": "SEBI flags Sundaram-Clayton company secretary’s TVS Motor payroll, echoing Lakshmi Venu’s concerns",
+      "summary": "Regulators reportedly found that the March 30 retention lacked a prior recommendation from the Nomination and Remuneration Committee, and saw no clear discussion of his pay or employment terms in the minutes of May 14 meetings cited by the company.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/sebi-flags-sundaram-clayton-company-secretarys-tvs-motor-payroll-echoing-lakshmi-venus-concerns-575651-2026-12-25?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-25T04:12:37.000Z"
     },
     {
       "title": "Lok Sabha clears GST bills, officials to lose powers to arrest",
@@ -95,6 +120,14 @@
       "publishedAt": "2026-12-25T02:52:43.000Z"
     },
     {
+      "title": "Japan’s SMFG wants to double stake in Yes Bank to over 51%, infuse up to ₹40,000 crore: Report",
+      "summary": "As part of the transaction, SMBC is expected to make an open offer for an additional 26% stake from minority shareholders.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/japans-smfg-wants-to-double-stake-in-yes-bank-to-over-51-percent-infuse-up-to-rs-40000-crore-report-575648-2026-12-25?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-25T02:49:41.000Z"
+    },
+    {
       "title": "BIT more predictable & efficient",
       "summary": "",
       "url": "https://timesofindia.indiatimes.com/business/india-business/bit-more-predictable-efficient/articleshow/137030890.cms",
@@ -127,12 +160,60 @@
       "publishedAt": "2026-12-25T02:03:18.000Z"
     },
     {
+      "title": "Quote of the Day by Anand Mahindra: 'I have always said that, more than 'big bang' reforms, it is every day what is happening, changing on the ground'",
+      "summary": "The quote reflects on how material success and wealth alone cannot guarantee lasting happiness.",
+      "url": "https://www.businesstoday.in/india/story/quote-of-the-day-by-anand-mahindra-i-have-always-said-that-more-than-big-bang-reforms-it-is-every-day-what-is-happening-changing-on-the-ground-575644-2026-12-25?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-25T02:00:11.000Z"
+    },
+    {
       "title": "Key milestone: BHEL completes testing of Vande Bharat sleeper propulsion system",
       "summary": "Vande Bharat sleeper train project: The testing was carried out at BHEL’s Centre for Electric Transportation in Bhopal. With this milestone, the company joins a select group of Indian enterprises with the capability to develop, integrate and validate complete …",
       "url": "https://timesofindia.indiatimes.com/business/india-business/bhel-completes-critical-propulsion-system-testing-for-vande-bharat-sleeper-trains-big-milestone-for-joint-venture-with-titagarh-wagons-which-aims-to-manufacture-80-new-indian-railways-semi-high-speed-train-sets/articleshow/137020270.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-25T01:40:54.000Z"
+    },
+    {
+      "title": "Buying a car in 2027? Five upcoming models from Tata, Maruti, Mahindra and others worth watching",
+      "summary": "From Hyundai Ioniq P and Mahindra Beacon to Maruti Suzuki YMC, Renault Bridger and Tata Avinya X, explore five upcoming cars expected to shake up India's automobile market in 2027.",
+      "url": "https://www.businesstoday.in/latest/photo/buying-a-car-in-2027-five-upcoming-models-from-tata-maruti-mahindra-and-others-worth-watching-575498-2026-12-25?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-25T01:00:11.000Z"
+    },
+    {
+      "title": "320kmph speed, 21km tunnel: When can you finally ride India's first bullet train?",
+      "summary": "India's first bullet train targets trials by June 2027, with a 320kmph top speed, a 21km tunnel and a 508km corridor promising to connect Mumbai and Ahmedabad in just over two hours.",
+      "url": "https://www.businesstoday.in/latest/photo/320kmph-speed-21km-tunnel-when-can-you-finally-ride-indias-first-bullet-train-575500-2026-12-25?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-25T00:30:12.000Z"
+    },
+    {
+      "title": "Gold falls 16% globally in 2026: Why Indian investors may not be losing as much",
+      "summary": "International gold prices have fallen over 16% in 2026, heading for their worst annual performance since 2013. However, rupee depreciation has partly cushioned the impact for Indian investors, highlighting the role of currency movements in domestic gold returns.",
+      "url": "https://www.businesstoday.in/latest/economy/story/gold-falls-16-globally-in-2026-why-indian-investors-may-not-be-losing-as-much-575593-2026-12-25?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-25T00:15:06.000Z"
+    },
+    {
+      "title": "A Christmas tree worth Rs 125 crore? You can see it at Delhi's Taj Palace until January 5",
+      "summary": "Delhi's Taj Palace unveils a Rs 125 crore Christmas tree featuring a 50-carat diamond, rare gemstones and exquisite jewellery, eyeing a world record. See it until January 5, 2027.",
+      "url": "https://www.businesstoday.in/latest/photo/a-christmas-tree-worth-rs-125-crore-you-can-see-it-at-delhis-taj-palace-until-january-5-575492-2026-12-25?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-25T00:00:13.000Z"
+    },
+    {
+      "title": "Ozempic is shrinking appetites, but all-you-can-eat buffets are booming",
+      "summary": "The number of users is estimated at around three million and could rise to seven million in 2027, as cheaper options enter the market and more drug varieties receive regulatory approval",
+      "url": "https://www.businesstoday.in/latest/world/story/ozempic-is-shrinking-appetites-but-all-you-can-eat-buffets-are-booming-575333-2026-12-25?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-24T21:30:21.000Z"
     },
     {
       "title": "GST amendments: Lok Sabha clears three bills, how businesses benefit - explained in 10 points",
@@ -143,12 +224,52 @@
       "publishedAt": "2026-12-24T14:28:37.000Z"
     },
     {
+      "title": "New GST laws: 10 key changes for small businesses, traders and exporters",
+      "summary": "The changes follow recommendations made at the 57th GST Council meeting in October 2026 and form part of the government's broader efforts to improve ease of doing business",
+      "url": "https://www.businesstoday.in/latest/economy/story/new-gst-laws-10-key-changes-for-small-businesses-traders-and-exporters-575633-2026-12-24?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-24T14:23:37.000Z"
+    },
+    {
+      "title": "Gold loan crisis: Why drought-hit states could face a double financial blow in 2027",
+      "summary": "According to a report by 360 ONE Asset, there is a significant overlap between drought-affected regions and areas with a high concentration of gold loans, potentially compounding rural economic distress.",
+      "url": "https://www.businesstoday.in/latest/economy/story/gold-loan-crisis-why-drought-hit-states-could-face-a-double-financial-blow-in-2027-575618-2026-12-24?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-24T14:02:43.000Z"
+    },
+    {
       "title": "Accenture's IIT offer row: Is AI changing how students 'cheat' for jobs?",
       "summary": "A recent report by HirePro, a recruitment technology and hiring-services platform highlights the growing instances of AI-based cheating in interviews. The biggest takeaway is that remote hiring assessments are becoming more vulnerable to cheating.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/accenture-withdrew-iit-job-offers-over-suspected-malpractice-ai-assisted-cheating-the-new-hiring-threat/articleshow/137017695.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-24T13:58:25.000Z"
+    },
+    {
+      "title": "Failed UPI payments, delayed refunds and ATM disputes: What an RBI study reveals about banking complaints",
+      "summary": "A study published in the Reserve Bank of India's (RBI) December 2026 Bulletin found that digital payments, cards and transaction failures accounted for 21.6% of the complaints examined under the RBI Ombudsman Scheme, making them the largest complaint category.",
+      "url": "https://www.businesstoday.in/personal-finance/story/failed-upi-payments-delayed-refunds-and-atm-disputes-what-an-rbi-study-reveals-about-banking-complaints-575616-2026-12-24?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-24T13:33:01.000Z"
+    },
+    {
+      "title": "Gold adulteration alert: Govt flags unreliable rhenium detection devices, says GoldSense not BIS-approved",
+      "summary": "Consumer Affairs Secretary Nidhi Khare on Thursday said existing devices being promoted as comprehensive solutions for detecting adulteration with rhenium and other metals were unreliable.",
+      "url": "https://www.businesstoday.in/india/story/gold-adulteration-alert-govt-flags-unreliable-rhenium-detection-devices-says-goldsense-not-bis-approved-575605-2026-12-24?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-24T13:02:12.000Z"
+    },
+    {
+      "title": "PhonePe vs Paytm: 7x gap in UPI market share, but just ₹280 crore difference in net operating revenue",
+      "summary": "PhonePe's dominance in UPI and Paytm's strength in merchant monetisation are giving way to intensifying competition in financial services.",
+      "url": "https://www.businesstoday.in/industry/story/phonepe-vs-paytm-why-the-next-fintech-battle-could-be-fought-over-lending-rather-than-payments-575591-2026-12-24?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-24T12:28:09.000Z"
     },
     {
       "title": "Govt mulls easing pilot notice periods, relaxing international flying rules: Report",
@@ -159,12 +280,52 @@
       "publishedAt": "2026-12-24T12:23:06.000Z"
     },
     {
+      "title": "Lok Sabha passes three GST amendment bills; arrest powers, prosecution threshold and tax notices in focus",
+      "summary": "Introduced by Union Finance Minister Nirmala Sitharaman on Monday, the bills seek to amend the Central Goods and Services Tax (CGST) Act, Integrated Goods and Services Tax (IGST) Act and Union Territory Goods and Services Tax (UTGST) Act, 2017.",
+      "url": "https://www.businesstoday.in/latest/economy/story/lok-sabha-passes-three-gst-amendment-bills-arrest-powers-prosecution-threshold-and-tax-notices-in-focus-575574-2026-12-24?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-24T11:44:10.000Z"
+    },
+    {
+      "title": "'What happened to phone-call investments?': YSRCP targets Nara Lokesh over investment going to other states",
+      "summary": "The YSRCP cited nine companies that it claimed had either withdrawn their proposed projects in Andhra Pradesh or chosen other states for investments",
+      "url": "https://www.businesstoday.in/latest/economy/story/what-happened-to-phone-call-investments-ysrcp-targets-nara-lokesh-over-investment-going-to-other-states-575570-2026-12-24?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-24T11:40:46.000Z"
+    },
+    {
+      "title": "Direct tax overhaul likely in Budget as govt eyes faster refunds and faceless assessment fixes",
+      "summary": "With major rate cuts unlikely, the Centre may focus on easing compliance, rationalising TDS rules, and setting strict timelines for pending tax appeals",
+      "url": "https://www.businesstoday.in/latest/economy/story/direct-tax-overhaul-likely-in-budget-as-govt-eyes-faster-refunds-and-faceless-assessment-fixes-575568-2026-12-24?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-24T11:36:53.000Z"
+    },
+    {
       "title": "Bengaluru's gain, America's pain? Trump puts the hex on India's GCC gold rush",
       "summary": "",
       "url": "https://timesofindia.indiatimes.com/business/india-business/paychecks-in-bengaluru-pink-slips-in-nashville-donald-trump-takes-aim-at-indias-gcc-boom/articleshow/137013662.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-24T11:33:19.000Z"
+    },
+    {
+      "title": "'There's no easy way to say this...': EV cab startup Shoffr shuts down operations amid cash crunch",
+      "summary": "Shoffr's difficulties began in March 2026, when it agreed to a 70-car leasing deal, said co-founder and chief executive Vikas Bardia",
+      "url": "https://www.businesstoday.in/latest/corporate/story/ev-cab-startup-shoffr-shuts-down-operations-in-delhi-bengaluru-amid-cash-crunch-funding-woes-575559-2026-12-24?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-24T11:14:01.000Z"
+    },
+    {
+      "title": "SpiceJet faces repossession of all six Boeing aircraft as financial, regulatory troubles mount",
+      "summary": "SpiceJet could lose all six of its Boeing aircraft within weeks as lessors seek repossession over payment defaults potentially leaving the grounded airline with just two operational turboprops.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/spicejet-faces-repossession-of-all-six-boeing-aircraft-as-financial-regulatory-troubles-mount-575558-2026-12-24?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-24T11:07:18.000Z"
     },
     {
       "title": "Education Ministry seeks details from IITs after Accenture withdraws over 80 job offers",
