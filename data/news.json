@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-24T19:25:31.312Z",
-  "articlesCount": 40,
-  "sourcesOk": 4,
+  "lastUpdated": "2026-12-25T07:28:31.950Z",
+  "articlesCount": 20,
+  "sourcesOk": 3,
   "sourcesTotal": 9,
   "sourceStatus": [
     {
@@ -12,9 +12,8 @@
     },
     {
       "source": "Business Today",
-      "status": "ok",
-      "articles": 20,
-      "feedUsed": "https://www.businesstoday.in/rssfeeds/?id=225346"
+      "status": "failed",
+      "articles": 0
     },
     {
       "source": "Zee Business",
@@ -56,28 +55,92 @@
   ],
   "articles": [
     {
+      "title": "Woman’s Rs 2.25 crore property sale draws Rs 1.57 crore tax hit; ITAT grants relief",
+      "summary": "A woman sold a property for Rs 2.25 crore in January 2022. She kept the capital gains in a bank account. She subsequently purchased another residential property for Rs 1.6 crore in December 2023.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/woman-sells-property-for-rs-2-25-crore-but-says-sons-death-changed-plans-to-sell-it-furnished-inadvertently-claims-improvement-costs-keeps-capital-gains-in-bank-account-and-later-buys-rs-1-6-crore-house-but-taxman-denies-section-54f-relief-and-adds-rs-1-57-crore-before-itat-delhi-gives-relief/articleshow/137031609.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-25T04:30:07.000Z"
+    },
+    {
+      "title": "Lok Sabha clears GST bills, officials to lose powers to arrest",
+      "summary": "The Lok Sabha passed three GST bills to lower compliance costs and ease business burdens. They remove officers’ arrest powers, raise prosecution threshold to Rs 5 crore and waive notices below Rs 10,000.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/lok-sabha-clears-gst-bills-officials-to-lose-powers-to-arrest/articleshow/137031558.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-25T03:10:05.000Z"
+    },
+    {
+      "title": "October forex spends at $2.5bn, down 20% from September",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/october-forex-spends-at-2-5bn-down-20-from-september/articleshow/137031437.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-25T03:09:54.000Z"
+    },
+    {
+      "title": "Sensex falls 786 pts on US inflation data",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-falls-786-pts-on-us-inflation-data/articleshow/137031300.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-25T02:55:16.000Z"
+    },
+    {
+      "title": "Sebi plans automated PAN blocking for all UPSI cases",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/sebi-plans-automated-pan-blocking-for-all-upsi-cases/articleshow/137031356.cms",
+      "source": "Times of India Business",
+      "category": "regulatory",
+      "publishedAt": "2026-12-25T02:52:43.000Z"
+    },
+    {
+      "title": "BIT more predictable & efficient",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/bit-more-predictable-efficient/articleshow/137030890.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-25T02:49:33.000Z"
+    },
+    {
+      "title": "Stock market today: Check if NSE, BSE are open or shut for Christmas",
+      "summary": "A Christmas break will keep Indian stock exchanges shut on Friday, December 25, extending into the weekend. Markets reopen Monday, December 28, for their usual 9:15 a.m.–3:30 p.m. session.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-today-check-if-nse-bse-are-open-or-shut-for-christmas-december-25/articleshow/137031123.cms",
+      "source": "Times of India Business",
+      "category": "insurance",
+      "publishedAt": "2026-12-25T02:40:03.000Z"
+    },
+    {
+      "title": "RBI report: Inflation proving tough to control",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-report-inflation-proving-tough-to-control/articleshow/137030907.cms",
+      "source": "Times of India Business",
+      "category": "regulatory",
+      "publishedAt": "2026-12-25T02:07:45.000Z"
+    },
+    {
+      "title": "Government seeks to woo more foreign investment in state-run banks",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/government-seeks-to-woo-more-foreign-investment-in-state-run-banks/articleshow/137030856.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-25T02:03:18.000Z"
+    },
+    {
+      "title": "Key milestone: BHEL completes testing of Vande Bharat sleeper propulsion system",
+      "summary": "Vande Bharat sleeper train project: The testing was carried out at BHEL’s Centre for Electric Transportation in Bhopal. With this milestone, the company joins a select group of Indian enterprises with the capability to develop, integrate and validate complete …",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/bhel-completes-critical-propulsion-system-testing-for-vande-bharat-sleeper-trains-big-milestone-for-joint-venture-with-titagarh-wagons-which-aims-to-manufacture-80-new-indian-railways-semi-high-speed-train-sets/articleshow/137020270.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-25T01:40:54.000Z"
+    },
+    {
       "title": "GST amendments: Lok Sabha clears three bills, how businesses benefit - explained in 10 points",
       "summary": "GST amendments: The steps assume significance at a time when India is signing new trade deals with an aim to push exports and enhance ability to do business. The amendments are expected to benefit small businesses, traders, manufacturers and exporters in several ways.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/gst-amendments-what-changes-for-businesses-no-arrest-powers-for-tax-officers-to-penalty-cuts-top-10-points/articleshow/137018616.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-24T14:28:37.000Z"
-    },
-    {
-      "title": "New GST laws: 10 key changes for small businesses, traders and exporters",
-      "summary": "The changes follow recommendations made at the 57th GST Council meeting in October 2026 and form part of the government's broader efforts to improve ease of doing business",
-      "url": "https://www.businesstoday.in/latest/economy/story/new-gst-laws-10-key-changes-for-small-businesses-traders-and-exporters-575633-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-24T14:23:37.000Z"
-    },
-    {
-      "title": "Gold loan crisis: Why drought-hit states could face a double financial blow in 2027",
-      "summary": "According to a report by 360 ONE Asset, there is a significant overlap between drought-affected regions and areas with a high concentration of gold loans, potentially compounding rural economic distress.",
-      "url": "https://www.businesstoday.in/latest/economy/story/gold-loan-crisis-why-drought-hit-states-could-face-a-double-financial-blow-in-2027-575618-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-24T14:02:43.000Z"
     },
     {
       "title": "Accenture's IIT offer row: Is AI changing how students 'cheat' for jobs?",
@@ -88,30 +151,6 @@
       "publishedAt": "2026-12-24T13:58:25.000Z"
     },
     {
-      "title": "Failed UPI payments, delayed refunds and ATM disputes: What an RBI study reveals about banking complaints",
-      "summary": "A study published in the Reserve Bank of India's (RBI) December 2026 Bulletin found that digital payments, cards and transaction failures accounted for 21.6% of the complaints examined under the RBI Ombudsman Scheme, making them the largest complaint category.",
-      "url": "https://www.businesstoday.in/personal-finance/story/failed-upi-payments-delayed-refunds-and-atm-disputes-what-an-rbi-study-reveals-about-banking-complaints-575616-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-24T13:33:01.000Z"
-    },
-    {
-      "title": "Gold adulteration alert: Govt flags unreliable rhenium detection devices, says GoldSense not BIS-approved",
-      "summary": "Consumer Affairs Secretary Nidhi Khare on Thursday said existing devices being promoted as comprehensive solutions for detecting adulteration with rhenium and other metals were unreliable.",
-      "url": "https://www.businesstoday.in/india/story/gold-adulteration-alert-govt-flags-unreliable-rhenium-detection-devices-says-goldsense-not-bis-approved-575605-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-24T13:02:12.000Z"
-    },
-    {
-      "title": "PhonePe vs Paytm: 7x gap in UPI market share, but just ₹280 crore difference in net operating revenue",
-      "summary": "PhonePe's dominance in UPI and Paytm's strength in merchant monetisation are giving way to intensifying competition in financial services.",
-      "url": "https://www.businesstoday.in/industry/story/phonepe-vs-paytm-why-the-next-fintech-battle-could-be-fought-over-lending-rather-than-payments-575591-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-24T12:28:09.000Z"
-    },
-    {
       "title": "Govt mulls easing pilot notice periods, relaxing international flying rules: Report",
       "summary": "India is considering aviation rule changes to attract airlines and reduce the dominance of IndiGo and Air India. Proposals include changes to pilot notices, rules for routes abroad and service beyond cities, and airport slots for entrants.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/government-mulls-easing-pilot-notice-periods-relaxing-international-flying-rules-report/articleshow/137014778.cms",
@@ -120,52 +159,12 @@
       "publishedAt": "2026-12-24T12:23:06.000Z"
     },
     {
-      "title": "Lok Sabha passes three GST amendment bills; arrest powers, prosecution threshold and tax notices in focus",
-      "summary": "Introduced by Union Finance Minister Nirmala Sitharaman on Monday, the bills seek to amend the Central Goods and Services Tax (CGST) Act, Integrated Goods and Services Tax (IGST) Act and Union Territory Goods and Services Tax (UTGST) Act, 2017.",
-      "url": "https://www.businesstoday.in/latest/economy/story/lok-sabha-passes-three-gst-amendment-bills-arrest-powers-prosecution-threshold-and-tax-notices-in-focus-575574-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-24T11:44:10.000Z"
-    },
-    {
-      "title": "'What happened to phone-call investments?': YSRCP targets Nara Lokesh over investment going to other states",
-      "summary": "The YSRCP cited nine companies that it claimed had either withdrawn their proposed projects in Andhra Pradesh or chosen other states for investments",
-      "url": "https://www.businesstoday.in/latest/economy/story/what-happened-to-phone-call-investments-ysrcp-targets-nara-lokesh-over-investment-going-to-other-states-575570-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-24T11:40:46.000Z"
-    },
-    {
-      "title": "Direct tax overhaul likely in Budget as govt eyes faster refunds and faceless assessment fixes",
-      "summary": "With major rate cuts unlikely, the Centre may focus on easing compliance, rationalising TDS rules, and setting strict timelines for pending tax appeals",
-      "url": "https://www.businesstoday.in/latest/economy/story/direct-tax-overhaul-likely-in-budget-as-govt-eyes-faster-refunds-and-faceless-assessment-fixes-575568-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-24T11:36:53.000Z"
-    },
-    {
       "title": "Bengaluru's gain, America's pain? Trump puts the hex on India's GCC gold rush",
       "summary": "",
       "url": "https://timesofindia.indiatimes.com/business/india-business/paychecks-in-bengaluru-pink-slips-in-nashville-donald-trump-takes-aim-at-indias-gcc-boom/articleshow/137013662.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-24T11:33:19.000Z"
-    },
-    {
-      "title": "'There's no easy way to say this...': EV cab startup Shoffr shuts down operations amid cash crunch",
-      "summary": "Shoffr's difficulties began in March 2026, when it agreed to a 70-car leasing deal, said co-founder and chief executive Vikas Bardia",
-      "url": "https://www.businesstoday.in/latest/corporate/story/ev-cab-startup-shoffr-shuts-down-operations-in-delhi-bengaluru-amid-cash-crunch-funding-woes-575559-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-24T11:14:01.000Z"
-    },
-    {
-      "title": "SpiceJet faces repossession of all six Boeing aircraft as financial, regulatory troubles mount",
-      "summary": "SpiceJet could lose all six of its Boeing aircraft within weeks as lessors seek repossession over payment defaults potentially leaving the grounded airline with just two operational turboprops.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/spicejet-faces-repossession-of-all-six-boeing-aircraft-as-financial-regulatory-troubles-mount-575558-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-24T11:07:18.000Z"
     },
     {
       "title": "Education Ministry seeks details from IITs after Accenture withdraws over 80 job offers",
@@ -192,28 +191,12 @@
       "publishedAt": "2026-12-24T07:47:59.000Z"
     },
     {
-      "title": "‘Doubling flights from Mumbai’: Air India to shift major operational hub, says N Chandrasekaran",
-      "summary": "Addressing a press conference alongside Tata Sons Chairman N Chandrasekaran and senior Air India management, Fadnavis said the number of international destinations connected from Mumbai every week would rise to 21 from the current three, while services would i…",
-      "url": "https://www.businesstoday.in/latest/corporate/story/doubling-flights-from-mumbai-air-india-to-shift-major-operational-hub-says-n-chandrasekaran-575480-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-24T07:38:23.000Z"
-    },
-    {
       "title": "Cash is still king? Currency in circulation jumps 142% in 10 years despite digital boom",
       "summary": "India's cash stock reached Rs 43.46 lakh crore by October 2026, while officials said demand reflects economic needs and growth remains below pre-demonetisation levels. Digital payment volumes grew 33-fold between 2016 and 2025 as smartphones and UPI spread.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/cash-is-still-king-currency-in-circulation-jumps-142-in-10-years-despite-digital-boom/articleshow/137006512.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-24T07:13:49.000Z"
-    },
-    {
-      "title": "Rupee likely to face depreciation pressure as strong dollar, crude oil above $90 weigh",
-      "summary": "The rupee had initially strengthened to a nine-month high of around 91.87, supported by sustained foreign portfolio inflows and improved sentiment following the announcement of the India-US interim trade agreement and the landmark India-EU trade deal.",
-      "url": "https://www.businesstoday.in/latest/economy/story/rupee-likely-to-face-depreciation-pressure-as-strong-dollar-crude-oil-above-usd-90-weigh-575471-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-24T07:06:23.000Z"
     },
     {
       "title": "Shirt trader's deposits during demonetisation draw Rs 1.38 crore tax addition; what ITAT said",
@@ -224,156 +207,12 @@
       "publishedAt": "2026-12-24T06:35:00.000Z"
     },
     {
-      "title": "Gold loan: Nearly 28% of outstanding loans fall in elevated-risk categories — what borrowers should know",
-      "summary": "India's gold loan portfolio has surged to ₹23.3 lakh crore, with nearly 28% of outstanding loans falling in high and very high-risk categories.",
-      "url": "https://www.businesstoday.in/personal-finance/story/gold-loan-nearly-28-of-outstanding-loans-fall-in-elevated-risk-categories-what-borrowers-should-know-575463-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-24T06:22:52.000Z"
-    },
-    {
       "title": "UP adds 5,700 km of rail tracks in 12 years, Switzerland has 5,500 kilometres: Vaishnaw",
       "summary": "Railway Minister Ashwini Vaishnaw also said that approximately 5,700 kilometres of railway tracks had been laid across Uttar Pradesh over the past 12 years.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/india-adds-over-36000-km-of-railway-tracks-in-a-decade-while-uttar-pradesh-alone-gets-5700-km-in-12-years-says-ashwini-vaishnaw-the-minister-compares-the-states-expansion-to-switzerlands-entire-5500-km-railway-network/articleshow/136975219.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-24T04:40:00.000Z"
-    },
-    {
-      "title": "Which stocks should you buy on December 24, 2026?",
-      "summary": "Top stock market recommendations: Exide Industries, Tata Consumer Products, and Fortis Healthcare are the top stocks to buy today on December 24, 2026, according to Aakash K Hindocha, Vice President - Research, Nuvama Professional Clients Group/Nuvama Wealth.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-24-2026-exide-industries-tata-consumer-products-fortis-healthcare-best-stocks-to-buy-today/articleshow/137002041.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-24T03:53:47.000Z"
-    },
-    {
-      "title": "Quote of the Day by Azim Premji: 'The customer is a remarkably selfish person: He takes the relationship to where the execution is in his favor'",
-      "summary": "Often referred to as the \"Czar of the Indian IT Industry,\" he is best known for transforming Wipro Limited from a small family-run cooking oil business into a multi-billion-dollar global software and outsourcing giant.",
-      "url": "https://www.businesstoday.in/india/story/quote-of-the-day-by-azim-premji-the-customer-is-a-remarkably-selfish-person-he-takes-the-relationship-to-where-the-execution-is-in-his-favor-575409-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-24T02:00:04.000Z"
-    },
-    {
-      "title": "Oil prices continue to fall as Trump rules out immediate military action against Iran",
-      "summary": "Markets faced competing signals as oil slipped: Trump’s rejection of military action against Iran eased immediate supply fears, but attacks on Saudi energy sites and three tankers near Iraq’s Basra port kept regional risks in focus.",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-continue-to-fall-as-trump-rules-out-immediate-military-action-against-iran/articleshow/137000594.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-24T02:00:03.000Z"
-    },
-    {
-      "title": "In a first, private sector executive to helm BSNL",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/in-a-first-private-sector-executive-to-helm-bsnl/articleshow/137000596.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-24T01:56:10.000Z"
-    },
-    {
-      "title": "Net banking hit by malicious traffic, says Indian Bank",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/net-banking-hit-by-malicious-traffic-says-indian-bank/articleshow/137000509.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-24T01:44:17.000Z"
-    },
-    {
-      "title": "GST law tweaks to ensure ease of doing business: Finance minister",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/gst-law-tweaks-to-ensure-ease-of-doing-business-finance-minister/articleshow/137000480.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-24T01:40:30.000Z"
-    },
-    {
-      "title": "Young hires decline as IT workforce gets older",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/young-hires-decline-as-it-workforce-gets-older/articleshow/137000420.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-24T01:37:41.000Z"
-    },
-    {
-      "title": "Samsung weighs expanding exports amid FTA boost",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/samsung-weighs-expanding-exports-amid-fta-boost/articleshow/137000385.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-24T01:32:03.000Z"
-    },
-    {
-      "title": "Svatantra lists at 2% premium, microfin co valued at Rs 10.4k cr",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/svatantra-lists-at-2-premium-microfin-co-valued-at-rs-10-4k-cr/articleshow/137000337.cms",
-      "source": "Times of India Business",
-      "category": "insurance",
-      "publishedAt": "2026-12-24T01:28:56.000Z"
-    },
-    {
-      "title": "9-day vacation with just 2 regular leaves? Save these dates from the 2027 holiday calendar",
-      "summary": "Plan your 2027 vacations with 17 gazetted holidays and 32 restricted holidays. Discover how to maximise long weekends and enjoy nine-day breaks with just a few days of annual leave.",
-      "url": "https://www.businesstoday.in/latest/photo/9-day-vacation-with-just-2-regular-leaves-save-these-dates-from-the-2027-holiday-calendar-575355-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-24T01:15:04.000Z"
-    },
-    {
-      "title": "Private lift, glass house, 100-year-old well: Inside Ajay Devgn and Kajol's lavish Goa villa",
-      "summary": "Step inside Ajay Devgn and Kajol's luxurious Goa villa, featuring five bedrooms, a private lift, a swimming pool, a glass house, lush gardens and a restored, century-old private well.",
-      "url": "https://www.businesstoday.in/latest/photo/private-lift-glass-house-100-year-old-well-inside-ajay-devgn-and-kajols-lavish-goa-villa-575353-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-24T01:00:07.000Z"
-    },
-    {
-      "title": "9-foot hair, 125 T-shirts, 12,345 pull-ups: Eight unbelievable world records of 2026",
-      "summary": "From nine-foot hair and a 55-metre chocolate train to running a marathon in 125 T-shirts and completing 12,345 pull-ups, discover eight extraordinary Guinness World Records of 2026.",
-      "url": "https://www.businesstoday.in/latest/photo/9-foot-hair-125-t-shirts-12345-pull-ups-eight-unbelievable-world-records-of-2026-575358-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-24T00:45:03.000Z"
-    },
-    {
-      "title": "Customer loyalty cannot be taken for granted: Tata chairman Chandrasekaran",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/customer-loyalty-cannot-be-taken-for-granted-tata-chairman-chandrasekaran/articleshow/136999770.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-24T00:34:38.000Z"
-    },
-    {
-      "title": "BT BIG STORY | Are your grocery bills climbing? It could get worse",
-      "summary": "From onions and garlic to lemons and ginger, soaring food prices are making everyday kitchen essentials increasingly expensive. Here’s what’s driving the grocery bill shock.",
-      "url": "https://www.businesstoday.in/latest/economy/story/bt-big-story-are-your-grocery-bills-climbing-it-could-get-worse-575391-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "insurance",
-      "publishedAt": "2026-12-24T00:30:06.000Z"
-    },
-    {
-      "title": "Want 0001, 0007 or 9999 on your car? Here's how much a VIP number could cost",
-      "summary": "Want a VIP number plate like 0001, 0007 or 9999? Find out how to apply online, participate in auctions, understand registration costs and avoid traffic challans for fancy plates.",
-      "url": "https://www.businesstoday.in/latest/photo/want-0001-0007-or-9999-on-your-car-heres-how-much-a-vip-number-could-cost-575363-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-24T00:30:06.000Z"
-    },
-    {
-      "title": "212km range, space for two helmets: Meet TVS' feature-packed electric scooter",
-      "summary": "The TVS iQube ST electric scooter offers a claimed 212km range, 82kmph top speed, 32-litre underseat storage, portable charging and a seven-inch touchscreen at Rs 1.78 lakh.",
-      "url": "https://www.businesstoday.in/latest/photo/212km-range-space-for-two-helmets-meet-tvs-feature-packed-electric-scooter-575364-2026-12-24?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-24T00:15:03.000Z"
-    },
-    {
-      "title": "Gold vs silver: Which precious metal should you buy in 2027?",
-      "summary": "Gold is traditionally seen as a safe haven during turbulent times, while silver has a dual identity: it is both an investment asset and an industrial metal. But this year saw safe haven bets also hitting a new low for gold.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-vs-silver-after-spectacular-crash-in-2026-which-precious-metal-has-a-better-future-in-2027/articleshow/136985705.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-23T13:52:28.000Z"
     }
   ]
 }
