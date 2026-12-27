@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T17:02:35.131Z",
+  "lastUpdated": "2026-12-27T22:47:15.940Z",
   "articlesCount": 38,
   "sourcesOk": 4,
   "sourcesTotal": 9,
@@ -55,6 +55,22 @@
     }
   ],
   "articles": [
+    {
+      "title": "Kirana overtakes phones in online retail purchases; quick commerce sales hit $20bn",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/kirana-overtakes-phones-in-online-retail-purchases-quick-commerce-sales-hit-20bn/articleshow/137090371.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-27T18:59:10.000Z"
+    },
+    {
+      "title": "Boost exports, review outdated laws: PM Modi outlines three priorities for states, calls for FTA push",
+      "summary": "The Prime Minister called upon states to develop product-specific and district-level strategies to maximise the benefits of free trade agreements",
+      "url": "https://www.businesstoday.in/latest/economy/story/1-trillion-in-exports-this-fiscal-pm-modi-outlines-three-priorities-for-states-calls-for-fta-push-575810-2026-12-27?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-27T17:05:17.000Z"
+    },
     {
       "title": "'First sign FTAs with all 8 high-income countries': Ex-CEA responds to Amitabh Kant's pitch for India to join CPTPP",
       "summary": "India has shown it can negotiate with the developed world: the EU, UK, USA, EFTA, Canada, Australia. The logical next step is the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, says Amitabh Kant",
@@ -240,14 +256,6 @@
       "publishedAt": "2026-12-27T08:22:53.000Z"
     },
     {
-      "title": "FPIs dump Rs 1 lakh crore in Indian equities in 2026: Will foreign money return in 2027?",
-      "summary": "Foreign portfolio investors pulled Rs 1.06 lakh crore from Indian equities in 2026, extending annual outflows for a second year. Strong November buying and further December purchases narrowed the deficit, raising hopes of a return in 2027.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/fpis-dump-rs-1-lakh-crore-in-indian-equities-in-2026-will-foreign-money-return-in-2027/articleshow/137077071.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-12-27T07:24:17.000Z"
-    },
-    {
       "title": "Quote of the Day by Mukesh Ambani: 'Even today, we reinvent our business every three, four, or five years in terms of what we do'",
       "summary": "Under his leadership, RIL has grown into India’s largest private-sector conglomerate, with interests spanning energy, petrochemicals, retail and telecommunications.",
       "url": "https://www.businesstoday.in/india/story/quote-of-the-day-by-mukesh-ambani-even-today-we-reinvent-our-business-every-three-four-or-five-years-in-terms-of-what-we-do-575757-2026-12-27?utm_source=rssfeed",
@@ -350,14 +358,6 @@
       "source": "Business Today",
       "category": "markets",
       "publishedAt": "2026-12-26T00:30:38.000Z"
-    },
-    {
-      "title": "World's best countries for remote work in 2026: Spain ranks no. 1, check top 10 list",
-      "summary": "Spain secured the top position with an overall score of 85.36 out of 100, placing it ahead of New Zealand, which scored 80.35. Uruguay ranked third with 80.34, followed by Greece at 80.19 and Estonia at 80.03",
-      "url": "https://www.businesstoday.in/latest/world/story/worlds-best-countries-for-remote-work-in-2026-spain-ranks-no-1-check-top-10-list-575699-2026-12-26?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-25T20:30:17.000Z"
     }
   ]
 }
