@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T14:16:26.706Z",
+  "lastUpdated": "2026-12-27T17:02:35.131Z",
   "articlesCount": 38,
   "sourcesOk": 4,
   "sourcesTotal": 9,
@@ -55,6 +55,46 @@
     }
   ],
   "articles": [
+    {
+      "title": "'First sign FTAs with all 8 high-income countries': Ex-CEA responds to Amitabh Kant's pitch for India to join CPTPP",
+      "summary": "India has shown it can negotiate with the developed world: the EU, UK, USA, EFTA, Canada, Australia. The logical next step is the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, says Amitabh Kant",
+      "url": "https://www.businesstoday.in/latest/economy/story/first-sign-ftas-with-all-8-high-income-countries-ex-cea-arvind-virmani-on-amitabh-kants-cptpp-pitch-575809-2026-12-27?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-27T16:32:36.000Z"
+    },
+    {
+      "title": "PM Modi asks states to frame district-level strategies to tap FTA opportunities",
+      "summary": "Modi urged states to develop district-level export strategies, pursue new markets and target one trillion dollars. He also asked each state to raise one tourism destination to international standards, using India's global profile.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/pm-modi-asks-states-to-frame-district-level-strategies-to-tap-fta-opportunities/articleshow/137085639.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-27T15:31:04.000Z"
+    },
+    {
+      "title": "Japan's SMFG eyes 51% stake in Yes Bank in a deal worth over $8 billion",
+      "summary": "After RBI approval, SMFG is pursuing a 51% holding in Yes Bank via SMBC and an open offer, with investment potentially topping 1.3 trillion yen. It currently owns 24.99%, following its 2025 purchase from SBI and other shareholders.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/japans-smfg-eyes-51-stake-in-yes-bank-in-a-deal-worth-over-8-billion/articleshow/137084974.cms",
+      "source": "Times of India Business",
+      "category": "regulatory",
+      "publishedAt": "2026-12-27T15:21:54.000Z"
+    },
+    {
+      "title": "'Bihar is to India what India is to the world': Fund manager says state will not lag behind for too long",
+      "summary": "'As major investment happens in UP and now WB too, as China invests in Nepal if only to try to spite India, as Bhutan and India's North East and central states develop (including Jharkhand) - Bihar rises,' says Harsh Gupta Madhusudan",
+      "url": "https://www.businesstoday.in/latest/economy/story/bihar-is-to-india-what-india-is-to-the-world-fund-manager-says-state-will-not-lag-behind-for-too-long-575807-2026-12-27?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-27T15:13:56.000Z"
+    },
+    {
+      "title": "Foreign money, AI and mega deals: What will shape India's financial sector in 2027",
+      "summary": "Equirus sees investment, consolidation and technology-led change shaping India’s financial services sector in 2027. Four 2026 deals approached Rs 1 lakh crore, signaling global interest and active capital markets.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/foreign-money-ai-and-mega-deals-what-will-shape-indias-financial-sector-in-2027/articleshow/137084145.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-27T14:29:28.000Z"
+    },
     {
       "title": "Govt plans aviation policy revamp to boost new airlines; pilot notice, airport slot rules under review",
       "summary": "India is weighing changes to its aviation policy to make it easier for airlines to launch and grow. Options include shorter pilot notice periods, airport slot reservations, and revised rules for international routes.",
@@ -208,30 +248,6 @@
       "publishedAt": "2026-12-27T07:24:17.000Z"
     },
     {
-      "title": "Petrol pump owner reports Rs 39.64L income, taxman raises it to Rs 60.73L; what ITAT said",
-      "summary": "A man had a petrol pump in Bangalore and in July 2023 he filed his income tax return (ITR), reporting a total income of Rs 39.64 lakh from the sale of petrol and diesel.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/a-petrol-pump-owner-who-declared-rs-39-64-lakh-income-saw-his-assessed-income-rise-to-rs-60-73-lakh-after-the-taxman-disallowed-rs-21-08-lakh-in-staff-food-and-labour-costs-itat-bangalore-grants-relief-after-considering-his-ledger-extracts-sample-vouchers-and-audited-books/articleshow/137042685.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-27T05:31:00.000Z"
-    },
-    {
-      "title": "Crypto firm Coinbase hacked, attackers steal 'corporate cash' by exploiting system bug",
-      "summary": "Coinbase said attackers exploited a deposit bug to steal corporate funds, without affecting customers or operations. Jeff Lunglhofer said the vulnerability was fixed, and Coinbase pursued the attackers while seeking recovery.",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/crypto-exchange-coinbase-hacked-attackers-steal-corporate-cash-by-exploiting-system-bug/articleshow/137074577.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-27T03:54:54.000Z"
-    },
-    {
-      "title": "Loan repaid, recovery calls continue: 5 bank service failures behind most complaints",
-      "summary": "The study examined 1,08,178 complaints that were resolved in favour of customers during 2025-26. It found that five recurring service-related issues together accounted for 30.7 per cent of the complaints analysed, indicating shortcomings in processes that shou…",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/customers-repay-loans-but-face-recovery-calls-wait-for-refunds-and-struggle-to-get-loan-closure-papers-rbi-study-finds-five-recurring-bank-service-failures-accounted-for-30-7-of-complaints-as-banks-fail-to-close-the-loop/articleshow/137053002.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-27T03:31:00.000Z"
-    },
-    {
       "title": "Quote of the Day by Mukesh Ambani: 'Even today, we reinvent our business every three, four, or five years in terms of what we do'",
       "summary": "Under his leadership, RIL has grown into India’s largest private-sector conglomerate, with interests spanning energy, petrochemicals, retail and telecommunications.",
       "url": "https://www.businesstoday.in/india/story/quote-of-the-day-by-mukesh-ambani-even-today-we-reinvent-our-business-every-three-four-or-five-years-in-terms-of-what-we-do-575757-2026-12-27?utm_source=rssfeed",
@@ -342,22 +358,6 @@
       "source": "Business Today",
       "category": "markets",
       "publishedAt": "2026-12-25T20:30:17.000Z"
-    },
-    {
-      "title": "Gold loan relief: Borrowers may get up to two extra years to repay loans as lenders approach RBI",
-      "summary": "Under the proposed arrangement, borrowers facing financial difficulties could request an extension of their loan tenure by making partial repayments",
-      "url": "https://www.businesstoday.in/latest/economy/story/gold-loan-relief-borrowers-may-get-up-to-two-extra-years-to-repay-loans-as-lenders-approach-rbi-575706-2026-12-25?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-25T15:53:31.000Z"
-    },
-    {
-      "title": "'Ajay Singh could leave India by Dec 28': SpiceJet employees approach govt over unpaid salaries, alleged misuse of funds",
-      "summary": "SpiceJet's scheduled flights remain suspended until December 31, trading in its shares has been halted, and the AAI has directed the airline to vacate offices at government-run airports.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/ajay-singh-could-leave-india-by-december-28-spicejet-employees-approach-govt-over-unpaid-salaries-flag-alleged-misuse-of-funds-575700-2026-12-25?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-25T14:44:33.000Z"
     }
   ]
 }
