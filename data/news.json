@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-26T22:38:58.524Z",
-  "articlesCount": 40,
+  "lastUpdated": "2026-12-27T06:53:46.555Z",
+  "articlesCount": 38,
   "sourcesOk": 4,
   "sourcesTotal": 9,
   "sourceStatus": [
@@ -13,7 +13,7 @@
     {
       "source": "Business Today",
       "status": "ok",
-      "articles": 20,
+      "articles": 18,
       "feedUsed": "https://www.businesstoday.in/rssfeeds/?id=225346"
     },
     {
@@ -55,6 +55,70 @@
     }
   ],
   "articles": [
+    {
+      "title": "Petrol pump owner reports Rs 39.64L income, taxman raises it to Rs 60.73L; what ITAT said",
+      "summary": "A man had a petrol pump in Bangalore and in July 2023 he filed his income tax return (ITR), reporting a total income of Rs 39.64 lakh from the sale of petrol and diesel.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/a-petrol-pump-owner-who-declared-rs-39-64-lakh-income-saw-his-assessed-income-rise-to-rs-60-73-lakh-after-the-taxman-disallowed-rs-21-08-lakh-in-staff-food-and-labour-costs-itat-bangalore-grants-relief-after-considering-his-ledger-extracts-sample-vouchers-and-audited-books/articleshow/137042685.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-27T05:31:00.000Z"
+    },
+    {
+      "title": "Crypto firm Coinbase hacked, attackers steal 'corporate cash' by exploiting system bug",
+      "summary": "Coinbase said attackers exploited a deposit bug to steal corporate funds, without affecting customers or operations. Jeff Lunglhofer said the vulnerability was fixed, and Coinbase pursued the attackers while seeking recovery.",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/crypto-exchange-coinbase-hacked-attackers-steal-corporate-cash-by-exploiting-system-bug/articleshow/137074577.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-27T03:54:54.000Z"
+    },
+    {
+      "title": "Loan repaid, recovery calls continue: 5 bank service failures behind most complaints",
+      "summary": "The study examined 1,08,178 complaints that were resolved in favour of customers during 2025-26. It found that five recurring service-related issues together accounted for 30.7 per cent of the complaints analysed, indicating shortcomings in processes that shou…",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/customers-repay-loans-but-face-recovery-calls-wait-for-refunds-and-struggle-to-get-loan-closure-papers-rbi-study-finds-five-recurring-bank-service-failures-accounted-for-30-7-of-complaints-as-banks-fail-to-close-the-loop/articleshow/137053002.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-27T03:31:00.000Z"
+    },
+    {
+      "title": "Quote of the Day by Mukesh Ambani: 'Even today, we reinvent our business every three, four, or five years in terms of what we do'",
+      "summary": "Under his leadership, RIL has grown into India’s largest private-sector conglomerate, with interests spanning energy, petrochemicals, retail and telecommunications.",
+      "url": "https://www.businesstoday.in/india/story/quote-of-the-day-by-mukesh-ambani-even-today-we-reinvent-our-business-every-three-four-or-five-years-in-terms-of-what-we-do-575757-2026-12-27?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-27T02:00:09.000Z"
+    },
+    {
+      "title": "250km range, removable batteries, Type-C charging: Meet this feature-packed electric scooter",
+      "summary": "Starting at Rs 1.20 lakh, the VLF Strada electric scooter offers up to 250km of claimed range, removable batteries, 85kmph top speed, keyless ignition and USB Type-C charging ports.",
+      "url": "https://www.businesstoday.in/latest/photo/250km-range-removable-batteries-type-c-charging-meet-this-feature-packed-electric-scooter-575482-2026-12-27?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-27T01:15:04.000Z"
+    },
+    {
+      "title": "10-day battery, fat-burning technology, AI trainer: Meet Oppo's feature-packed smartwatch",
+      "summary": "Oppo Watch 5 offers up to 10 days of battery life, fat-burning technology, an AI fitness trainer, 100-plus sports modes and a 3,000-nit AMOLED display, starting at around Rs 13,600.",
+      "url": "https://www.businesstoday.in/latest/photo/10-day-battery-fat-burning-technology-ai-trainer-meet-oppos-feature-packed-smartwatch-575487-2026-12-27?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-27T01:00:10.000Z"
+    },
+    {
+      "title": "Gold loan lenders face a double whammy: Why falling gold prices could make loan recovery costlier",
+      "summary": "Falling gold prices are eroding the collateral cushion of India's gold loan lenders, while increased collection efforts threaten to raise operational expenses.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/gold-loan-lenders-face-a-double-whammy-why-falling-gold-prices-could-make-loan-recovery-costlier-575755-2026-12-27?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-27T01:00:10.000Z"
+    },
+    {
+      "title": "Remembering Clint Eastwood: Five unforgettable films that cemented his Hollywood legacy",
+      "summary": "From Unforgiven and Mystic River to Million Dollar Baby, revisit five unforgettable films directed by Clint Eastwood that defined his cinematic legacy and earned Academy Awards.",
+      "url": "https://www.businesstoday.in/latest/photo/remembering-clint-eastwood-five-unforgettable-films-that-cemented-his-hollywood-legacy-575493-2026-12-27?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-27T00:30:16.000Z"
+    },
     {
       "title": "Karnataka man wins ₹50 crore in Abu Dhabi lottery, chooses to continue working in Oman",
       "summary": "Shettigar eventually answered the call after remembering that it was the day of the Big Ticket draw. When host Richard informed him that he had won the Dh20 million jackpot, he struggled to believe the announcement",
@@ -232,14 +296,6 @@
       "publishedAt": "2026-12-26T01:56:36.000Z"
     },
     {
-      "title": "Banks’ credit-deposit ratio hits all-time high of 84%",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/banks-credit-deposit-ratio-hits-all-time-high-of-84/articleshow/137051465.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-26T01:46:12.000Z"
-    },
-    {
       "title": "Starting at Rs 42,499, up to 100km range: Three electric scooters you can charge at home",
       "summary": "Starting at Rs 42,499, the EOX OKO, Ampere Reo Li Plus and Bounce Infinity E1 offer removable batteries, convenient home charging and a claimed range of up to 100km per charge.",
       "url": "https://www.businesstoday.in/latest/photo/starting-at-rs-42499-up-to-100km-range-three-electric-scooters-you-can-charge-at-home-575483-2026-12-26?utm_source=rssfeed",
@@ -288,14 +344,6 @@
       "publishedAt": "2026-12-25T14:44:33.000Z"
     },
     {
-      "title": "High-value transactions, foreign assets: 7 AIS checks taxpayers should make before filing ITR",
-      "summary": "The legal framework for AIS was introduced in 2020, initially providing information relating to tax deducted or collected at source, specified financial transactions, tax payments, refunds, etc.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/high-value-transactions-foreign-assets-7-ais-checks-taxpayers-should-make-before-filing-itr/articleshow/137041841.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-25T14:03:38.000Z"
-    },
-    {
       "title": "‘The best form is one no one has to fill’: CEA Nageswaran says admin processes must be simplified before digitisation",
       "summary": "CEA Nageswaran said security from online fraud has to be part of the digital service.",
       "url": "https://www.businesstoday.in/latest/economy/story/the-best-form-is-one-no-one-has-to-fill-cea-nageswaran-says-admin-processes-must-be-simplified-before-digitisation-575689-2026-12-25?utm_source=rssfeed",
@@ -304,76 +352,12 @@
       "publishedAt": "2026-12-25T10:54:26.000Z"
     },
     {
-      "title": "8th Pay Commission: What will Rs 35,000 basic pay hit at different fitment factors?",
-      "summary": "8th Pay Commission news: According to a recent report by Motilal Oswal, first-year fiscal burden for 8th Pay Commission hike is projected at Rs 2.4 trillion to Rs 2.8 trillion.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/8th-pay-commission-fitment-factor-explained-an-employee-drawing-rs-35000-basic-pay-could-see-it-rise-to-rs-79800-at-2-28-times-or-rs-1-34-lakh-at-3-83-times-motilal-oswal-estimates-the-salary-and-pension-revision-could-deliver-a-stimulus-comparable-to-7th-pay-commission/articleshow/137034857.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-25T09:35:00.000Z"
-    },
-    {
       "title": "Bombay HC to hear Tata Trusts' pleas on Jan 11 in Chandrasekaran reappointment row",
       "summary": "The trusts, which collectively own around 66% of Tata Sons, argued that the resolution violated Articles 104B and 121 of the company's Articles of Association.",
       "url": "https://www.businesstoday.in/latest/corporate/story/bombay-hc-to-hear-tata-trusts-pleas-on-jan-11-in-chandrasekaran-reappointment-row-575671-2026-12-25?utm_source=rssfeed",
       "source": "Business Today",
       "category": "markets",
       "publishedAt": "2026-12-25T07:51:53.000Z"
-    },
-    {
-      "title": "Anand Mahindra’s 2027 vision: ‘Road-reading’ EVs and why AI is India’s big opportunity",
-      "summary": "In his annual New Year message to the Mahindra Group, the Chairman leans on the company’s “Sixth Sense” and “off-road DNA” to navigate technological disruption, climate leadership, and a generational bet on higher education.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/anand-mahindras-2027-vision-road-reading-evs-and-why-ai-is-indias-big-opportunity-575659-2026-12-25?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-25T05:59:18.000Z"
-    },
-    {
-      "title": "Cash-strapped SpiceJet loses airport offices while flight suspension runs till December 31",
-      "summary": "After operating no scheduled flights on December 3, the airline initially paused services from December 5 to 10 — calling it \"a brief window to regroup\" — before extending the halt first to December 17 and then to the end of the month.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/cash-strapped-spicejet-loses-airport-offices-while-flight-suspension-runs-till-december-31-575652-2026-12-25?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-25T04:26:50.000Z"
-    },
-    {
-      "title": "SEBI flags Sundaram-Clayton company secretary’s TVS Motor payroll, echoing Lakshmi Venu’s concerns",
-      "summary": "Regulators reportedly found that the March 30 retention lacked a prior recommendation from the Nomination and Remuneration Committee, and saw no clear discussion of his pay or employment terms in the minutes of May 14 meetings cited by the company.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/sebi-flags-sundaram-clayton-company-secretarys-tvs-motor-payroll-echoing-lakshmi-venus-concerns-575651-2026-12-25?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-25T04:12:37.000Z"
-    },
-    {
-      "title": "Japan’s SMFG wants to double stake in Yes Bank to over 51%, infuse up to ₹40,000 crore: Report",
-      "summary": "As part of the transaction, SMBC is expected to make an open offer for an additional 26% stake from minority shareholders.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/japans-smfg-wants-to-double-stake-in-yes-bank-to-over-51-percent-infuse-up-to-rs-40000-crore-report-575648-2026-12-25?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-25T02:49:41.000Z"
-    },
-    {
-      "title": "Quote of the Day by Anand Mahindra: 'I have always said that, more than 'big bang' reforms, it is every day what is happening, changing on the ground'",
-      "summary": "The quote reflects on how material success and wealth alone cannot guarantee lasting happiness.",
-      "url": "https://www.businesstoday.in/india/story/quote-of-the-day-by-anand-mahindra-i-have-always-said-that-more-than-big-bang-reforms-it-is-every-day-what-is-happening-changing-on-the-ground-575644-2026-12-25?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-25T02:00:11.000Z"
-    },
-    {
-      "title": "Buying a car in 2027? Five upcoming models from Tata, Maruti, Mahindra and others worth watching",
-      "summary": "From Hyundai Ioniq P and Mahindra Beacon to Maruti Suzuki YMC, Renault Bridger and Tata Avinya X, explore five upcoming cars expected to shake up India's automobile market in 2027.",
-      "url": "https://www.businesstoday.in/latest/photo/buying-a-car-in-2027-five-upcoming-models-from-tata-maruti-mahindra-and-others-worth-watching-575498-2026-12-25?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-25T01:00:11.000Z"
-    },
-    {
-      "title": "320kmph speed, 21km tunnel: When can you finally ride India's first bullet train?",
-      "summary": "India's first bullet train targets trials by June 2027, with a 320kmph top speed, a 21km tunnel and a 508km corridor promising to connect Mumbai and Ahmedabad in just over two hours.",
-      "url": "https://www.businesstoday.in/latest/photo/320kmph-speed-21km-tunnel-when-can-you-finally-ride-indias-first-bullet-train-575500-2026-12-25?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-25T00:30:12.000Z"
     }
   ]
 }
