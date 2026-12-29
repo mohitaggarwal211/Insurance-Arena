@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-29T07:55:32.344Z",
-  "articlesCount": 20,
-  "sourcesOk": 3,
+  "lastUpdated": "2026-12-29T08:31:14.864Z",
+  "articlesCount": 40,
+  "sourcesOk": 4,
   "sourcesTotal": 9,
   "sourceStatus": [
     {
@@ -12,8 +12,9 @@
     },
     {
       "source": "Business Today",
-      "status": "failed",
-      "articles": 0
+      "status": "ok",
+      "articles": 20,
+      "feedUsed": "https://www.businesstoday.in/rssfeeds/?id=225346"
     },
     {
       "source": "Zee Business",
@@ -55,6 +56,30 @@
   ],
   "articles": [
     {
+      "title": "India's exports to China rise 36.6%, imports grow 16% in FY26: Centre",
+      "summary": "India's import dependence is shaped by rapid economic growth, industrialisation, urbanisation, an expanding manufacturing base and integration with global value chains, the reply said.",
+      "url": "https://www.businesstoday.in/latest/economy/story/indias-exports-to-china-rise-36-6-percent-imports-grow-16-percent-in-fy26-centre-576151-2026-12-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-29T07:40:39.000Z"
+    },
+    {
+      "title": "India's exports rise 16% amid global tariff wars, Centre tells Lok Sabha",
+      "summary": "India’s merchandise and services exports surged 16% to $565.59 billion during April-October FY27, despite global tariff wars and geopolitical disruptions.",
+      "url": "https://www.businesstoday.in/latest/economy/story/indias-exports-rise-16-amid-global-tariff-wars-centre-tells-lok-sabha-576152-2026-12-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-29T07:35:23.000Z"
+    },
+    {
+      "title": "SpiceJet acknowledges Cow Group’s acquisition proposal, invites for talks",
+      "summary": "The Cow Group had submitted its acquisition proposal to the Ministry of Civil Aviation and the Directorate General of Civil Aviation on December 17.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/spicejet-acknowledges-cow-groups-acquisition-proposal-invites-for-talks-576150-2026-12-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-29T07:25:55.000Z"
+    },
+    {
       "title": "Stock market outlook 2027: Can Nifty50 hit 28,000 after a lacklustre 2026? Key factors to watch",
       "summary": "Analysts see the Nifty potentially nearing 28,000 in 2027 as Indian equities rebound and reach new highs. After falling about 3% in 2026, shares recovered some ground with domestic institutional support.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-2027-can-nifty50-hit-28000-after-a-lacklustre-2026-key-factors-to-watch/articleshow/137130980.cms",
@@ -71,12 +96,36 @@
       "publishedAt": "2026-12-29T07:25:17.000Z"
     },
     {
+      "title": "Would you pay ₹1,100 for a Samosa? India's humble snack gets a French makeover in San Francisco",
+      "summary": "A bakery in San Francisco is selling a samosa for $12, which features finely laminated layers resembling a croissant and a flower as garnish on top of it.",
+      "url": "https://www.businesstoday.in/latest/world/story/would-you-pay-rs1100-for-a-samosa-indias-humble-snack-gets-a-french-makeover-in-san-francisco-576136-2026-12-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-29T06:55:40.000Z"
+    },
+    {
+      "title": "100 crore UPI QR codes vs 1 crore card machines: How UPI is rewriting India's credit card business",
+      "summary": "With over 100 crore UPI QR codes against just one crore card machines, India's credit card ecosystem is expanding beyond traditional retail outlets.",
+      "url": "https://www.businesstoday.in/latest/economy/story/100-crore-upi-qr-codes-vs-1-crore-card-machines-how-upi-is-rewriting-indias-credit-card-business-576123-2026-12-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-29T06:29:35.000Z"
+    },
+    {
       "title": "What's the gold price outlook for December 29, 2026?",
       "summary": "Gold price prediction today: Liquidity remains thin as the year draws to a close, potentially exaggerating short-term price movements.Against this backdrop, gold may trade in a range-bound fashion in the very short term, although the broader near-term outlook remains bearish.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-where-are-gold-rates-headed-on-december-29-2026-and-in-the-near-term-mcx-gold-silver-prices/articleshow/137129125.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-29T05:54:25.000Z"
+    },
+    {
+      "title": "Tata Trusts to meet on Jan 4; Charity Commissioner's ultimatum on agenda: Report",
+      "summary": "The meeting will be held four days after the extended December 31 deadline for Tata Sons to hold its annual general meeting.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/tata-trusts-to-meet-on-jan-4-charity-commissioners-ultimatum-on-agenda-report-576105-2026-12-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-29T05:53:38.000Z"
     },
     {
       "title": "Delhi-Haridwar travel time cut to just 2.5 hours with new 50.7-km highway stretch",
@@ -127,6 +176,14 @@
       "publishedAt": "2026-12-29T02:53:50.000Z"
     },
     {
+      "title": "Info Edge discloses cybersecurity incidents at Jeevansathi, Zwayam; Naukri unaffected",
+      "summary": "The disclosure comes amid a series of cybersecurity incidents reported by financial institutions. CreditAccess Grameen, Bandhan Bank and State Bank of India disclosed similar incidents on Monday.",
+      "url": "https://www.businesstoday.in/technology/story/info-edge-discloses-cybersecurity-incidents-at-jeevansathi-zwayam-naukri-unaffected-576061-2026-12-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-29T02:31:30.000Z"
+    },
+    {
       "title": "Oil prices rise marginally as Gulf tensions keep markets on edge",
       "summary": "Supply risks continued to underpin oil prices Tuesday, even as traders assessed the market’s response to strikes in Cuba. Brent rose 41 cents to $90.56, holding above $90, and WTI gained 44 cents to $80.33 a barrel.",
       "url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-rise-marginally-as-gulf-tensions-keep-markets-on-edge/articleshow/137125743.cms",
@@ -135,12 +192,44 @@
       "publishedAt": "2026-12-29T02:27:47.000Z"
     },
     {
+      "title": "Quote of the Day by Shiv Nadar: 'Like education, healthcare also needs to be given importance'",
+      "summary": "Beyond business, Nadar is widely recognised for his contributions to education and philanthropy",
+      "url": "https://www.businesstoday.in/india/story/quote-of-the-day-by-shiv-nadar-like-education-healthcare-also-needs-to-be-given-importance-575758-2026-12-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-29T02:00:12.000Z"
+    },
+    {
       "title": "Indian Railways plans more Vande Bharat Sleeper trains for middle-class families",
       "summary": "Vande Bharat sleeper: These trains offer superior travel experience and comfort compared to the Rajhani Express trains and the trains in service are seeing high occupancy going up to 112%.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/vande-bharat-sleeper-trains-to-be-made-in-large-numbers-with-an-aim-to-cater-to-middle-class-families-ashwini-vaishnaw-says-train-very-successful-evening-departures-and-morning-arrivals-make-overnight-journeys-more-convenient/articleshow/137116398.cms",
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-29T01:31:00.000Z"
+    },
+    {
+      "title": "Gold exploration gathers pace in West Bengal: GSI takes up four projects in Purulia, Jhargram",
+      "summary": "The Geological Survey of India has taken up four gold exploration projects across West Bengal's Purulia and Jhargram districts, with Tamakhun reaching the preliminary exploration stage.",
+      "url": "https://www.businesstoday.in/india/story/gold-exploration-gathers-pace-in-west-bengal-gsi-takes-up-four-projects-in-purulia-jhargram-576053-2026-12-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-29T01:00:14.000Z"
+    },
+    {
+      "title": "Under Rs 15 lakh, 251hp power, massage seats: Meet China's Land Rover Defender lookalike",
+      "summary": "China's BAIC Xingtan 5X offers Defender-like styling, 251hp turbo petrol power, 600mm water-wading capacity and optional massage seats, with discounted prices around Rs 14.86 lakh.",
+      "url": "https://www.businesstoday.in/latest/photo/under-rs-15-lakh-251hp-power-massage-seats-meet-chinas-land-rover-defender-lookalike-576015-2026-12-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-29T00:45:06.000Z"
+    },
+    {
+      "title": "Starting at Rs 5.30 lakh, up to 35.34km/kg mileage: Five hatchbacks for budget-conscious buyers",
+      "summary": "Starting at Rs 5.30 lakh, explore five budget-friendly hatchbacks under Rs 8 lakh on-road in Delhi, offering claimed mileage of up to 35.34km/kg, CNG options and automatic gearboxes.",
+      "url": "https://www.businesstoday.in/latest/photo/starting-at-rs-5-30-lakh-up-to-35-34kmkg-mileage-five-hatchbacks-for-budget-conscious-buyers-575986-2026-12-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-29T00:30:12.000Z"
     },
     {
       "title": "Axis Bank latest to be hit as hackers gain AI tools",
@@ -213,6 +302,78 @@
       "source": "Times of India Business",
       "category": "regulatory",
       "publishedAt": "2026-12-28T22:23:08.000Z"
+    },
+    {
+      "title": "Gold rose 4.1 times globally but 9.3 times in India since 2008: What explains the difference?",
+      "summary": "Gold prices have risen 4.1 times in dollar terms but 9.3 times in rupee terms since 2008, with nearly one-third of domestic gains attributable to rupee depreciation. Here's how currency movements, import duties and domestic premiums influence gold returns for Indian investors.",
+      "url": "https://www.businesstoday.in/latest/economy/story/gold-rose-4-1-times-globally-but-9-3-times-in-india-since-2008-what-explains-the-difference-576049-2026-12-29?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "insurance",
+      "publishedAt": "2026-12-28T21:00:10.000Z"
+    },
+    {
+      "title": "Will investors get tax relief in Union Budget 2027? Govt receives suggestions to rationalise LTCG, STT on equities",
+      "summary": "Providing details of tax collections, the minister said the government collected Rs 1.81 lakh crore in long-term capital gains tax and Rs 23,541 crore in short-term capital gains (STCG) tax during FY26",
+      "url": "https://www.businesstoday.in/latest/economy/story/govt-receives-suggestions-to-rationalise-ltcg-stt-on-equities-576045-2026-12-28?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-28T15:30:50.000Z"
+    },
+    {
+      "title": "Resolve disputes by January 15 or face legal action: Charity regulator warns Tata Trusts",
+      "summary": "The directive puts fresh pressure on Tata Trusts, which owns around 66% of Tata Sons, amid a continuing power struggle over the leadership and proposed listing of the Tata Group's holding company",
+      "url": "https://www.businesstoday.in/latest/corporate/story/resolve-disputes-by-january-15-or-face-legal-action-charity-regulator-warns-tata-trusts-576047-2026-12-28?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "regulatory",
+      "publishedAt": "2026-12-28T15:26:03.000Z"
+    },
+    {
+      "title": "674 fraudulent loan apps blocked, licences of 8 NBFCs cancelled: Govt steps up digital lending crackdown",
+      "summary": "The Finance Ministry says transactions worth approximately Rs 39,000 crore had been declined using data from the Indian Cyber Crime Coordination Centre's (I4C) Suspect Registry",
+      "url": "https://www.businesstoday.in/latest/economy/story/674-fraudulent-loan-apps-blocked-licences-of-8-nbfcs-cancelled-govt-steps-up-digital-lending-crackdown-576043-2026-12-28?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-28T14:43:18.000Z"
+    },
+    {
+      "title": "₹2,276 crore Kandla project: Essar Ports signs 30-year deal to build terminal for large ships",
+      "summary": "Essar Ports will invest ₹1,553 crore in the project, while DPA will contribute ₹723 crore towards common infrastructure.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/rs2276-crore-kandla-project-essar-ports-signs-30-year-deal-to-build-terminal-for-large-ships-576042-2026-12-28?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-28T14:39:04.000Z"
+    },
+    {
+      "title": "Four curved edges, 1mm bezels: Apple's 20th anniversary iPhone could be unlike any before",
+      "summary": "Apple's 20th anniversary iPhone could feature four curved edges, ultra-thin 1mm bezels, OLED displays and a retained Dynamic Island, marking a major design overhaul for 2027.",
+      "url": "https://www.businesstoday.in/technology/photo/four-curved-edges-1mm-bezels-apples-20th-anniversary-iphone-could-be-unlike-any-before-576012-2026-12-28?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-28T12:13:44.000Z"
+    },
+    {
+      "title": "Beyond Shimla and Manali: Seven breathtaking Indian destinations where the journey steals the show",
+      "summary": "Amid heavy snowfall, flight cancellations and highway closures in Kashmir, Indian Railways carried over 25,000 passengers in two days through Vande Bharat Express and special trains.",
+      "url": "https://www.businesstoday.in/latest/photo/beyond-shimla-and-manali-seven-breathtaking-indian-destinations-where-the-journey-steals-the-show-575998-2026-12-28?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-28T11:52:02.000Z"
+    },
+    {
+      "title": "No flights, highways shut, 25,000 passengers: How Indian Railways became Kashmir's lifeline",
+      "summary": "Amid heavy snowfall, flight cancellations and highway closures in Kashmir, Indian Railways carried over 25,000 passengers in two days through Vande Bharat Express and special trains.",
+      "url": "https://www.businesstoday.in/latest/photo/no-flights-highways-shut-25000-passengers-how-indian-railways-became-kashmirs-lifeline-575993-2026-12-28?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-28T11:45:35.000Z"
+    },
+    {
+      "title": "Cash remains king: India's currency in circulation grows 13.5%, fastest in five years",
+      "summary": "In FY26, CMS recorded an average daily cash dispense of Rs 4.4 lakh per ATM. This subsequently fell to Rs 3.66 lakh due to currency supply constraints before recovering to Rs 3.96 lakh in September 2026 as supply improved",
+      "url": "https://www.businesstoday.in/latest/economy/story/cash-remains-king-indias-currency-in-circulation-grows-13-5-fastest-in-five-years-575992-2026-12-28?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2026-12-28T11:44:40.000Z"
     }
   ]
 }
