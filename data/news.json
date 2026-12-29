@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-28T23:13:06.074Z",
-  "articlesCount": 40,
-  "sourcesOk": 4,
+  "lastUpdated": "2026-12-29T07:55:32.344Z",
+  "articlesCount": 20,
+  "sourcesOk": 3,
   "sourcesTotal": 9,
   "sourceStatus": [
     {
@@ -12,9 +12,8 @@
     },
     {
       "source": "Business Today",
-      "status": "ok",
-      "articles": 20,
-      "feedUsed": "https://www.businesstoday.in/rssfeeds/?id=225346"
+      "status": "failed",
+      "articles": 0
     },
     {
       "source": "Zee Business",
@@ -55,6 +54,118 @@
     }
   ],
   "articles": [
+    {
+      "title": "Stock market outlook 2027: Can Nifty50 hit 28,000 after a lacklustre 2026? Key factors to watch",
+      "summary": "Analysts see the Nifty potentially nearing 28,000 in 2027 as Indian equities rebound and reach new highs. After falling about 3% in 2026, shares recovered some ground with domestic institutional support.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-2027-can-nifty50-hit-28000-after-a-lacklustre-2026-key-factors-to-watch/articleshow/137130980.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-29T07:25:41.000Z"
+    },
+    {
+      "title": "Joint locker, 180 sovereigns of gold: Why Court denied survivor’s ownership claim",
+      "summary": "A key factor in the Kerala High Court’s reasoning was the difference between a joint bank account and a jointly held locker.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/woman-claims-180-sovereigns-of-gold-under-either-or-survivor-clause-in-joint-bank-locker-after-relatives-death-but-a-registered-will-names-another-beneficiary-why-kerala-high-court-says-the-clause-does-not-make-her-owner-of-the-jewellery/articleshow/137129947.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-29T07:25:17.000Z"
+    },
+    {
+      "title": "What's the gold price outlook for December 29, 2026?",
+      "summary": "Gold price prediction today: Liquidity remains thin as the year draws to a close, potentially exaggerating short-term price movements.Against this backdrop, gold may trade in a range-bound fashion in the very short term, although the broader near-term outlook remains bearish.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-where-are-gold-rates-headed-on-december-29-2026-and-in-the-near-term-mcx-gold-silver-prices/articleshow/137129125.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-29T05:54:25.000Z"
+    },
+    {
+      "title": "Delhi-Haridwar travel time cut to just 2.5 hours with new 50.7-km highway stretch",
+      "summary": "The National Highways Authority of India (NHAI) on Friday opened the 50.7-km-long, six-lane Haridwar Spur. Developed under the Bharatmala Pariyojana at an estimated cost of Rs 1,500 crore, the highway brings down the journey time between Delhi and Haridwar to …",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/in-2026-delhi-dehradun-expressway-was-inaugurated-and-now-a-50-7-km-haridwar-spur-has-been-opened-cutting-delhi-to-haridwar-travel-time-to-fall-to-2-5-hours-as-nhai-begins-trials-on-rs-1500-crore-highway-ahead-of-kumbh-mela/articleshow/137101710.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-29T05:30:00.000Z"
+    },
+    {
+      "title": "India's industrial growth may have peaked: Why next few months could be challenging",
+      "summary": "India's industrial momentum could cool as tax-cut benefits fade, credit conditions tighten and export growth nears its peak. November output rose 2.8 per cent, down from 14.2 per cent in October, though festival-related workday losses distorted the comparison.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/indias-industrial-growth-may-have-peaked-why-next-few-months-could-be-challenging/articleshow/137127195.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-29T04:55:52.000Z"
+    },
+    {
+      "title": "Cyberattacks keep banks on edge; Bandhan Bank reports fresh incident",
+      "summary": "Bandhan Bank's December 28 disclosure of a cybersecurity incident came with reassurance that checks found no operational disruption. Its banking and payment services continued as it reviewed the incident and considered responses.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/bandhan-bank-reports-cybersecurity-incident-says-operations-and-banking-services-remain-unaffected/articleshow/137127319.cms",
+      "source": "Times of India Business",
+      "category": "insurance",
+      "publishedAt": "2026-12-29T04:23:14.000Z"
+    },
+    {
+      "title": "Landlord dies during eviction; tenant says widow must be added to case, court disagrees",
+      "summary": "The matter originated from an eviction petition filed by a landlord against his tenant. The landlord died while the eviction proceedings were underway. His sons, who were already parties to the case, continued to pursue it.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/landlord-dies-during-eviction-case-tenant-says-proceedings-cannot-continue-without-widow-being-included-in-case-he-also-questions-why-a-family-of-17-needs-more-space-when-a-fourth-floor-exists-but-delhi-high-court-rejects-his-challenge/articleshow/137107312.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-29T03:31:00.000Z"
+    },
+    {
+      "title": "Which are the top stocks to buy on December 29, 2026?",
+      "summary": "Stock market recommendations: 360 One Wam, ICICI Bank, Bajaj Finance, and Cholamandalam Investment and Finance Company - these are the top stocks to buy as recommended by Somil Mehta, Head of Retail Research, Mirae Asset ShareKhan for December 29, 2026.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-29-2026-360-one-wam-icici-bank-bajaj-finance-cholamandalam-investment-and-finance-company-stocks-to-buy-today/articleshow/137126588.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-29T03:21:50.000Z"
+    },
+    {
+      "title": "Stock market today: BSE Sensex tumbles 500 points, NSE Nifty50 slides to 25,200 levels",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-stock-market-today-29-december-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news/liveblog/137126378.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-29T02:53:50.000Z"
+    },
+    {
+      "title": "Oil prices rise marginally as Gulf tensions keep markets on edge",
+      "summary": "Supply risks continued to underpin oil prices Tuesday, even as traders assessed the market’s response to strikes in Cuba. Brent rose 41 cents to $90.56, holding above $90, and WTI gained 44 cents to $80.33 a barrel.",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-rise-marginally-as-gulf-tensions-keep-markets-on-edge/articleshow/137125743.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-29T02:27:47.000Z"
+    },
+    {
+      "title": "Indian Railways plans more Vande Bharat Sleeper trains for middle-class families",
+      "summary": "Vande Bharat sleeper: These trains offer superior travel experience and comfort compared to the Rajhani Express trains and the trains in service are seeing high occupancy going up to 112%.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/vande-bharat-sleeper-trains-to-be-made-in-large-numbers-with-an-aim-to-cater-to-middle-class-families-ashwini-vaishnaw-says-train-very-successful-evening-departures-and-morning-arrivals-make-overnight-journeys-more-convenient/articleshow/137116398.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-29T01:31:00.000Z"
+    },
+    {
+      "title": "Axis Bank latest to be hit as hackers gain AI tools",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/axis-bank-latest-to-be-hit-as-hackers-gain-ai-tools/articleshow/137124573.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-29T00:03:47.000Z"
+    },
+    {
+      "title": "FM Sitharaman: GST tweaks to benefit small businesses",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/fm-sitharaman-gst-tweaks-to-benefit-small-businesses/articleshow/137124090.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-28T23:00:22.000Z"
+    },
+    {
+      "title": "RAMping up prices: Chip-flation hits mobiles, laptops",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/ramping-up-prices-chip-flation-hits-mobiles-laptops/articleshow/137124075.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-28T22:58:20.000Z"
+    },
     {
       "title": "Credit card spends rise 16.5% year-on-year",
       "summary": "",
@@ -102,278 +213,6 @@
       "source": "Times of India Business",
       "category": "regulatory",
       "publishedAt": "2026-12-28T22:23:08.000Z"
-    },
-    {
-      "title": "Gold rose 4.1 times globally but 9.3 times in India since 2008: What explains the difference?",
-      "summary": "Gold prices have risen 4.1 times in dollar terms but 9.3 times in rupee terms since 2008, with nearly one-third of domestic gains attributable to rupee depreciation. Here's how currency movements, import duties and domestic premiums influence gold returns for Indian investors.",
-      "url": "https://www.businesstoday.in/latest/economy/story/gold-rose-4-1-times-globally-but-9-3-times-in-india-since-2008-what-explains-the-difference-576049-2026-12-29?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "insurance",
-      "publishedAt": "2026-12-28T21:00:10.000Z"
-    },
-    {
-      "title": "Tata Trusts given till January 15 to settle disputes or face legal action",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/tata-trusts-given-till-january-15-to-settle-disputes-or-face-legal-action/articleshow/137116401.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-28T16:32:04.000Z"
-    },
-    {
-      "title": "Govt receives suggestions to rationalise LTCG, STT on equities",
-      "summary": "Providing details of tax collections, the minister said the government collected Rs 1.81 lakh crore in long-term capital gains tax and Rs 23,541 crore in short-term capital gains (STCG) tax during FY26",
-      "url": "https://www.businesstoday.in/latest/economy/story/govt-receives-suggestions-to-rationalise-ltcg-stt-on-equities-576045-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-28T15:30:50.000Z"
-    },
-    {
-      "title": "Bank's gross NPAs fall to multi-decadal low of 1.5% at end-Sep 2026: RBI",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/banks-gross-npas-fall-to-multi-decadal-low-of-1-5-at-end-sep-2026-rbi/articleshow/137115071.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-12-28T15:28:23.000Z"
-    },
-    {
-      "title": "Resolve disputes by January 15 or face legal action: Charity regulator warns Tata Trusts",
-      "summary": "The directive puts fresh pressure on Tata Trusts, which owns around 66% of Tata Sons, amid a continuing power struggle over the leadership and proposed listing of the Tata Group's holding company",
-      "url": "https://www.businesstoday.in/latest/corporate/story/resolve-disputes-by-january-15-or-face-legal-action-charity-regulator-warns-tata-trusts-576047-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-28T15:26:03.000Z"
-    },
-    {
-      "title": "674 fraudulent loan apps blocked, licences of 8 NBFCs cancelled: Govt steps up digital lending crackdown",
-      "summary": "The Finance Ministry says transactions worth approximately Rs 39,000 crore had been declined using data from the Indian Cyber Crime Coordination Centre's (I4C) Suspect Registry",
-      "url": "https://www.businesstoday.in/latest/economy/story/674-fraudulent-loan-apps-blocked-licences-of-8-nbfcs-cancelled-govt-steps-up-digital-lending-crackdown-576043-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-28T14:43:18.000Z"
-    },
-    {
-      "title": "₹2,276 crore Kandla project: Essar Ports signs 30-year deal to build terminal for large ships",
-      "summary": "Essar Ports will invest ₹1,553 crore in the project, while DPA will contribute ₹723 crore towards common infrastructure.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/rs2276-crore-kandla-project-essar-ports-signs-30-year-deal-to-build-terminal-for-large-ships-576042-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-28T14:39:04.000Z"
-    },
-    {
-      "title": "Four curved edges, 1mm bezels: Apple's 20th anniversary iPhone could be unlike any before",
-      "summary": "Apple's 20th anniversary iPhone could feature four curved edges, ultra-thin 1mm bezels, OLED displays and a retained Dynamic Island, marking a major design overhaul for 2027.",
-      "url": "https://www.businesstoday.in/technology/photo/four-curved-edges-1mm-bezels-apples-20th-anniversary-iphone-could-be-unlike-any-before-576012-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-28T12:13:44.000Z"
-    },
-    {
-      "title": "Beyond Shimla and Manali: Seven breathtaking Indian destinations where the journey steals the show",
-      "summary": "Amid heavy snowfall, flight cancellations and highway closures in Kashmir, Indian Railways carried over 25,000 passengers in two days through Vande Bharat Express and special trains.",
-      "url": "https://www.businesstoday.in/latest/photo/beyond-shimla-and-manali-seven-breathtaking-indian-destinations-where-the-journey-steals-the-show-575998-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-28T11:52:02.000Z"
-    },
-    {
-      "title": "No flights, highways shut, 25,000 passengers: How Indian Railways became Kashmir's lifeline",
-      "summary": "Amid heavy snowfall, flight cancellations and highway closures in Kashmir, Indian Railways carried over 25,000 passengers in two days through Vande Bharat Express and special trains.",
-      "url": "https://www.businesstoday.in/latest/photo/no-flights-highways-shut-25000-passengers-how-indian-railways-became-kashmirs-lifeline-575993-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-28T11:45:35.000Z"
-    },
-    {
-      "title": "Cash remains king: India's currency in circulation grows 13.5%, fastest in five years",
-      "summary": "In FY26, CMS recorded an average daily cash dispense of Rs 4.4 lakh per ATM. This subsequently fell to Rs 3.66 lakh due to currency supply constraints before recovering to Rs 3.96 lakh in September 2026 as supply improved",
-      "url": "https://www.businesstoday.in/latest/economy/story/cash-remains-king-indias-currency-in-circulation-grows-13-5-fastest-in-five-years-575992-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-28T11:44:40.000Z"
-    },
-    {
-      "title": "320kmph speed, 13 stations: Delhi to Varanasi in under four hours by bullet train?",
-      "summary": "The proposed 865km Delhi-Varanasi bullet train corridor could cut travel time to under four hours, with 13 stations, speeds of up to 320kmph and connectivity to Jewar Airport.",
-      "url": "https://www.businesstoday.in/latest/photo/320kmph-speed-13-stations-delhi-to-varanasi-in-under-four-hours-by-bullet-train-575990-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-28T11:35:10.000Z"
-    },
-    {
-      "title": "Rs 326 crore in four days, yet behind Jawan and Pathaan: How Shah Rukh Khan's King stacks up",
-      "summary": "Shah Rukh Khan's King earns Rs 326.82 crore worldwide in four days, including Rs 125 crore overseas, but trails Jawan and Pathaan in domestic collections despite a strong opening.",
-      "url": "https://www.businesstoday.in/latest/photo/rs-326-crore-in-four-days-yet-behind-jawan-and-pathaan-how-shah-rukh-khans-king-stacks-up-575989-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-28T11:30:03.000Z"
-    },
-    {
-      "title": "Divorced daughter denied father's pension; why High Court ruled in her favour",
-      "summary": "A government servant retired as Principal of a college. His daughter got married in April 2008. The man died in January 2012, following which his wife began receiving the family pension. However, after her death in February 2014, their daughter was not granted the pension.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/divorced-daughter-seeks-fathers-family-pension-after-both-parents-die-but-authorities-reject-her-claim-madhya-pradesh-high-court-rules-in-her-favour-saying-pension-rules-cannot-irrationally-exclude-divorced-daughters-from-definition-of-family-but-she-has-to-prove-dependency/articleshow/137100720.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-28T11:27:00.000Z"
-    },
-    {
-      "title": "Mining contracts, consumer goods output falls: India's industrial growth slows to 2.8% in November",
-      "summary": "Within the manufacturing sector, 13 of the 23 industry groups registered positive growth compared with November last year",
-      "url": "https://www.businesstoday.in/latest/economy/story/mining-contracts-consumer-goods-output-falls-indias-industrial-growth-slows-to-2-8-in-november-575984-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-28T11:20:40.000Z"
-    },
-    {
-      "title": "AI boom loses steam: South Korea, Taiwan stocks tumble - what's ahead for investors",
-      "summary": "Asian markets retreated as AI-related shares surrendered recent gains, with chipmakers pressured by tighter controls and lingering investor doubts. Samsung and SK Hynix posted steep declines, while TSMC slipped amid concerns that memory-chip supply could outpace demand.",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/ai-boom-loses-steam-south-korea-taiwan-stocks-tumble-whats-ahead-for-investors-in-2027/articleshow/137105698.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-28T10:03:24.000Z"
-    },
-    {
-      "title": "'How much of Tata Sons' profits are paid as dividends?': Mohandas Pai challenges the case against listing",
-      "summary": "Former Tata Sons Vice Chairman NA Soonawala has argued that Tata Sons should not be listed.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/how-much-of-tata-sons-profits-are-paid-as-dividends-mohandas-pai-challenges-the-case-against-listing-575955-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-28T09:40:46.000Z"
-    },
-    {
-      "title": "Dhirubhai Ambani's 1977 IPO revolution: How dividends and bonus shares created India's equity cult",
-      "summary": "In 1977, when nationalised banks reportedly refused to finance his expansion plans, Ambani took an unconventional route: he went directly to the public. Reliance Textile Industries' public issue raised approximately ₹2.82 crore and attracted 57,949 shareholders.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/dhirubhai-ambanis-1977-ipo-revolution-how-dividends-and-bonus-shares-created-indias-equity-cult-575951-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "insurance",
-      "publishedAt": "2026-12-28T09:22:54.000Z"
-    },
-    {
-      "title": "Company gifts 1,700g gold on Diwali, taxman questions Rs 15.82 lakh expense; what ITAT ruled",
-      "summary": "An electronics company in Mumbai under the Income Tax Department’s scrutiny after it distributed 1,700 grams of gold in the form of 5-gram and 10-gram coins to business associates and other recipients as part of its Diwali celebrations.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/company-gifts-1700-grams-of-gold-as-5-gram-and-10-gram-gold-coins-to-business-associates-on-diwali-but-taxman-questions-rs-15-82-lakh-expense-due-to-missing-details-of-recipients-itat-mumbai-gives-relief/articleshow/137100074.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-28T07:30:32.000Z"
-    },
-    {
-      "title": "'I don't have a problem leaving': SpiceJet CEO Ajay Singh assures staff airline won't shut down, promises salary payments",
-      "summary": "Ajay Singh assured SpiceJet employees that the airline would keep operating despite financial strain and unpaid salaries. He said investor discussions and government-backed credit could help clear salary dues. Singh also described a 100-aircraft plan that included freighters.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/i-dont-have-a-problem-leaving-spicejet-ceo-ajay-singh-assures-staff-airline-wont-shut-down-promises-salary-payments/articleshow/137100482.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-12-28T07:04:49.000Z"
-    },
-    {
-      "title": "India's IPO market hits record high in 2026; Rs 3.5 lakh crore pipeline for 2027",
-      "summary": "India’s IPO market raised a record Rs 1.97 lakh crore through 138 mainboard issues in 2026, with domestic participation providing support. Jio and NSE raised Rs 52,782 crore, while fresh issues and shareholder sales contributed almost equally.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/indias-ipo-market-hits-record-high-in-2026-rs-3-5-lakh-crore-pipeline-for-2027/articleshow/137099369.cms",
-      "source": "Times of India Business",
-      "category": "insurance",
-      "publishedAt": "2026-12-28T06:20:50.000Z"
-    },
-    {
-      "title": "Gold price prediction: Where is gold headed in December 28, 2026 week?",
-      "summary": "Gold price prediction today: The recent price action suggests consolidation after a sharp correction, rather than a confirmed reversal. Immediate support is around Rs 1,23,000-Rs 1,22,000, followed by Rs 1,20,000.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-what-is-the-gold-rate-outlook-for-december-28-2026-week-should-you-buy-or-sell-mcx-gold-us-iran-war-middle-east-us-fed-rate-hike/articleshow/137099260.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-28T06:13:06.000Z"
-    },
-    {
-      "title": "Who is monitoring India's unregistered mines? Parliamentary panel seeks answers",
-      "summary": "Parliamentary Panel underlines need to investigate unregistered, illegal mines, calls for more specialised training, expeditious filling up of vacancies.",
-      "url": "https://www.businesstoday.in/latest/economy/story/who-is-monitoring-indias-unregistered-mines-parliamentary-panel-seeks-answers-575873-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-28T06:11:39.000Z"
-    },
-    {
-      "title": "'No shutdown plans': SpiceJet chief vows to fight for survival, promises salaries first from new funds",
-      "summary": "SpiceJet Chairman and Managing Director Ajay Singh said the management is currently in talks with investors and has invited US-based Cow Group to discuss potential investment plans.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/no-shutdown-plans-spicejet-chief-vows-to-fight-for-survival-promises-salaries-first-from-new-funds-575862-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-28T05:41:35.000Z"
-    },
-    {
-      "title": "Highway developers flag revenue risks from new toll revision formula",
-      "summary": "A change in the wholesale price index linking factor could mean nearly 3% lower toll fees, but highway developers warn it may affect project revenues and future investments.",
-      "url": "https://www.businesstoday.in/latest/economy/story/highway-developers-flag-revenue-risks-from-new-toll-revision-formula-575858-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-28T05:31:43.000Z"
-    },
-    {
-      "title": "Rupee slips to 93.10 against US dollar as strong greenback, weak equities weigh",
-      "summary": "The rupee fell nine paise to 93.10 against the dollar as global and domestic pressures weighed. Dollar strength, higher US Treasury yields, tight liquidity, Middle East tensions and holiday trading added strain.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-slips-to-93-10-against-us-dollar-as-strong-greenback-weak-equities-weigh/articleshow/137097824.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-28T05:17:50.000Z"
-    },
-    {
-      "title": "Ratan Tata birth anniversary: How the group he held together is torn open at the top",
-      "summary": "At the centre of the turmoil are three competing interests: Noel Tata, who succeeded Ratan Tata as chairman of Tata Trusts, N Chandrasekaran, chairman of Tata Sons, and the Shapoorji Pallonji Group, the holding company's largest minority shareholder.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/ratan-tata-birth-anniversary-how-the-group-he-held-together-is-torn-open-at-the-top-575845-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-28T04:38:14.000Z"
-    },
-    {
-      "title": "Stealing blankets, linen or damaging train seats? Get ready to pay steep fines",
-      "summary": "Railway passengers or others found stealing railway linen or intentionally damaging seats, berths and electrical fittings could be fined Rs 2,000 to Rs 3,000 on the spot.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/railways-amendment-bill-proposes-rs-2000-fine-for-taking-blankets-and-linen-rs-3000-for-damaging-seats-and-stone-pelting-offenders-who-fail-to-pay-could-face-jail-bill-also-proposes-enabling-a-separate-regulatory-framework-for-bullet-trains-high-speed-corridors/articleshow/137095936.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-28T04:25:22.000Z"
-    },
-    {
-      "title": "Yes Bank shares jump over 4% as Japan's SMFG plans open offer to raise stake to 51%",
-      "summary": "Yes Bank shares climbed after SMFG said it was weighing a move to raise its holding to 51%. Through SMBC, it owns 24.99% and could seek another 26% from minority investors, a transaction potentially worth more than $8 billion. If completed, it would make Yes Bank a subsidiary.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/yes-bank-shares-jump-over-4-as-japans-smfg-plans-open-offer-to-raise-stake-to-51/articleshow/137096470.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-28T04:12:58.000Z"
-    },
-    {
-      "title": "What are the top stocks to buy on December 28, 2026?",
-      "summary": "Stock market recommendations: Engineers India, Astra Microwave Products are the top stocks recommended for buying by Sudeep Shah, Head - Technical Research and Derivatives, SBI Securities on December 28, 2026.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/stocks-to-buy-whats-the-outlook-for-nifty-for-december-28-january-01-week-check-list-of-top-stock-recommendations-engineers-india-astra-microwave-products/articleshow/137095903.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-28T04:06:56.000Z"
-    },
-    {
-      "title": "India's LPG appetite grows: Imports may jump to 26.3 m tonnes by FY30 as demand rises",
-      "summary": "Rising business use is set to reshape India’s LPG outlook: industrial and commercial demand could expand 15 per cent a year through FY30, helping push total consumption to 39.8 million tonnes from 33.2 million in FY26.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/indias-lpg-appetite-grows-imports-may-jump-to-26-3-million-tonnes-by-fy30-as-demand-rises/articleshow/137096100.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-28T03:55:12.000Z"
-    },
-    {
-      "title": "Adani impact? Indian aviation policy to see key changes in 2027 for new airlines' takeoff",
-      "summary": "Priority landing slots at top airports, allowing airport operators to hold a larger stake in airlines, and a reduced notice period for pilots are key policy changes under consideration by the civil aviation ministry. Will it break the duopoly?",
-      "url": "https://www.businesstoday.in/latest/economy/story/adani-impact-indian-aviation-policy-to-see-key-changes-in-2027-for-new-airlines-takeoff-575831-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-28T03:42:34.000Z"
-    },
-    {
-      "title": "Will Japan’s Sumitomo Mitsui take full control of Yes Bank?",
-      "summary": "In recent years, there has been a growing interest among Asian lenders in India’s financial services industry amid strong credit growth and significant improvement in asset quality.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/will-japans-sumitomo-mitsui-take-full-control-of-yes-bank-575830-2026-12-28?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-28T03:34:42.000Z"
-    },
-    {
-      "title": "Stock market today: BSE Sensex opens 200 points lower, NSE Nifty50 trades near 25,200",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-stock-market-today-28-december-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news/liveblog/137094483.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-28T01:43:25.000Z"
     }
   ]
 }
