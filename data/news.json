@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T17:52:24.374Z",
+  "lastUpdated": "2026-12-30T20:04:55.855Z",
   "articlesCount": 40,
   "sourcesOk": 4,
   "sourcesTotal": 9,
@@ -55,6 +55,14 @@
     }
   ],
   "articles": [
+    {
+      "title": "AI may displace 15-20 lakh tech jobs in India by 2031, create up to 40 lakh new roles",
+      "summary": "AI may displace 15–20 lakh technology jobs by 2031, while creating up to 40 lakh opportunities. Niti Aayog’s report says automation may affect tasks, while AI could augment work and reshape roles.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/ai-may-replace-up-to-20-lakh-indian-tech-jobs-but-generate-40-lakh-new-opportunities-by-2031/articleshow/137178358.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2026-12-30T17:39:59.000Z"
+    },
     {
       "title": "Why has the RBI reportedly asked banks to simulate cyberattack scenarios",
       "summary": "The RBI directed banks to simulate cyberattacks, submitting results within ten days after completing tests. Tests cover credentials, OTPs, IMPS and RTGS, alongside automated detection systems and decoy honeypot systems.",
@@ -358,14 +366,6 @@
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-30T02:17:30.000Z"
-    },
-    {
-      "title": "Government eyes foreign asset disclosures of Rs 25k crore",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/government-eyes-foreign-asset-disclosures-of-rs-25000-crore/articleshow/137155235.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2026-12-30T00:51:04.000Z"
     },
     {
       "title": "IBC recoveries drop to just 20% of loan amount in FY26",
