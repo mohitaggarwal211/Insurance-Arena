@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T18:23:16.877Z",
+  "lastUpdated": "2027-01-01T20:41:27.203Z",
   "articlesCount": 40,
   "sourcesOk": 4,
   "sourcesTotal": 9,
@@ -55,6 +55,14 @@
     }
   ],
   "articles": [
+    {
+      "title": "ATF price for domestic flights cut by Rs 19.6/litre",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/atf-price-for-domestic-flights-cut-by-rs-19-6/litre/articleshow/137233568.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2027-01-01T19:56:57.000Z"
+    },
     {
       "title": "New Rs 100 notes to have glossy finish as RBI adds protective varnish",
       "summary": "The Reserve Bank of India will issue Rs 100 banknotes with varnish in existing design. The coating will protect notes from dirt, moisture and extreme weather, helping extend lifespan. The varnished notes will look glossy and earlier Rs 100 banknotes will remain legal tender.",
@@ -294,14 +302,6 @@
       "source": "Times of India Business",
       "category": "markets",
       "publishedAt": "2026-12-31T23:55:29.000Z"
-    },
-    {
-      "title": "'Focus on price stability, impact of rate hike on growth low, economy robust': RBI governor",
-      "summary": "RBI Governor Sanjay Malhotra expects India's economy to grow around 7.5% in FY27, while prioritising price stability, financial inclusion and cyber security.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/focus-on-price-stability-impact-of-rate-hike-on-growth-low-economy-robust-rbi-governor-sanjay-malhotra/articleshow/137212621.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2026-12-31T22:41:49.000Z"
     },
     {
       "title": "GDP growth at 7% in UPA-II, 5.7% in Modi-I: What new GDP back series reveals",
