@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-02T07:56:18.552Z",
-  "articlesCount": 40,
+  "lastUpdated": "2027-01-02T16:59:20.443Z",
+  "articlesCount": 39,
   "sourcesOk": 4,
   "sourcesTotal": 9,
   "sourceStatus": [
@@ -13,7 +13,7 @@
     {
       "source": "Business Today",
       "status": "ok",
-      "articles": 20,
+      "articles": 19,
       "feedUsed": "https://www.businesstoday.in/rssfeeds/?id=225346"
     },
     {
@@ -55,6 +55,62 @@
     }
   ],
   "articles": [
+    {
+      "title": "India's trade with West Asia faces fresh uncertainty after US-Israel strikes on Iran",
+      "summary": "India's exporters warn strikes by the United States and Israel on Iran could disrupt trade. Rice, pharmaceuticals, textiles and engineering goods may face delays, rising freight charges and insurance costs.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/iran-conflict-fresh-us-israel-strikes-may-disrupt-indias-exports-to-west-asia-raise-shipping-costs/articleshow/137252102.cms",
+      "source": "Times of India Business",
+      "category": "insurance",
+      "publishedAt": "2027-01-02T15:08:55.000Z"
+    },
+    {
+      "title": "West Asia crisis: Last-minute India-Dubai airfares touch ₹35,000 as flight disruptions hit travel",
+      "summary": "Last-minute airfares between India and Dubai have crossed ₹35,000 amid flight cancellations and airspace restrictions in West Asia. Passengers could face higher rebooking costs and limited seat availability if disruptions persist.",
+      "url": "https://www.businesstoday.in/india/story/west-asia-crisis-last-minute-india-dubai-airfares-touch-rs35000-as-flight-disruptions-hit-travel-576839-2027-01-02?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2027-01-02T14:51:25.000Z"
+    },
+    {
+      "title": "From $90 to $100: How a $10 jump in crude oil prices could cost India billions",
+      "summary": "Renewed US-Israel strikes on Iran threaten to push crude oil prices above $100 a barrel. For India, every sustained $10 increase in crude prices could inflate its annual import bill by $18.25 billion, or nearly ₹1.68 lakh crore, adding pressure on inflation, t…",
+      "url": "https://www.businesstoday.in/latest/economy/story/from-90-to-100-how-a-10-jump-in-crude-oil-prices-could-cost-india-billions-576827-2027-01-02?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2027-01-02T12:08:29.000Z"
+    },
+    {
+      "title": "10 money moments of 2026 that made our jaws drop",
+      "summary": "Financial headlines in 2026 spanned soaring fortunes, market doubts and household pressures. Musk’s wealth crossed $1 trillion after SpaceX raised $75 billion in its Nasdaq debut, then fell later.",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/10-money-moments-of-2026-that-made-our-jaws-drop/articleshow/137243843.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2027-01-02T09:41:46.000Z"
+    },
+    {
+      "title": "US-Iran conflict: Brent crude faces fresh pressure, could oil prices surge past $100 a barrel?",
+      "summary": "Renewed US-Israeli strikes on Iran have reignited fears of global energy supply disruptions, with Brent crude facing the risk of crossing $100 a barrel. For India, every sustained $10 increase in crude prices could inflate its annual oil import bill by around $18 billion.",
+      "url": "https://www.businesstoday.in/latest/economy/story/us-iran-conflict-brent-crude-faces-fresh-pressure-could-oil-prices-surge-past-100-a-barrel-576813-2027-01-02?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2027-01-02T08:52:25.000Z"
+    },
+    {
+      "title": "More than half of India's power capacity to come from renewables by FY2031: Crisil",
+      "summary": "CRISIL estimates that renewables could make up 52–57 per cent of India’s generation capacity by FY2031, with 264–274 GW of additions representing more than 80 per cent of new capacity.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/more-than-half-of-indias-power-capacity-to-come-from-renewables-by-fy2031-crisil/articleshow/137243085.cms",
+      "source": "Times of India Business",
+      "category": "markets",
+      "publishedAt": "2027-01-02T08:20:45.000Z"
+    },
+    {
+      "title": "Air India alleges ₹7.72 crore payroll fraud involving two former employees, their spouses",
+      "summary": "The airline's senior principal counsel lodged a complaint with the Economic Offences Wing (EOW), alleging criminal breach of trust, cheating, impersonation, forgery, falsification of accounts, receiving stolen property and criminal conspiracy.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/air-india-alleges-rs7-72-crore-payroll-fraud-involving-two-former-employees-their-spouses-576811-2027-01-02?utm_source=rssfeed",
+      "source": "Business Today",
+      "category": "markets",
+      "publishedAt": "2027-01-02T08:10:46.000Z"
+    },
     {
       "title": "NRI visits India for 26 days, deposits Rs 4.35 lakh & gets tax notice; what ITAT ruled",
       "summary": "An NRI visited India in 2010 and converted foreign currency into Indian rupees. He then deposited a total of Rs 4.35 lakh in cash into his non-resident ordinary (NRO) savings account with a bank.",
@@ -248,30 +304,6 @@
       "publishedAt": "2027-01-01T10:07:05.000Z"
     },
     {
-      "title": "RBI to issue new Rs 10, Rs 20 notes with enhanced security features: 3 changes to know",
-      "summary": "The Reserve Bank of India will issue Rs 10 and Rs 20 banknotes with their existing designs and enhanced security features, including three-coloured ultraviolet fibres, clearer Gandhi watermarks and thicker, more durable paper. Existing notes will remain legal tender.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-to-issue-new-rs-10-rs-20-notes-with-enhanced-security-features-3-changes-to-know/articleshow/137220166.cms",
-      "source": "Times of India Business",
-      "category": "regulatory",
-      "publishedAt": "2027-01-01T09:07:33.000Z"
-    },
-    {
-      "title": "Earnings, private investment to shape India's equity market outlook in 2027: HSBC MF",
-      "summary": "With valuations near historical averages, HSBC sees earnings—not further valuation gains—as the main driver for Indian stocks in 2027.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/earnings-private-investment-to-shape-indias-equity-market-outlook-in-2027-hsbc-mf/articleshow/137219965.cms",
-      "source": "Times of India Business",
-      "category": "insurance",
-      "publishedAt": "2027-01-01T08:56:06.000Z"
-    },
-    {
-      "title": "‘Real King of 2026’: Piyush Goyal hails India’s trade deals in 2026 and $859 billion exports",
-      "summary": "In December 2026, India advanced trade agreements with Canada, the United States and the European Union. Piyush Goyal described the progress as a “December trade hat-trick,” citing rising exports and stronger partnerships.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/real-king-of-2026-piyush-goyal-hails-indias-trade-deals-in-2026-and-859-billion-exports/articleshow/137218953.cms",
-      "source": "Times of India Business",
-      "category": "markets",
-      "publishedAt": "2027-01-01T08:07:01.000Z"
-    },
-    {
       "title": "GST collections jump 24% to ₹2.16 lakh crore: Is India's consumption engine back in full gear?",
       "summary": "India's GST collections surged 24% to ₹2.16 lakh crore in December 2026, with domestic revenues rising 17.9%. However, stronger import-related collections and modest nine-month domestic revenue growth raise questions over the sustainability of the consumption recovery.",
       "url": "https://www.businesstoday.in/latest/economy/story/gst-collections-jump-24-to-rs2-16-lakh-crore-is-indias-consumption-engine-back-in-full-gear-576743-2027-01-01?utm_source=rssfeed",
@@ -334,46 +366,6 @@
       "source": "Business Today",
       "category": "markets",
       "publishedAt": "2027-01-01T00:30:11.000Z"
-    },
-    {
-      "title": "GDP growth at 7% in UPA-II, 5.7% in Modi-I: What new GDP back series reveals",
-      "summary": "India's economy grew at an average annual rate of 5.7% during Modi's first term and 5.8% during his second term (2019-24)",
-      "url": "https://www.businesstoday.in/latest/economy/story/gdp-growth-at-7-in-upa-ii-5-7-in-modi-i-what-indias-new-gdp-back-series-reveals-576707-2026-12-31?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-31T16:06:13.000Z"
-    },
-    {
-      "title": "New Year 2027: From Australia to India, first and last countries to welcome the year",
-      "summary": "The Pacific island nation of Kiribati will be the first country to welcome 2027, with Kiritimati Island, also known as Christmas Island, entering the New Year at 3:30 pm Indian Standard Time",
-      "url": "https://www.businesstoday.in/latest/world/story/new-year-2027-from-australia-to-india-first-and-last-countries-to-welcome-the-year-576701-2026-12-31?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-31T14:46:10.000Z"
-    },
-    {
-      "title": "SEBI sets 8-year tenure cap for stock exchange MDs, 10 years for those already in office",
-      "summary": "New rules also cover clearing corporations, executive directors and public interest directors. Here is how they apply to NSE, BSE, MCX and NCDEX.",
-      "url": "https://www.businesstoday.in/latest/corporate/story/sebi-sets-8-year-tenure-cap-for-stock-exchange-mds-10-years-for-those-already-in-office-576700-2026-12-31?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "regulatory",
-      "publishedAt": "2026-12-31T14:43:26.000Z"
-    },
-    {
-      "title": "'These weddings abroad are just absurd, but...': Montek Singh Ahluwalia explains why India shouldn't fear a weaker rupee",
-      "summary": "Everybody admires the Chinese for what they've achieved. But one of the instruments they used in order to achieve this was to keep the yuan unduly depreciated, undervalued. So a weak yuan for them supported their exports, says Ahluwalia",
-      "url": "https://www.businesstoday.in/latest/economy/story/these-weddings-abroad-are-just-absurd-montek-singh-ahluwalia-explains-why-india-shouldnt-fear-a-weaker-rupee-576680-2026-12-31?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-31T12:53:45.000Z"
-    },
-    {
-      "title": "53% in Kanyakumari, 8% in Delhi: India's 2027 solar eclipse, city by city",
-      "summary": "A partial solar eclipse will be visible across most of India on August 2, 2027. The Sun will be 53% covered in Kanyakumari but only 8% in Delhi. See your city's timings.",
-      "url": "https://www.businesstoday.in/latest/trends/photo/53-in-kanyakumari-8-in-delhi-indias-2027-solar-eclipse-city-by-city-576674-2026-12-31?utm_source=rssfeed",
-      "source": "Business Today",
-      "category": "markets",
-      "publishedAt": "2026-12-31T12:34:06.000Z"
     }
   ]
 }
